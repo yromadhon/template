@@ -1,0 +1,4345 @@
+{
+  "content": [
+    {
+      "id": "6a1a4280",
+      "settings": {
+        "custom_height": { "unit": "vh", "size": "100" },
+        "custom_height_mobile": { "unit": "vh", "size": "100" },
+        "background_background": "classic",
+        "background_color": "#01a0f8",
+        "background_overlay_background": "classic",
+        "background_overlay_position": "center center",
+        "background_overlay_repeat": "no-repeat",
+        "background_overlay_size": "cover",
+        "background_overlay_opacity": { "unit": "px", "size": "1" },
+        "padding_mobile": {
+          "unit": "em",
+          "top": "",
+          "right": "",
+          "bottom": "",
+          "left": "",
+          "isLinked": "1"
+        },
+        "custom_height_tablet": { "unit": "vh", "size": "65" },
+        "structure": "20",
+        "background_position": "center center",
+        "background_attachment": "scroll",
+        "background_repeat": "no-repeat",
+        "background_size": "cover",
+        "padding_tablet": {
+          "unit": "em",
+          "top": "",
+          "right": "",
+          "bottom": "",
+          "left": "",
+          "isLinked": "1"
+        },
+        "padding": {
+          "unit": "em",
+          "top": "",
+          "right": "",
+          "bottom": "",
+          "left": "",
+          "isLinked": "1"
+        },
+        "gap": "wide",
+        "background_overlay_image": {
+          "id": "8678",
+          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Header-069-BG-IMg-Linear.png"
+        },
+        "content_position": "middle"
+      },
+      "elements": [
+        {
+          "id": "68240eb2",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "",
+            "content_position": "center",
+            "margin_mobile": {
+              "unit": "%",
+              "top": "0",
+              "right": "0",
+              "bottom": "15",
+              "left": "0",
+              "isLinked": ""
+            },
+            "html_tag": "div",
+            "padding_tablet": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "040",
+              "isLinked": ""
+            },
+            "padding_mobile": {
+              "unit": "em",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": "1"
+            }
+          },
+          "elements": [
+            {
+              "id": "eb7c424",
+              "settings": { "space": { "unit": "px", "size": "72" } },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "spacer",
+              "elType": "widget"
+            },
+            {
+              "id": "2f2590e9",
+              "settings": {
+                "title": "LaundryAja",
+                "align": "left",
+                "align_mobile": "center",
+                "title_color": "#81f28b",
+                "typography_typography": "custom",
+                "typography_font_family": "Exo",
+                "typography_font_size": { "unit": "px", "size": "24" },
+                "typography_font_size_tablet": { "unit": "px", "size": "20" },
+                "typography_font_weight": "800",
+                "typography_text_transform": "capitalize",
+                "typography_line_height": { "unit": "em", "size": "2" },
+                "_margin": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "7",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "334a11c4",
+              "settings": {
+                "title": "Solusi Tepat untuk bantu nyuciin cucian kotor kamu!",
+                "header_size": "h1",
+                "align": "left",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "50" },
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "typography_font_size_tablet": { "unit": "px", "size": "36" },
+                "align_mobile": "center",
+                "_padding": {
+                  "unit": "em",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "typography_font_weight": "900",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "f920472",
+              "settings": {
+                "editor": "<p>In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis pretium<\/p>",
+                "align": "left",
+                "text_color": "rgba(255,255,255,0.68)",
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_mobile": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "16" },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "2" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            },
+            {
+              "id": "1291c569",
+              "settings": {
+                "text": "Laundry Sekarang",
+                "align": "left",
+                "size": "lg",
+                "background_color": "#81f28b",
+                "hover_color": "#ffffff",
+                "button_background_hover_color": "rgba(255,133,63,0)",
+                "hover_animation": "grow",
+                "button_text_color": "#3a753f",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "90",
+                  "right": "90",
+                  "bottom": "90",
+                  "left": "90",
+                  "isLinked": "1"
+                },
+                "align_mobile": "center",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": "1"
+                },
+                "border_color": "#81f28b",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "18" },
+                "typography_font_weight": "bold",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "fb_value": "0"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "button",
+              "elType": "widget"
+            },
+            {
+              "id": "5a6c23af",
+              "settings": { "space": { "unit": "px", "size": "72" } },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "spacer",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        },
+        {
+          "id": "40f0d20",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "",
+            "content_position": "center",
+            "html_tag": "div"
+          },
+          "elements": [
+            {
+              "id": "60e3c4fd",
+              "settings": {
+                "image": {
+                  "id": "8677",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Header-069-BG-IMg-right.png"
+                },
+                "image_size": "full",
+                "align": "right",
+                "align_mobile": "center",
+                "space": { "unit": "%", "size": "85" },
+                "align_tablet": "center",
+                "fb_value": "0"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "53d23ae1",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "html_tag": "section",
+        "structure": "50",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": ""
+        },
+        "padding_tablet": {
+          "unit": "px",
+          "top": "50",
+          "right": "0",
+          "bottom": "50",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "29f22530",
+          "settings": {
+            "_column_size": "20",
+            "_inline_size": "25.046",
+            "_inline_size_tablet": "100",
+            "content_position": "center",
+            "html_tag": "div"
+          },
+          "elements": [
+            {
+              "id": "1758940d",
+              "settings": {
+                "title": "Dipercaya oleh 3911 Pelanggan Diseluruh Indonesia",
+                "header_size": "h5",
+                "align": "left",
+                "title_color": "rgba(0,0,0,0.8)",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "24" },
+                "typography_font_size_mobile": { "unit": "px", "size": "20" },
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "align_mobile": "center",
+                "_padding": {
+                  "unit": "em",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_tablet": "center",
+                "typography_font_weight": "900",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        },
+        {
+          "id": "78b7bb83",
+          "settings": {
+            "_column_size": "20",
+            "_inline_size": "18.785",
+            "_inline_size_tablet": "25",
+            "_inline_size_mobile": "50",
+            "content_position": "center",
+            "html_tag": "div"
+          },
+          "elements": [
+            {
+              "id": "4fdb8420",
+              "settings": {
+                "image": {
+                  "id": "8630",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Mask-Group-6.png"
+                },
+                "title_text": "Samanta",
+                "description_text": "Pelanggan",
+                "title_size": "div",
+                "image_size": { "unit": "%", "size": "45" },
+                "text_align": "center",
+                "content_vertical_alignment": "middle",
+                "title_bottom_space": { "unit": "px", "size": "5" },
+                "title_color": "rgba(0,0,0,0.7)",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Exo",
+                "title_typography_font_size": { "unit": "px", "size": "18" },
+                "title_typography_font_weight": "bold",
+                "title_typography_text_transform": "capitalize",
+                "title_typography_font_style": "normal",
+                "title_typography_line_height": { "unit": "em", "size": "1.5" },
+                "description_color": "rgba(27,27,27,0.68)",
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Nunito Sans",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": "14"
+                },
+                "description_typography_font_weight": "normal",
+                "description_typography_text_transform": "none",
+                "description_typography_font_style": "normal",
+                "description_typography_line_height": {
+                  "unit": "em",
+                  "size": "1.5"
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image-box",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        },
+        {
+          "id": "3c3478e9",
+          "settings": {
+            "_column_size": "20",
+            "_inline_size": "18.785",
+            "_inline_size_tablet": "25",
+            "_inline_size_mobile": "50",
+            "content_position": "center",
+            "html_tag": "div"
+          },
+          "elements": [
+            {
+              "id": "4712c57f",
+              "settings": {
+                "image": {
+                  "id": "8631",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Mask-Group-1-3.png"
+                },
+                "title_text": "sarah",
+                "description_text": "Pelanggan",
+                "title_size": "div",
+                "image_size": { "unit": "%", "size": "45" },
+                "text_align": "center",
+                "content_vertical_alignment": "middle",
+                "title_bottom_space": { "unit": "px", "size": "5" },
+                "title_color": "rgba(0,0,0,0.7)",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Exo",
+                "title_typography_font_size": { "unit": "px", "size": "18" },
+                "title_typography_font_weight": "bold",
+                "title_typography_text_transform": "capitalize",
+                "title_typography_font_style": "normal",
+                "title_typography_line_height": { "unit": "em", "size": "1.5" },
+                "description_color": "rgba(27,27,27,0.68)",
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Nunito Sans",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": "14"
+                },
+                "description_typography_font_weight": "normal",
+                "description_typography_text_transform": "none",
+                "description_typography_font_style": "normal",
+                "description_typography_line_height": {
+                  "unit": "em",
+                  "size": "1.5"
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image-box",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        },
+        {
+          "id": "758499c6",
+          "settings": {
+            "_column_size": "20",
+            "_inline_size": "18.692",
+            "_inline_size_tablet": "25",
+            "_inline_size_mobile": "50",
+            "content_position": "center",
+            "html_tag": "div"
+          },
+          "elements": [
+            {
+              "id": "1b3f5ece",
+              "settings": {
+                "image": {
+                  "id": "8632",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Mask-Group-2-3.png"
+                },
+                "title_text": "agnesia",
+                "description_text": "Pelanggan",
+                "title_size": "div",
+                "image_size": { "unit": "%", "size": "45" },
+                "text_align": "center",
+                "content_vertical_alignment": "middle",
+                "title_bottom_space": { "unit": "px", "size": "5" },
+                "title_color": "rgba(0,0,0,0.7)",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Exo",
+                "title_typography_font_size": { "unit": "px", "size": "18" },
+                "title_typography_font_weight": "bold",
+                "title_typography_text_transform": "capitalize",
+                "title_typography_font_style": "normal",
+                "title_typography_line_height": { "unit": "em", "size": "1.5" },
+                "description_color": "rgba(27,27,27,0.68)",
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Nunito Sans",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": "14"
+                },
+                "description_typography_font_weight": "normal",
+                "description_typography_text_transform": "none",
+                "description_typography_font_style": "normal",
+                "description_typography_line_height": {
+                  "unit": "em",
+                  "size": "1.5"
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image-box",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        },
+        {
+          "id": "7f5cee86",
+          "settings": {
+            "_column_size": "20",
+            "_inline_size": "18.687",
+            "_inline_size_tablet": "25",
+            "_inline_size_mobile": "50",
+            "content_position": "center",
+            "html_tag": "div"
+          },
+          "elements": [
+            {
+              "id": "3c6f0085",
+              "settings": {
+                "image": {
+                  "id": "8633",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Mask-Group-3-2.png"
+                },
+                "title_text": "lina tan",
+                "description_text": "Pelanggan",
+                "title_size": "div",
+                "image_size": { "unit": "%", "size": "45" },
+                "text_align": "center",
+                "content_vertical_alignment": "middle",
+                "title_bottom_space": { "unit": "px", "size": "5" },
+                "title_color": "rgba(0,0,0,0.7)",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Exo",
+                "title_typography_font_size": { "unit": "px", "size": "18" },
+                "title_typography_font_weight": "bold",
+                "title_typography_text_transform": "capitalize",
+                "title_typography_font_style": "normal",
+                "title_typography_line_height": { "unit": "em", "size": "1.5" },
+                "description_color": "rgba(27,27,27,0.68)",
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Nunito Sans",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": "14"
+                },
+                "description_typography_font_weight": "normal",
+                "description_typography_text_transform": "none",
+                "description_typography_font_style": "normal",
+                "description_typography_line_height": {
+                  "unit": "em",
+                  "size": "1.5"
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image-box",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "5c382181",
+      "settings": {
+        "content_width": { "unit": "px", "size": "850" },
+        "gap": "wide",
+        "content_position": "middle",
+        "html_tag": "section",
+        "background_background": "classic",
+        "background_color": "#e7f7ff",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_image": {
+          "id": "8680",
+          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Section-069-Trusted-BG-Img.png"
+        },
+        "background_overlay_position": "center center",
+        "background_overlay_repeat": "no-repeat",
+        "background_overlay_size": "cover",
+        "background_overlay_opacity": { "unit": "px", "size": "1" },
+        "padding_tablet": {
+          "unit": "px",
+          "top": "50",
+          "right": "0",
+          "bottom": "50",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "46324462",
+          "settings": {
+            "_column_size": "100",
+            "content_position": "center",
+            "html_tag": "div"
+          },
+          "elements": [
+            {
+              "id": "18aea05",
+              "settings": {
+                "title": "review pelanggan",
+                "header_size": "h3",
+                "align": "center",
+                "title_color": "rgba(0,0,0,0.8)",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "36" },
+                "typography_font_size_mobile": { "unit": "px", "size": "30" },
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "align_mobile": "center",
+                "_padding": {
+                  "unit": "em",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_tablet": "center",
+                "typography_font_weight": "900",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "_margin": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "5",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "1dfef45d",
+              "settings": {
+                "image": {
+                  "id": "8679",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/quotes-grey-overlay.png"
+                },
+                "image_size": "full",
+                "_margin": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "-6.5",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_margin_mobile": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "-15",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "fb_value": "0"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            },
+            {
+              "id": "254766a0",
+              "settings": {
+                "editor": "<p>In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis pretium. Integer tincidunt cras dapibus Vivamus elementum semper In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo.<\/p>",
+                "align": "center",
+                "text_color": "rgba(0,0,0,0.61)",
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_mobile": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "16" },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "2" },
+                "_padding": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "10",
+                  "bottom": "0",
+                  "left": "10",
+                  "isLinked": ""
+                },
+                "_padding_tablet": {
+                  "unit": "em",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            },
+            {
+              "id": "5d17e69a",
+              "settings": {
+                "image": {
+                  "id": "8631",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Mask-Group-1-3.png"
+                },
+                "title_text": "Sarah WoodArd",
+                "description_text": "Pelanggan",
+                "title_size": "div",
+                "image_size": { "unit": "%", "size": "45" },
+                "text_align": "center",
+                "content_vertical_alignment": "middle",
+                "title_bottom_space": { "unit": "px", "size": "5" },
+                "title_color": "rgba(0,0,0,0.7)",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Exo",
+                "title_typography_font_size": { "unit": "px", "size": "18" },
+                "title_typography_font_weight": "bold",
+                "title_typography_text_transform": "capitalize",
+                "title_typography_font_style": "normal",
+                "title_typography_line_height": { "unit": "em", "size": "1.5" },
+                "description_color": "rgba(27,27,27,0.68)",
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Nunito Sans",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": "14"
+                },
+                "description_typography_font_weight": "normal",
+                "description_typography_text_transform": "none",
+                "description_typography_font_style": "normal",
+                "description_typography_line_height": {
+                  "unit": "em",
+                  "size": "1.5"
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image-box",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "59386f9d",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "html_tag": "section",
+        "structure": "20",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": ""
+        },
+        "reverse_order_mobile": "reverse-mobile",
+        "padding_mobile": {
+          "unit": "em",
+          "top": "4.5",
+          "right": "0",
+          "bottom": "3",
+          "left": "0",
+          "isLinked": ""
+        },
+        "padding_tablet": {
+          "unit": "px",
+          "top": "50",
+          "right": "0",
+          "bottom": "50",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "37ca361d",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "",
+            "content_position": "center",
+            "html_tag": "div"
+          },
+          "elements": [
+            {
+              "id": "4183ccbc",
+              "settings": {
+                "title": "Apakah Anda Sibuk Dan Tidak Waktu untuk Mencuci ?",
+                "header_size": "h3",
+                "align": "right",
+                "title_color": "rgba(0,0,0,0.8)",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "36" },
+                "typography_font_size_mobile": { "unit": "px", "size": "30" },
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "align_mobile": "center",
+                "_padding": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "25",
+                  "isLinked": ""
+                },
+                "align_tablet": "right",
+                "typography_font_weight": "900",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "_margin": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "5",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_padding_tablet": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "2aef658",
+              "settings": {
+                "editor": "<p>In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis pretium. Integer tincidunt. Cras dapibus. Vivamus elementum semper<\/p>",
+                "align": "right",
+                "text_color": "rgba(0,0,0,0.68)",
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_mobile": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "16" },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "2" },
+                "_padding": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "15",
+                  "isLinked": ""
+                },
+                "_padding_tablet": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        },
+        {
+          "id": "324c9858",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "",
+            "content_position": "center",
+            "html_tag": "div"
+          },
+          "elements": [
+            {
+              "id": "78b43520",
+              "settings": {
+                "image": {
+                  "id": "8681",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Section-069-Intro-Img-left.png"
+                },
+                "image_size": "full",
+                "space": { "unit": "%", "size": "80" },
+                "fb_value": "0"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "54a4b6d4",
+      "settings": {
+        "content_width": { "unit": "px", "size": "850" },
+        "gap": "wide",
+        "content_position": "middle",
+        "html_tag": "section",
+        "background_background": "classic",
+        "background_color": "#01a0f8",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_overlay_position": "center center",
+        "background_overlay_repeat": "no-repeat",
+        "background_overlay_size": "cover",
+        "background_overlay_opacity": { "unit": "px", "size": "1" },
+        "background_image": {
+          "id": "8683",
+          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Section-069-Fakta-BG-Img-1.png"
+        },
+        "background_position": "top center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover"
+      },
+      "elements": [
+        {
+          "id": "21e42943",
+          "settings": {
+            "_column_size": "100",
+            "content_position": "center",
+            "html_tag": "div"
+          },
+          "elements": [
+            {
+              "id": "2b61b2e1",
+              "settings": {
+                "title": "Fakta Tentang LaundryAja",
+                "header_size": "h3",
+                "align": "center",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "36" },
+                "typography_font_size_mobile": { "unit": "px", "size": "30" },
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "align_mobile": "center",
+                "_padding": {
+                  "unit": "em",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_tablet": "center",
+                "typography_font_weight": "900",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "7c8d16ee",
+              "settings": {
+                "editor": "<p>In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis pretium. Integer tincidunt cras dapibus Vivamus elementum semper In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo.<\/p>",
+                "align": "center",
+                "text_color": "rgba(255,255,255,0.68)",
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_mobile": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "16" },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "2" },
+                "_padding": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "10",
+                  "bottom": "0",
+                  "left": "10",
+                  "isLinked": ""
+                },
+                "_padding_tablet": {
+                  "unit": "em",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            },
+            {
+              "id": "5de3630c",
+              "settings": {
+                "image": {
+                  "id": "8682",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Section-069-Fakta-Img-center.png"
+                },
+                "image_size": "full",
+                "space_tablet": { "unit": "%", "size": "80" },
+                "space_mobile": { "unit": "%", "size": "100" },
+                "fb_value": "0"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "115a0fae",
+      "settings": {
+        "content_width": { "unit": "px", "size": "850" },
+        "gap": "wide",
+        "content_position": "middle",
+        "html_tag": "section",
+        "background_background": "classic",
+        "background_color": "#fafafa",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_overlay_position": "center center",
+        "background_overlay_repeat": "no-repeat",
+        "background_overlay_size": "cover",
+        "background_overlay_opacity": { "unit": "px", "size": "1" },
+        "background_position": "top center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover"
+      },
+      "elements": [
+        {
+          "id": "2a60cffa",
+          "settings": {
+            "_column_size": "100",
+            "content_position": "center",
+            "html_tag": "div",
+            "padding": {
+              "unit": "em",
+              "top": "1.2",
+              "right": "1.2",
+              "bottom": "0",
+              "left": "1.2",
+              "isLinked": ""
+            }
+          },
+          "elements": [
+            {
+              "id": "5202398b",
+              "settings": {
+                "title": "Tentang Kami",
+                "header_size": "h3",
+                "align": "center",
+                "title_color": "rgba(0,0,0,0.8)",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "36" },
+                "typography_font_size_mobile": { "unit": "px", "size": "30" },
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "align_mobile": "center",
+                "_padding": {
+                  "unit": "em",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_tablet": "center",
+                "typography_font_weight": "900",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "4f32172",
+              "settings": {
+                "editor": "<p>In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis pretium. Integer tincidunt cras dapibus Vivamus elementum semper In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo.<\/p>",
+                "align": "center",
+                "text_color": "rgba(0,0,0,0.68)",
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_mobile": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "16" },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "2" },
+                "_padding": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "10",
+                  "bottom": "0",
+                  "left": "10",
+                  "isLinked": ""
+                },
+                "_padding_tablet": {
+                  "unit": "em",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            },
+            {
+              "id": "53510429",
+              "settings": {
+                "image": {
+                  "id": "8684",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Section-069-Tentang-Img-center.png"
+                },
+                "image_size": "full",
+                "space_tablet": { "unit": "%", "size": "80" },
+                "space_mobile": { "unit": "%", "size": "100" },
+                "_margin": {
+                  "unit": "%",
+                  "top": "10",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "fb_value": "0"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "66f09e29",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "html_tag": "section",
+        "structure": "20",
+        "background_background": "classic",
+        "background_color": "#eaf8ff",
+        "background_overlay_background": "classic",
+        "background_overlay_image": {
+          "id": "8687",
+          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Section-069-Kelebihan-BG-Img-overlay.png"
+        },
+        "background_overlay_position": "top right",
+        "background_overlay_repeat": "no-repeat",
+        "background_overlay_size": "cover",
+        "background_overlay_opacity": { "unit": "px", "size": "1" },
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "6b4d5cc1",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "40",
+            "_inline_size_tablet": "50",
+            "content_position": "center",
+            "html_tag": "div",
+            "padding_tablet": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "40",
+              "isLinked": ""
+            }
+          },
+          "elements": [
+            {
+              "id": "1fd62716",
+              "settings": {
+                "title": "Kelebihan LaundryAja",
+                "header_size": "h3",
+                "align": "left",
+                "title_color": "rgba(0,0,0,0.8)",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "36" },
+                "typography_font_size_mobile": { "unit": "px", "size": "30" },
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "align_mobile": "center",
+                "_padding": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_tablet": "left",
+                "typography_font_weight": "900",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "_margin": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "5",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_padding_tablet": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "572b395a",
+              "settings": {
+                "editor": "<p>In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis pretium. Integer tincidunt cras dapibus<\/p>",
+                "align": "left",
+                "text_color": "rgba(0,0,0,0.68)",
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_mobile": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "16" },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "2" },
+                "_padding": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "_padding_tablet": {
+                  "unit": "em",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "align_tablet": "left"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            },
+            {
+              "id": "37bebc23",
+              "settings": {
+                "image": {
+                  "id": "8685",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/icon-fashion-blue.png"
+                },
+                "title_text": "Cuciah Bersih dan Pelayanan Baik",
+                "description_text": "",
+                "position": "left",
+                "title_size": "div",
+                "image_space": { "unit": "px", "size": "20" },
+                "image_size": { "unit": "%", "size": "35" },
+                "text_align": "left",
+                "text_align_mobile": "center",
+                "content_vertical_alignment": "middle",
+                "title_bottom_space": { "unit": "px", "size": "0" },
+                "title_color": "#1b1b1b",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Nunito Sans",
+                "title_typography_font_size": { "unit": "px", "size": "18" },
+                "title_typography_font_weight": "bold",
+                "title_typography_text_transform": "capitalize",
+                "title_typography_font_style": "normal",
+                "title_typography_text_decoration": "none",
+                "title_typography_line_height": { "unit": "em", "size": "1.5" },
+                "_padding": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "35",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_padding_tablet": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "image_space_tablet": { "unit": "px", "size": "0" },
+                "title_bottom_space_tablet": { "unit": "px", "size": "0" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image-box",
+              "elType": "widget"
+            },
+            {
+              "id": "56c4791f",
+              "settings": {
+                "image": {
+                  "id": "8685",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/icon-fashion-blue.png"
+                },
+                "title_text": "Harga Ramah dikantong",
+                "description_text": "",
+                "position": "left",
+                "title_size": "div",
+                "image_space": { "unit": "px", "size": "20" },
+                "image_size": { "unit": "%", "size": "35" },
+                "text_align": "left",
+                "text_align_mobile": "center",
+                "content_vertical_alignment": "middle",
+                "title_bottom_space": { "unit": "px", "size": "0" },
+                "title_color": "#1b1b1b",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Nunito Sans",
+                "title_typography_font_size": { "unit": "px", "size": "18" },
+                "title_typography_font_weight": "bold",
+                "title_typography_text_transform": "capitalize",
+                "title_typography_font_style": "normal",
+                "title_typography_text_decoration": "none",
+                "title_typography_line_height": { "unit": "em", "size": "1.5" },
+                "_padding": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "35",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_padding_tablet": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "image_space_tablet": { "unit": "px", "size": "0" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image-box",
+              "elType": "widget"
+            },
+            {
+              "id": "71c6ab7f",
+              "settings": {
+                "image": {
+                  "id": "8685",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/icon-fashion-blue.png"
+                },
+                "title_text": "Cucian bersih dan dapat diantar",
+                "description_text": "",
+                "position": "left",
+                "title_size": "div",
+                "image_space": { "unit": "px", "size": "20" },
+                "image_size": { "unit": "%", "size": "35" },
+                "text_align": "left",
+                "text_align_mobile": "center",
+                "content_vertical_alignment": "middle",
+                "title_bottom_space": { "unit": "px", "size": "0" },
+                "title_color": "#1b1b1b",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Nunito Sans",
+                "title_typography_font_size": { "unit": "px", "size": "18" },
+                "title_typography_font_weight": "bold",
+                "title_typography_text_transform": "capitalize",
+                "title_typography_font_style": "normal",
+                "title_typography_text_decoration": "none",
+                "title_typography_line_height": { "unit": "em", "size": "1.5" },
+                "_padding": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "35",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_padding_tablet": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "image_space_tablet": { "unit": "px", "size": "0" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image-box",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        },
+        {
+          "id": "d84960d",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "60",
+            "_inline_size_tablet": "50",
+            "content_position": "center",
+            "html_tag": "div",
+            "padding": {
+              "unit": "em",
+              "top": "0",
+              "right": "1.2",
+              "bottom": "0",
+              "left": "1.2",
+              "isLinked": ""
+            }
+          },
+          "elements": [
+            {
+              "id": "4bab2107",
+              "settings": {
+                "image": {
+                  "id": "8686",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Section-069-Kelebihan-Img-right.png"
+                },
+                "image_size": "full",
+                "space": { "unit": "%", "size": "80" },
+                "space_tablet": { "unit": "%", "size": "80" },
+                "space_mobile": { "unit": "%", "size": "100" },
+                "_margin": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_margin_mobile": {
+                  "unit": "%",
+                  "top": "15",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "fb_value": "0"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "72791757",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "html_tag": "section",
+        "structure": "20",
+        "background_background": "classic",
+        "background_color": "#fbfbfb",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": ""
+        },
+        "padding_tablet": {
+          "unit": "em",
+          "top": "4.5",
+          "right": "0",
+          "bottom": "4.5",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "7ab31c43",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "49.953",
+            "content_position": "center",
+            "html_tag": "div"
+          },
+          "elements": [
+            {
+              "id": "5c71289c",
+              "settings": {
+                "image": {
+                  "id": "8688",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Section-069-Keuntungan-Img-left.png"
+                },
+                "image_size": "full",
+                "space": { "unit": "%", "size": "75" },
+                "fb_value": "0"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        },
+        {
+          "id": "6b1e8905",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "50.047",
+            "content_position": "center",
+            "html_tag": "div"
+          },
+          "elements": [
+            {
+              "id": "725881e3",
+              "settings": {
+                "title": "Keuntungan Mencuci Baju<br>Di LaundryAja",
+                "header_size": "h3",
+                "align": "left",
+                "title_color": "rgba(0,0,0,0.8)",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "36" },
+                "typography_font_size_mobile": { "unit": "px", "size": "30" },
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "align_mobile": "center",
+                "_padding": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_tablet": "left",
+                "typography_font_weight": "900",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "_margin": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "5",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_padding_tablet": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "200b27f7",
+              "settings": {
+                "editor": "<p>In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis pretium. Integer tincidunt. Cras dapibus. Vivamus elementum semper Aenean vulputate eleifend tellus. Aenean leo ligula, porttitor eu, consequat vitae<\/p>",
+                "align": "left",
+                "text_color": "rgba(0,0,0,0.68)",
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_mobile": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "16" },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "2" },
+                "_padding": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "_padding_tablet": {
+                  "unit": "em",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "align_tablet": "left"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "73b7ab49",
+      "settings": {
+        "gap": "wide",
+        "html_tag": "section",
+        "structure": "20",
+        "background_color": "#fbfbfb",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": ""
+        },
+        "padding_tablet": {
+          "unit": "em",
+          "top": "4.5",
+          "right": "0",
+          "bottom": "4.5",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "2dd653fd",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "30.028",
+            "content_position": "top",
+            "html_tag": "div",
+            "_inline_size_tablet": "40"
+          },
+          "elements": [
+            {
+              "id": "7e4b4968",
+              "settings": {
+                "title": "Testimoni Pelanggan",
+                "header_size": "h3",
+                "align": "left",
+                "title_color": "rgba(0,0,0,0.8)",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "36" },
+                "typography_font_size_mobile": { "unit": "px", "size": "30" },
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "align_mobile": "center",
+                "_padding": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_tablet": "left",
+                "typography_font_weight": "900",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "_margin": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "5",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_padding_tablet": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "1de41ab5",
+              "settings": {
+                "editor": "<p>In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis<\/p>",
+                "align": "left",
+                "text_color": "rgba(0,0,0,0.68)",
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_mobile": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "16" },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "2" },
+                "_padding": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "_padding_tablet": {
+                  "unit": "em",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "align_tablet": "left"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        },
+        {
+          "id": "ae332c9",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "69.972",
+            "content_position": "top",
+            "html_tag": "div",
+            "padding": {
+              "unit": "em",
+              "top": "0",
+              "right": "1.2",
+              "bottom": "0",
+              "left": "1.2",
+              "isLinked": ""
+            },
+            "_inline_size_tablet": "60"
+          },
+          "elements": [
+            {
+              "id": "28fb81ea",
+              "settings": {
+                "content_width": { "unit": "px", "size": "600" },
+                "structure": "20",
+                "background_background": "classic",
+                "background_color": "#f8f8f8",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "15",
+                  "bottom": "15",
+                  "left": "15",
+                  "isLinked": "1"
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "25",
+                  "right": "0",
+                  "bottom": "25",
+                  "left": "0",
+                  "isLinked": "1"
+                },
+                "padding": {
+                  "unit": "em",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [
+                {
+                  "id": "58274e50",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "30",
+                    "content_position": "top",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "5bf00347",
+                      "settings": {
+                        "image": {
+                          "id": "8689",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Section-069-Testi-User-Img-1.png"
+                        },
+                        "image_size": "full",
+                        "fb_value": "0"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "71de91f9",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "70",
+                    "content_position": "top",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "5baaa3d4",
+                      "settings": {
+                        "image": { "url": "", "id": "" },
+                        "title_text": "Alvaro Jimmy",
+                        "description_text": "Pelanggan",
+                        "title_size": "div",
+                        "image_size": { "unit": "%", "size": "0" },
+                        "text_align": "left",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": { "unit": "px", "size": "5" },
+                        "title_color": "rgba(0,0,0,0.7)",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Exo",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "18"
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5"
+                        },
+                        "description_color": "rgba(27,27,27,0.68)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "14"
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5"
+                        },
+                        "position": "left",
+                        "image_space": { "unit": "px", "size": "0" },
+                        "text_align_mobile": "center"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "99bfa7b",
+                      "settings": {
+                        "editor": "<p>In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis pretium. Integer tincidunt. Cras dapibus vivamus<\/p>",
+                        "align": "left",
+                        "text_color": "rgba(0,0,0,0.68)",
+                        "_margin": {
+                          "unit": "%",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "align_mobile": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "normal",
+                        "typography_text_transform": "none",
+                        "typography_font_style": "normal",
+                        "typography_line_height": { "unit": "em", "size": "2" },
+                        "_padding": {
+                          "unit": "%",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "em",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "align_tablet": "left"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "2d945e0d",
+              "settings": {
+                "content_width": { "unit": "px", "size": "600" },
+                "structure": "20",
+                "background_background": "classic",
+                "background_color": "#f8f8f8",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "15",
+                  "bottom": "15",
+                  "left": "15",
+                  "isLinked": "1"
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "25",
+                  "right": "0",
+                  "bottom": "25",
+                  "left": "0",
+                  "isLinked": "1"
+                },
+                "padding": {
+                  "unit": "em",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [
+                {
+                  "id": "63ecc7a7",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "30",
+                    "content_position": "top",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "7a529793",
+                      "settings": {
+                        "image": {
+                          "id": "8690",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Section-069-Testi-User-Img-2.png"
+                        },
+                        "image_size": "full",
+                        "fb_value": "0"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "3b6b916f",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "70",
+                    "content_position": "top",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "47eb3803",
+                      "settings": {
+                        "image": { "url": "", "id": "" },
+                        "title_text": "rey kelp",
+                        "description_text": "Pelanggan",
+                        "title_size": "div",
+                        "image_size": { "unit": "%", "size": "0" },
+                        "text_align": "left",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": { "unit": "px", "size": "5" },
+                        "title_color": "rgba(0,0,0,0.7)",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Exo",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "18"
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5"
+                        },
+                        "description_color": "rgba(27,27,27,0.68)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "14"
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5"
+                        },
+                        "position": "left",
+                        "image_space": { "unit": "px", "size": "0" },
+                        "text_align_mobile": "center"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "41d76082",
+                      "settings": {
+                        "editor": "<p>In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis pretium. Integer tincidunt. Cras dapibus vivamus<\/p>",
+                        "align": "left",
+                        "text_color": "rgba(0,0,0,0.68)",
+                        "_margin": {
+                          "unit": "%",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "align_mobile": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "normal",
+                        "typography_text_transform": "none",
+                        "typography_font_style": "normal",
+                        "typography_line_height": { "unit": "em", "size": "2" },
+                        "_padding": {
+                          "unit": "%",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "em",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "align_tablet": "left"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "f72dfa0",
+              "settings": {
+                "content_width": { "unit": "px", "size": "600" },
+                "structure": "20",
+                "background_background": "classic",
+                "background_color": "#f8f8f8",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "15",
+                  "bottom": "15",
+                  "left": "15",
+                  "isLinked": "1"
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "25",
+                  "right": "0",
+                  "bottom": "25",
+                  "left": "0",
+                  "isLinked": "1"
+                },
+                "padding": {
+                  "unit": "em",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [
+                {
+                  "id": "3d4def7f",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "30",
+                    "content_position": "top",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "3430724e",
+                      "settings": {
+                        "image": {
+                          "id": "8691",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Section-069-Testi-User-Img-3.png"
+                        },
+                        "image_size": "full",
+                        "fb_value": "0"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "53226765",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "70",
+                    "content_position": "top",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "443a6e49",
+                      "settings": {
+                        "image": { "url": "", "id": "" },
+                        "title_text": "lina tan",
+                        "description_text": "Pelanggan",
+                        "title_size": "div",
+                        "image_size": { "unit": "%", "size": "0" },
+                        "text_align": "left",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": { "unit": "px", "size": "5" },
+                        "title_color": "rgba(0,0,0,0.7)",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Exo",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "18"
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5"
+                        },
+                        "description_color": "rgba(27,27,27,0.68)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "14"
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5"
+                        },
+                        "position": "left",
+                        "image_space": { "unit": "px", "size": "0" },
+                        "text_align_mobile": "center"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "6349b5ac",
+                      "settings": {
+                        "editor": "<p>In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis pretium. Integer tincidunt. Cras dapibus vivamus<\/p>",
+                        "align": "left",
+                        "text_color": "rgba(0,0,0,0.68)",
+                        "_margin": {
+                          "unit": "%",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "align_mobile": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "normal",
+                        "typography_text_transform": "none",
+                        "typography_font_style": "normal",
+                        "typography_line_height": { "unit": "em", "size": "2" },
+                        "_padding": {
+                          "unit": "%",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "em",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "align_tablet": "left"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "431e47d4",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "html_tag": "section",
+        "structure": "20",
+        "background_background": "classic",
+        "background_color": "#eaf8ff",
+        "padding": {
+          "unit": "px",
+          "top": "",
+          "right": "",
+          "bottom": "",
+          "left": "",
+          "isLinked": ""
+        },
+        "padding_mobile": {
+          "unit": "em",
+          "top": "4.5",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": ""
+        },
+        "reverse_order_mobile": "reverse-mobile"
+      },
+      "elements": [
+        {
+          "id": "1419a645",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "34.986",
+            "content_position": "bottom",
+            "html_tag": "div",
+            "padding": {
+              "unit": "em",
+              "top": "0",
+              "right": "1.5",
+              "bottom": "0",
+              "left": "1.5",
+              "isLinked": ""
+            }
+          },
+          "elements": [
+            {
+              "id": "3dc95e2",
+              "settings": {
+                "image": {
+                  "id": "8692",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/free_iphonex_mockup-laundry.png"
+                },
+                "image_size": "full",
+                "_margin": {
+                  "unit": "%",
+                  "top": "-35",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "space_tablet": { "unit": "%", "size": "100" },
+                "space_mobile": { "unit": "%", "size": "75" },
+                "_margin_mobile": {
+                  "unit": "%",
+                  "top": "7",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "fb_value": "0"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        },
+        {
+          "id": "4a3b7289",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "65.014",
+            "content_position": "center",
+            "html_tag": "div"
+          },
+          "elements": [
+            {
+              "id": "3c6b301e",
+              "settings": {
+                "title": "download aplikasinya sekarang",
+                "header_size": "h3",
+                "align": "center",
+                "title_color": "rgba(0,0,0,0.8)",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "36" },
+                "typography_font_size_mobile": { "unit": "px", "size": "30" },
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "align_mobile": "center",
+                "_padding": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_tablet": "center",
+                "typography_font_weight": "900",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "_padding_tablet": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "typography_font_size_tablet": { "unit": "px", "size": "28" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "76c8d456",
+              "settings": {
+                "title": "Dapatkan Bonus Voucher<br>gratis 3x cuci dan promo lainnya",
+                "header_size": "h4",
+                "align": "center",
+                "title_color": "#000000",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "30" },
+                "typography_font_weight": "bold",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "typography_font_size_tablet": { "unit": "px", "size": "24" },
+                "typography_font_size_mobile": { "unit": "px", "size": "20" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "77552a27",
+              "settings": {
+                "content_width": { "unit": "px", "size": "500" },
+                "content_position": "middle",
+                "html_tag": "div",
+                "structure": "20"
+              },
+              "elements": [
+                {
+                  "id": "59783659",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "",
+                    "_inline_size_mobile": "50",
+                    "content_position": "center",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "26af9bb5",
+                      "settings": {
+                        "image": {
+                          "id": "8693",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/apple-icon.png"
+                        },
+                        "image_size": "full",
+                        "link": {
+                          "url": "https:\/\/www.google.com",
+                          "is_external": "",
+                          "nofollow": ""
+                        },
+                        "align": "right",
+                        "align_mobile": "center",
+                        "space_tablet": { "unit": "%", "size": "70" },
+                        "space_mobile": { "unit": "%", "size": "100" },
+                        "fb_value": "0"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "2228103b",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "",
+                    "_inline_size_mobile": "50"
+                  },
+                  "elements": [
+                    {
+                      "id": "724aaeb5",
+                      "settings": {
+                        "image": {
+                          "id": "8694",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/google-play-icon.png"
+                        },
+                        "image_size": "full",
+                        "link": {
+                          "url": "https:\/\/www.google.com",
+                          "is_external": "",
+                          "nofollow": ""
+                        },
+                        "align": "left",
+                        "align_mobile": "center",
+                        "space_tablet": { "unit": "%", "size": "70" },
+                        "space_mobile": { "unit": "%", "size": "100" },
+                        "fb_value": "0"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "45a314ff",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "html_tag": "section",
+        "background_background": "classic",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_overlay_position": "center center",
+        "background_overlay_repeat": "no-repeat",
+        "background_overlay_size": "cover",
+        "background_overlay_opacity": { "unit": "px", "size": "1" },
+        "background_position": "top center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover"
+      },
+      "elements": [
+        {
+          "id": "729c6a03",
+          "settings": {
+            "_column_size": "100",
+            "content_position": "center",
+            "html_tag": "div",
+            "padding": {
+              "unit": "em",
+              "top": "1.2",
+              "right": "1.2",
+              "bottom": "0",
+              "left": "1.2",
+              "isLinked": ""
+            }
+          },
+          "elements": [
+            {
+              "id": "1d2b580b",
+              "settings": {
+                "title": "Mengapa Banyak Orang<br>Memilih LaundryAja",
+                "header_size": "h3",
+                "align": "center",
+                "title_color": "rgba(0,0,0,0.8)",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "36" },
+                "typography_font_size_mobile": { "unit": "px", "size": "30" },
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "align_mobile": "center",
+                "_padding": {
+                  "unit": "em",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_tablet": "center",
+                "typography_font_weight": "900",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "72aa0c0c",
+              "settings": {
+                "gap": "wide",
+                "content_position": "middle",
+                "html_tag": "div",
+                "structure": "30",
+                "margin": {
+                  "unit": "%",
+                  "top": "5",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "16adaa14",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "html_tag": "div",
+                    "padding": {
+                      "unit": "em",
+                      "top": "0",
+                      "right": "3",
+                      "bottom": "0",
+                      "left": "3",
+                      "isLinked": ""
+                    },
+                    "padding_tablet": {
+                      "unit": "em",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": ""
+                    },
+                    "padding_mobile": {
+                      "unit": "em",
+                      "top": "1.5",
+                      "right": "2.5",
+                      "bottom": "1.5",
+                      "left": "2.5",
+                      "isLinked": ""
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "5fb1b5f9",
+                      "settings": {
+                        "image": {
+                          "id": "8695",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/no-1_blue.png"
+                        },
+                        "title_text": "Mengutamakan kebersihan cucian pelanggan",
+                        "description_text": "",
+                        "position": "right",
+                        "title_size": "div",
+                        "image_space": { "unit": "px", "size": "25" },
+                        "image_size": { "unit": "%", "size": "29" },
+                        "text_align": "right",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": { "unit": "px", "size": "0" },
+                        "title_color": "#1b1b1b",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Nunito Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "18"
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5"
+                        },
+                        "_padding": {
+                          "unit": "%",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "%",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "image_space_mobile": { "unit": "px", "size": "10" },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "50",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "35",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "651b82e1",
+                      "settings": {
+                        "image": {
+                          "id": "8696",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/no-2_blue.png"
+                        },
+                        "title_text": "Pegawai yang terlatih",
+                        "description_text": "",
+                        "position": "right",
+                        "title_size": "div",
+                        "image_space": { "unit": "px", "size": "25" },
+                        "image_size": { "unit": "%", "size": "29" },
+                        "text_align": "right",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": { "unit": "px", "size": "0" },
+                        "title_color": "#1b1b1b",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Nunito Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "18"
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5"
+                        },
+                        "_padding": {
+                          "unit": "%",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "%",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "image_space_mobile": { "unit": "px", "size": "10" }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "59f6f3ea",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "3221d2fd",
+                      "settings": {
+                        "image": {
+                          "id": "8697",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Section-069-Why-Img-center.png"
+                        },
+                        "image_size": "full",
+                        "space": { "unit": "%", "size": "85" },
+                        "fb_value": "0"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "49e45e3b",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "html_tag": "div",
+                    "padding": {
+                      "unit": "em",
+                      "top": "0",
+                      "right": "3",
+                      "bottom": "0",
+                      "left": "3",
+                      "isLinked": ""
+                    },
+                    "padding_tablet": {
+                      "unit": "em",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": ""
+                    },
+                    "padding_mobile": {
+                      "unit": "em",
+                      "top": "1.5",
+                      "right": "2.5",
+                      "bottom": "1.5",
+                      "left": "2.5",
+                      "isLinked": ""
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "5327b13f",
+                      "settings": {
+                        "image": {
+                          "id": "8698",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/no-3_blue.png"
+                        },
+                        "title_text": "Cucian cepat kering dan bisa diambil esok hari",
+                        "description_text": "",
+                        "position": "left",
+                        "title_size": "div",
+                        "image_space": { "unit": "px", "size": "25" },
+                        "image_size": { "unit": "%", "size": "29" },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": { "unit": "px", "size": "0" },
+                        "title_color": "#1b1b1b",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Nunito Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "18"
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5"
+                        },
+                        "_padding": {
+                          "unit": "%",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "%",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "image_space_mobile": { "unit": "px", "size": "10" },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "50",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "3d4617da",
+                      "settings": {
+                        "image": {
+                          "id": "8699",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/no-4_blue.png"
+                        },
+                        "title_text": "Garansi uang kembali jika cucian anda masih kotor",
+                        "description_text": "",
+                        "position": "left",
+                        "title_size": "div",
+                        "image_space": { "unit": "px", "size": "25" },
+                        "image_size": { "unit": "%", "size": "29" },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": { "unit": "px", "size": "0" },
+                        "title_color": "#1b1b1b",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Nunito Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "18"
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5"
+                        },
+                        "_padding": {
+                          "unit": "%",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "%",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "image_space_mobile": { "unit": "px", "size": "10" }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "181ee7c5",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "html_tag": "section",
+        "structure": "20",
+        "background_background": "classic",
+        "background_color": "#01a0f8",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "5fe9fa30",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "",
+            "content_position": "center",
+            "html_tag": "div"
+          },
+          "elements": [
+            {
+              "id": "56f65cba",
+              "settings": {
+                "title": "Harga Cuci di LaundryAja",
+                "header_size": "h3",
+                "align": "center",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "36" },
+                "typography_font_size_mobile": { "unit": "px", "size": "30" },
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "align_mobile": "center",
+                "_padding": {
+                  "unit": "em",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_tablet": "center",
+                "typography_font_weight": "900",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "599130f2",
+              "settings": {
+                "editor": "<p>In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis pretium,\u00a0Nullam dictum felis eu pede mollis pretium<\/p>",
+                "align": "center",
+                "text_color": "rgba(255,255,255,0.68)",
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_mobile": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "16" },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "2" },
+                "_padding": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "_padding_tablet": {
+                  "unit": "em",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            },
+            {
+              "id": "39efb99",
+              "settings": {
+                "intro": "Diskon 50% akan Berakhir Dalam :",
+                "day": "20",
+                "month": "12",
+                "year": "2030",
+                "hours": "6",
+                "label_days": "Hari",
+                "label_hours": "Jam",
+                "label_minutes": "Menit",
+                "label_seconds": "Detik",
+                "intro_color": "#ffffff",
+                "intro_typography_typography": "custom",
+                "intro_typography_font_family": "Roboto",
+                "intro_typography_font_size": { "unit": "px", "size": "20" },
+                "intro_typography_font_weight": "400",
+                "intro_typography_text_transform": "uppercase",
+                "intro_typography_font_style": "normal",
+                "intro_typography_text_decoration": "none",
+                "intro_typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": "18"
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "countdown_simple",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        },
+        {
+          "id": "61f51823",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "",
+            "content_position": "center",
+            "html_tag": "div",
+            "background_background": "classic",
+            "background_color": "#ffffff",
+            "margin": {
+              "unit": "px",
+              "top": "25",
+              "right": "25",
+              "bottom": "25",
+              "left": "25",
+              "isLinked": "1"
+            },
+            "padding": {
+              "unit": "em",
+              "top": "5",
+              "right": "5",
+              "bottom": "5",
+              "left": "5",
+              "isLinked": "1"
+            },
+            "padding_tablet": {
+              "unit": "em",
+              "top": "2",
+              "right": "2",
+              "bottom": "2",
+              "left": "2",
+              "isLinked": "1"
+            }
+          },
+          "elements": [
+            {
+              "id": "1bf08e60",
+              "settings": {
+                "title": "Gunakan Voucher Diskon untuk<br>mendapatkan potongan harga 50%",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "rgba(0,0,0,0.7)",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "18" },
+                "typography_font_weight": "900",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_text_decoration": "none",
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "typography_font_size_tablet": { "unit": "px", "size": "16" },
+                "typography_font_size_mobile": { "unit": "px", "size": "18" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "50ec11c8",
+              "settings": {
+                "title": "20.000\/Kg",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "rgba(0,0,0,0.6)",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "30" },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "none",
+                "typography_font_style": "oblique",
+                "typography_text_decoration": "line-through",
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "typography_font_size_tablet": { "unit": "px", "size": "24" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "15930d17",
+              "settings": {
+                "title": "10.000\/Kg",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "#01a0f8",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "60" },
+                "typography_font_weight": "900",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "typography_font_size_tablet": { "unit": "px", "size": "42" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "79ccf54",
+              "settings": {
+                "text": "Laundry Sekarang",
+                "align": "center",
+                "size": "lg",
+                "background_color": "#81f28b",
+                "hover_color": "#3a753f",
+                "button_background_hover_color": "rgba(255,133,63,0)",
+                "hover_animation": "grow",
+                "button_text_color": "#3a753f",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "90",
+                  "right": "90",
+                  "bottom": "90",
+                  "left": "90",
+                  "isLinked": "1"
+                },
+                "align_mobile": "center",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": "1"
+                },
+                "border_color": "#81f28b",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "18" },
+                "typography_font_weight": "bold",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "fb_value": "0"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "button",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "58520323",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "html_tag": "section",
+        "structure": "20",
+        "background_background": "classic",
+        "background_color": "#fbfbfb",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "35aaf0e7",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "50.047",
+            "content_position": "center",
+            "html_tag": "div"
+          },
+          "elements": [
+            {
+              "id": "564f545a",
+              "settings": {
+                "title": "Kerugian Jika Anda Tidak cuci di LaundryAja sekarang juga",
+                "header_size": "h3",
+                "align": "left",
+                "title_color": "rgba(0,0,0,0.8)",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "36" },
+                "typography_font_size_mobile": { "unit": "px", "size": "30" },
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "align_mobile": "center",
+                "_padding": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_tablet": "left",
+                "typography_font_weight": "900",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "_margin": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "5",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_padding_tablet": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "277d8a14",
+              "settings": {
+                "editor": "<p>In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis pretium. Integer tincidunt. Cras dapibus. Vivamus elementum semper Aenean vulputate eleifend tellus. Aenean leo ligula, porttitor eu, consequat vitae<\/p>",
+                "align": "left",
+                "text_color": "rgba(0,0,0,0.68)",
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_mobile": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "16" },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "2" },
+                "_padding": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "_padding_tablet": {
+                  "unit": "em",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "align_tablet": "left"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        },
+        {
+          "id": "4942a999",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "49.953",
+            "content_position": "center",
+            "html_tag": "div"
+          },
+          "elements": [
+            {
+              "id": "1640f47e",
+              "settings": {
+                "image": {
+                  "id": "8700",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Section-069-Kerugian-Img-right.png"
+                },
+                "image_size": "full",
+                "fb_value": "0"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "7977a406",
+      "settings": {
+        "content_width": { "unit": "px", "size": "850" },
+        "gap": "wide",
+        "content_position": "middle",
+        "html_tag": "section",
+        "background_background": "classic",
+        "background_color": "#fafafa",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_overlay_position": "center center",
+        "background_overlay_repeat": "no-repeat",
+        "background_overlay_size": "cover",
+        "background_overlay_opacity": { "unit": "px", "size": "1" },
+        "background_position": "top center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover",
+        "padding_tablet": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "52c93741",
+          "settings": {
+            "_column_size": "100",
+            "content_position": "center",
+            "html_tag": "div",
+            "padding": {
+              "unit": "em",
+              "top": "3",
+              "right": "3",
+              "bottom": "3",
+              "left": "3",
+              "isLinked": "1"
+            },
+            "background_background": "classic",
+            "background_color": "#eaf8ff",
+            "padding_mobile": {
+              "unit": "em",
+              "top": "2",
+              "right": "2",
+              "bottom": "2",
+              "left": "2",
+              "isLinked": "1"
+            }
+          },
+          "elements": [
+            {
+              "id": "6b8448f5",
+              "settings": {
+                "image": {
+                  "id": "463",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/money-back.png"
+                },
+                "fb_value": "0"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            },
+            {
+              "id": "6a57161a",
+              "settings": {
+                "title": "30-Day Money Back Guarantee",
+                "header_size": "h5",
+                "align": "center",
+                "title_color": "rgba(0,0,0,0.8)",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "24" },
+                "typography_font_size_mobile": { "unit": "px", "size": "24" },
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "align_mobile": "center",
+                "_padding": {
+                  "unit": "em",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_tablet": "center",
+                "typography_font_weight": "900",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "68a7143d",
+              "settings": {
+                "editor": "<p>In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis pretium. Integer tincidunt. Cras dapibus. Vivamus elementum semper Aenean vulputate eleifend tellus. Aenean leo ligula, porttitor eu, consequat vitae<\/p>",
+                "align": "center",
+                "text_color": "rgba(0,0,0,0.68)",
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_mobile": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "16" },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "2" },
+                "_padding": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "10",
+                  "bottom": "0",
+                  "left": "10",
+                  "isLinked": ""
+                },
+                "_padding_tablet": {
+                  "unit": "em",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "42eaec6d",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "html_tag": "section",
+        "background_background": "classic",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "100",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_overlay_position": "center center",
+        "background_overlay_repeat": "no-repeat",
+        "background_overlay_size": "cover",
+        "background_overlay_opacity": { "unit": "px", "size": "1" },
+        "background_position": "top center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover",
+        "padding_mobile": {
+          "unit": "em",
+          "top": "4",
+          "right": "0",
+          "bottom": "7",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "7e618263",
+          "settings": {
+            "_column_size": "100",
+            "content_position": "center",
+            "html_tag": "div",
+            "padding": {
+              "unit": "em",
+              "top": "1.2",
+              "right": "1.2",
+              "bottom": "0",
+              "left": "1.2",
+              "isLinked": ""
+            }
+          },
+          "elements": [
+            {
+              "id": "19b26428",
+              "settings": {
+                "title": "Pertanyaan Yang sering ditanyakan",
+                "header_size": "h3",
+                "align": "center",
+                "title_color": "rgba(0,0,0,0.8)",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "36" },
+                "typography_font_size_mobile": { "unit": "px", "size": "30" },
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "align_mobile": "center",
+                "_padding": {
+                  "unit": "em",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_tablet": "center",
+                "typography_font_weight": "900",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "52965536",
+              "settings": {
+                "content_position": "middle",
+                "html_tag": "div",
+                "structure": "20",
+                "margin": {
+                  "unit": "%",
+                  "top": "5",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "65365ae4",
+                  "settings": { "_column_size": "50", "_inline_size": "" },
+                  "elements": [
+                    {
+                      "id": "139078f",
+                      "settings": {
+                        "title": "Apakah ada laundryAja di daerah jakarta?",
+                        "header_size": "p",
+                        "align": "left",
+                        "title_color": "rgba(0,0,0,0.7)",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "900",
+                        "typography_text_transform": "none",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5"
+                        },
+                        "align_mobile": "center"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "4e16a4a5",
+                      "settings": {
+                        "editor": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque dictum auctor erat, in egestas neque elementum vel ellentesque<\/p>",
+                        "align": "left",
+                        "text_color": "rgba(0,0,0,0.68)",
+                        "_margin": {
+                          "unit": "%",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "7",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "align_mobile": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "normal",
+                        "typography_text_transform": "none",
+                        "typography_font_style": "normal",
+                        "typography_line_height": { "unit": "em", "size": "2" },
+                        "_padding": {
+                          "unit": "%",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "em",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "align_tablet": "left"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "67b1f91",
+                      "settings": {
+                        "title": "Bagaimana jika cucian rusak\/sobek sebelum diantar?",
+                        "header_size": "p",
+                        "align": "left",
+                        "title_color": "rgba(0,0,0,0.7)",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "900",
+                        "typography_text_transform": "none",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5"
+                        },
+                        "align_mobile": "center"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "3332a8d1",
+                      "settings": {
+                        "editor": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque dictum auctor erat, in egestas neque elementum vel ellentesque<\/p>",
+                        "align": "left",
+                        "text_color": "rgba(0,0,0,0.68)",
+                        "_margin": {
+                          "unit": "%",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "7",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "align_mobile": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "normal",
+                        "typography_text_transform": "none",
+                        "typography_font_style": "normal",
+                        "typography_line_height": { "unit": "em", "size": "2" },
+                        "_padding": {
+                          "unit": "%",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "em",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "align_tablet": "left"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "49026283",
+                      "settings": {
+                        "title": "Apakah disini menerima jemput pakaian kotor?",
+                        "header_size": "p",
+                        "align": "left",
+                        "title_color": "rgba(0,0,0,0.7)",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "900",
+                        "typography_text_transform": "none",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5"
+                        },
+                        "align_mobile": "center"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "76547464",
+                      "settings": {
+                        "editor": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque dictum auctor erat, in egestas neque elementum vel ellentesque<\/p>",
+                        "align": "left",
+                        "text_color": "rgba(0,0,0,0.68)",
+                        "_margin": {
+                          "unit": "%",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "7",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "align_mobile": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "normal",
+                        "typography_text_transform": "none",
+                        "typography_font_style": "normal",
+                        "typography_line_height": { "unit": "em", "size": "2" },
+                        "_padding": {
+                          "unit": "%",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "em",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "align_tablet": "left"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "32b11b69",
+                  "settings": { "_column_size": "50", "_inline_size": "" },
+                  "elements": [
+                    {
+                      "id": "7cdce4f4",
+                      "settings": {
+                        "image": {
+                          "id": "8702",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Section-069-FAQ-Img-right.png"
+                        },
+                        "image_size": "full",
+                        "fb_value": "0"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "48946adc",
+      "settings": {
+        "content_width": { "unit": "px", "size": "750" },
+        "content_position": "middle",
+        "background_background": "classic",
+        "background_color": "#01a0f8",
+        "background_position": "center left",
+        "background_attachment": "fixed",
+        "background_repeat": "no-repeat",
+        "border_radius": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": ""
+        },
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": ""
+        },
+        "padding": {
+          "unit": "em",
+          "top": "",
+          "right": "",
+          "bottom": "",
+          "left": "",
+          "isLinked": "1"
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_image": {
+          "id": "8703",
+          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Footer-069-BG-Img-Overlay.png"
+        },
+        "background_overlay_position": "center center",
+        "background_overlay_repeat": "no-repeat",
+        "background_overlay_size": "cover",
+        "background_overlay_opacity": { "unit": "px", "size": "1" }
+      },
+      "elements": [
+        {
+          "id": "4609d4e2",
+          "settings": { "_column_size": "100", "content_position": "center" },
+          "elements": [
+            {
+              "id": "53ac5204",
+              "settings": {
+                "image": {
+                  "id": "2533",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/Footer-061-Img-User.png"
+                },
+                "title_text": "LaundryAja",
+                "description_text": "In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis",
+                "image_space": { "unit": "px", "size": "0" },
+                "image_size": { "unit": "%", "size": "50" },
+                "text_align": "center",
+                "content_vertical_alignment": "middle",
+                "title_bottom_space": { "unit": "px", "size": "5" },
+                "title_color": "#ffffff",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Nunito Sans",
+                "title_typography_font_size": { "unit": "px", "size": "36" },
+                "title_typography_font_weight": "900",
+                "title_typography_text_transform": "capitalize",
+                "title_typography_font_style": "normal",
+                "title_typography_text_decoration": "none",
+                "title_typography_line_height": { "unit": "em", "size": "1.5" },
+                "description_color": "rgba(255,255,255,0.68)",
+                "_margin": {
+                  "unit": "%",
+                  "top": "-12.5",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_padding": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "25",
+                  "bottom": "0",
+                  "left": "25",
+                  "isLinked": ""
+                },
+                "image_space_mobile": { "unit": "px", "size": "0" },
+                "image_size_mobile": { "unit": "%", "size": "50" },
+                "_margin_mobile": {
+                  "unit": "%",
+                  "top": "-20",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_padding_mobile": {
+                  "unit": "em",
+                  "top": "0",
+                  "right": "2",
+                  "bottom": "0",
+                  "left": "2",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image-box",
+              "elType": "widget"
+            },
+            {
+              "id": "7ea4b30e",
+              "settings": {
+                "social_icon_list": [
+                  {
+                    "social": "fa fa-facebook",
+                    "_id": "76609f8",
+                    "social_icon": {
+                      "value": "fab fa-facebook-f",
+                      "library": "fa-brands"
+                    },
+                    "__fa4_migrated": { "social_icon": "1" }
+                  },
+                  {
+                    "social": "fa fa-twitter",
+                    "_id": "6cb1609",
+                    "social_icon": {
+                      "value": "fab fa-twitter",
+                      "library": "fa-brands"
+                    },
+                    "__fa4_migrated": { "social_icon": "1" }
+                  },
+                  {
+                    "social": "fa fa-instagram",
+                    "_id": "60641af",
+                    "social_icon": {
+                      "value": "fab fa-instagram",
+                      "library": "fa-brands"
+                    },
+                    "__fa4_migrated": { "social_icon": "1" }
+                  }
+                ],
+                "icon_color": "custom",
+                "icon_primary_color": "rgba(57,208,136,0)",
+                "image_border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": "1"
+                },
+                "image_border_color": "#39d088",
+                "icon_size": { "unit": "px", "size": "25" },
+                "hover_animation": "grow"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "social-icons",
+              "elType": "widget"
+            },
+            {
+              "id": "725f5f5e",
+              "settings": {
+                "title": "(021) 909 8787 - Cust. service",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "18" },
+                "typography_font_weight": "bold",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_text_decoration": "none",
+                "typography_line_height": { "unit": "em", "size": "1.5" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "4533e59a",
+              "settings": {
+                "title": "(021) 909 8585 - Order",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "18" },
+                "typography_font_weight": "bold",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_text_decoration": "none",
+                "typography_line_height": { "unit": "em", "size": "1.5" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "4ed168cc",
+              "settings": { "space": { "unit": "px", "size": "25" } },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "spacer",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "zxc069",
+  "type": "page"
+}

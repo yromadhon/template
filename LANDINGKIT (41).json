@@ -1,0 +1,418 @@
+{
+  "content": [
+    {
+      "id": "44bccd0e",
+      "settings": {
+        "layout": "full_width",
+        "gap": "wide",
+        "custom_height": { "unit": "vh", "size": "90" },
+        "column_position": "bottom",
+        "structure": "20",
+        "background_background": "classic",
+        "background_image": {
+          "id": "8208",
+          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Header-041-Element-BG.png"
+        },
+        "background_position": "top center",
+        "background_repeat": "no-repeat",
+        "background_size": "contain",
+        "padding": {
+          "unit": "em",
+          "top": "7",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": ""
+        },
+        "html_tag": "section",
+        "padding_mobile": {
+          "unit": "em",
+          "top": "2.5",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": ""
+        },
+        "reverse_order_mobile": "reverse-mobile",
+        "content_position": "middle"
+      },
+      "elements": [
+        {
+          "id": "6b68cc07",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "39.85",
+            "content_position": "bottom",
+            "padding": {
+              "unit": "em",
+              "top": "0",
+              "right": "1.5",
+              "bottom": "0",
+              "left": "1.5",
+              "isLinked": ""
+            }
+          },
+          "elements": [
+            {
+              "id": "7313408c",
+              "settings": {
+                "image": {
+                  "id": "8207",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Section-041-Book-Img-1.png"
+                },
+                "image_size": "full",
+                "space_tablet": { "unit": "%", "size": "100" },
+                "fb_value": "0"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        },
+        {
+          "id": "3977232d",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "60.15",
+            "content_position": "top",
+            "padding": {
+              "unit": "em",
+              "top": "2",
+              "right": "5",
+              "bottom": "0",
+              "left": "2",
+              "isLinked": ""
+            },
+            "padding_tablet": {
+              "unit": "em",
+              "top": "2",
+              "right": "5",
+              "bottom": "2",
+              "left": "2",
+              "isLinked": ""
+            },
+            "padding_mobile": {
+              "unit": "em",
+              "top": "2",
+              "right": "2",
+              "bottom": "2",
+              "left": "2",
+              "isLinked": "1"
+            }
+          },
+          "elements": [
+            {
+              "id": "2be96e0a",
+              "settings": {
+                "title": "Terima Kasih",
+                "header_size": "p",
+                "align": "left",
+                "title_color": "#2a2657",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": { "unit": "px", "size": "64" },
+                "typography_font_weight": "bold",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "align_mobile": "center",
+                "typography_font_size_tablet": { "unit": "px", "size": "48" },
+                "typography_font_size_mobile": { "unit": "px", "size": "40" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "2e987838",
+              "settings": {
+                "title": "Sudah Mendownload Ebook Copywriting",
+                "header_size": "p",
+                "align": "left",
+                "title_color": "#2a2657",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": { "unit": "px", "size": "30" },
+                "typography_font_weight": "bold",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "align_mobile": "center",
+                "typography_font_size_tablet": { "unit": "px", "size": "24" },
+                "typography_font_size_mobile": { "unit": "px", "size": "20" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "5c66588e",
+              "settings": {
+                "editor": "<p>Link Download <strong>\u201ceBook Copywriting\u201d<\/strong> akan disampaikan melalui email. Saat ini sistem kami sedang mengirimkan email infonya kepada Anda, mungkin membutuhkan waktu beberapa saat 3-10 menit, mohon ditunggu saja. Pastikan email yang anda daftarkan masih aktif sampai saat ini.<\/p>",
+                "align": "left",
+                "text_color": "rgba(42,38,87,0.68)",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": { "unit": "px", "size": "16" },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "2" },
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_mobile": "center"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            },
+            {
+              "id": "253c7d0f",
+              "settings": {
+                "editor": "<p>Tidak ada email ? Silakan cek di <strong>folder inbox, promosi<\/strong> atau <strong>folder SPAM<\/strong><\/p>",
+                "align": "left",
+                "text_color": "rgba(42,38,87,0.68)",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": { "unit": "px", "size": "16" },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "2" },
+                "_margin": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "align_mobile": "center"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "2d38cb10",
+      "settings": {
+        "content_width": { "unit": "px", "size": "900" },
+        "gap": "wide",
+        "content_position": "middle",
+        "background_background": "classic",
+        "background_color": "#2a2657",
+        "background_image": {
+          "id": "8209",
+          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/Footer-041-Element-BG.png"
+        },
+        "background_position": "top left",
+        "background_repeat": "no-repeat",
+        "padding": {
+          "unit": "em",
+          "top": "3",
+          "right": "1",
+          "bottom": "3",
+          "left": "1",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "56fa3485",
+          "settings": {
+            "_column_size": "100",
+            "content_position": "center",
+            "padding_mobile": {
+              "unit": "em",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": ""
+            }
+          },
+          "elements": [
+            {
+              "id": "65b60311",
+              "settings": {
+                "title": "Bagikan Ebook ini di Social Media Anda dan Dapatkan",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": { "unit": "px", "size": "24" },
+                "typography_font_weight": "bold",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "typography_font_size_mobile": { "unit": "px", "size": "20" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "1452bf5b",
+              "settings": {
+                "title": "Samsung Galaxy Z10",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": { "unit": "px", "size": "30" },
+                "typography_font_weight": "bold",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "1.5" },
+                "typography_font_size_mobile": { "unit": "px", "size": "28" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "43139f43",
+              "settings": {
+                "title": "Kita Akan Memilih Pemenang Yang Membagikan Ebook ini Secara Acak",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "rgba(255,255,255,0.68)",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "16" },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_line_height": { "unit": "em", "size": "1.5" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "1ae40aa6",
+              "settings": {
+                "social_icon_list": [
+                  {
+                    "social": "fa fa-facebook",
+                    "_id": "911ede6",
+                    "social_icon": {
+                      "value": "fab fa-facebook-f",
+                      "library": "fa-brands"
+                    },
+                    "__fa4_migrated": { "social_icon": "1" }
+                  },
+                  {
+                    "social": "fa fa-twitter",
+                    "_id": "7e7e6a8",
+                    "social_icon": {
+                      "value": "fab fa-twitter",
+                      "library": "fa-brands"
+                    },
+                    "__fa4_migrated": { "social_icon": "1" }
+                  }
+                ],
+                "icon_spacing": { "unit": "px", "size": "25" },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "5",
+                  "right": "5",
+                  "bottom": "5",
+                  "left": "5",
+                  "isLinked": "1"
+                },
+                "align_mobile": "center",
+                "_margin": {
+                  "unit": "px",
+                  "top": "40",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_margin_mobile": {
+                  "unit": "%",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "social-icons",
+              "elType": "widget"
+            },
+            {
+              "id": "38565ad6",
+              "settings": {
+                "color": "rgba(255,255,255,0.1)",
+                "align": "center",
+                "gap": { "unit": "px", "size": "35" },
+                "gap_mobile": { "unit": "px", "size": "20" },
+                "text": "Divider"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "divider",
+              "elType": "widget"
+            },
+            {
+              "id": "4540b8bd",
+              "settings": {
+                "title": "\u00a9 2019 Ebook All Right Reserved",
+                "header_size": "span",
+                "align": "center",
+                "title_color": "rgba(255,255,255,0.68)",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": { "unit": "px", "size": "12" },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "none"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "zxc041",
+  "type": "page"
+}

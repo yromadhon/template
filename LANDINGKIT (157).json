@@ -1,0 +1,2084 @@
+{
+  "content": [
+    {
+      "id": "7a87f09e",
+      "settings": {
+        "gap": "wide",
+        "custom_height": { "unit": "vh", "size": "", "sizes": [] },
+        "background_background": "classic",
+        "background_color": "#0F4C5C",
+        "margin": {
+          "unit": "px",
+          "top": "",
+          "right": "0",
+          "bottom": "",
+          "left": "0",
+          "isLinked": "1"
+        },
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": ""
+        },
+        "overflow": "hidden",
+        "padding_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_image": {
+          "id": "2963",
+          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/bg-kat-fashion-2.png"
+        },
+        "background_position": "center center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover"
+      },
+      "elements": [
+        {
+          "id": "700dc96f",
+          "settings": { "_column_size": "100", "_inline_size": "" },
+          "elements": [
+            {
+              "id": "5e6e17b0",
+              "settings": { "anchor": "home" },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "menu-anchor",
+              "elType": "widget"
+            },
+            {
+              "id": "2b8dc94",
+              "settings": {
+                "gap": "wide",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": "1"
+                },
+                "hide_mobile": "hidden-phone"
+              },
+              "elements": [
+                {
+                  "id": "18eaa92f",
+                  "settings": {
+                    "_column_size": "100",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "_inline_size_tablet": "30"
+                  },
+                  "elements": [
+                    {
+                      "id": "4fcfd263",
+                      "settings": {
+                        "logo_image": {
+                          "id": "2958",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/Plant.co_.Navigation.png"
+                        },
+                        "menus": [
+                          {
+                            "menu_label": "Home",
+                            "menu_link": {
+                              "url": "#home",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_id": "12a8675"
+                          },
+                          {
+                            "menu_label": "Flash sale",
+                            "menu_link": {
+                              "url": "#flash-sale",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_id": "2092d04"
+                          },
+                          {
+                            "menu_label": "All Produk",
+                            "menu_link": {
+                              "url": "#all-produk",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_id": "7e12ba9"
+                          },
+                          {
+                            "menu_label": "Testimoni",
+                            "menu_link": {
+                              "url": "#testimoni",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_id": "ce3dd12"
+                          }
+                        ],
+                        "menus_text_color": "#ffffff",
+                        "menus_typography_typography": "custom",
+                        "menus_typography_font_family": "Nunito Sans",
+                        "menus_typography_font_size": {
+                          "unit": "px",
+                          "size": "15"
+                        },
+                        "menus_typography_font_weight": "bold",
+                        "menus_typography_text_transform": "uppercase",
+                        "menus_typography_font_style": "normal",
+                        "menus_text_hover_color": "#fb8b24",
+                        "menu_type": ""
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "lp_navigation_menu",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "30cecf2a",
+              "settings": {
+                "gap": "wide",
+                "structure": "20",
+                "padding": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "0",
+                  "bottom": "32",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "reverse_order_mobile": "reverse-mobile"
+              },
+              "elements": [
+                {
+                  "id": "46ccb8c5",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "4d4dcfb",
+                      "settings": {
+                        "image": {
+                          "id": "2959",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-intro-produk.png"
+                        },
+                        "image_size": "full",
+                        "image_custom_dimension": {
+                          "width": "495",
+                          "height": "521"
+                        },
+                        "align": "left"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "55112cee",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "20a0d438",
+                      "settings": {
+                        "title": "Buat Ruanganmu lebih cantik dengan tanaman hias simple",
+                        "header_size": "h1",
+                        "align": "left",
+                        "title_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Work Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "50",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.25",
+                          "sizes": []
+                        },
+                        "align_mobile": "center",
+                        "typography_font_size_tablet": {
+                          "unit": "px",
+                          "size": "40",
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "32"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "392d6ca9",
+                      "settings": {
+                        "editor": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut lacus, auctor pretium ac ultrices.<\/p>",
+                        "align": "left",
+                        "text_color": "#FFFFFFBA",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "22",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "normal",
+                        "align_mobile": "center",
+                        "typography_font_size_tablet": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "614fb37",
+                      "settings": {
+                        "text": "Beli sekarang",
+                        "align": "left",
+                        "size": "md",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "background_color": "#FB8B24",
+                        "hover_animation": "grow",
+                        "align_mobile": "center",
+                        "typography_font_size_tablet": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "698a92bb",
+              "settings": {
+                "gap": "wide",
+                "structure": "20",
+                "margin": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "-12.5",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "margin_tablet": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "-17.5",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "margin_mobile": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "5a986e72",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "background_image": {
+                      "id": "2960",
+                      "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/intro-flashsale.png"
+                    },
+                    "background_position": "bottom right",
+                    "background_repeat": "no-repeat",
+                    "background_size": "contain",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "box_shadow_box_shadow_type": "yes",
+                    "box_shadow_box_shadow": {
+                      "horizontal": "0",
+                      "vertical": "10",
+                      "blur": "94",
+                      "spread": "0",
+                      "color": "rgba(0, 0, 0, 0.15)"
+                    },
+                    "margin": {
+                      "unit": "em",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "3",
+                      "right": "1.5",
+                      "bottom": "3",
+                      "left": "1.5",
+                      "isLinked": ""
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "2d283f56",
+                      "settings": {
+                        "image": { "url": "", "id": "" },
+                        "title_text": "Tanaman Kaktus",
+                        "description_text": "Lorem ipsum dolor sit\nametc <br> onsectetur adipiscing elit ipsum.",
+                        "position": "left",
+                        "title_size": "div",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "0",
+                          "sizes": []
+                        },
+                        "image_size": { "unit": "%", "size": "0", "sizes": [] },
+                        "text_align": "left",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "5",
+                          "sizes": []
+                        },
+                        "title_color": "#1A2B30",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "24",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "none",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "#1A2B30AB",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "description_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": "1"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "263b0c81",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "background_image": {
+                      "id": "2961",
+                      "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/intro-flashsale-2.png"
+                    },
+                    "background_position": "bottom right",
+                    "background_repeat": "no-repeat",
+                    "background_size": "contain",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "box_shadow_box_shadow_type": "yes",
+                    "box_shadow_box_shadow": {
+                      "horizontal": "0",
+                      "vertical": "10",
+                      "blur": "94",
+                      "spread": "0",
+                      "color": "rgba(0, 0, 0, 0.15)"
+                    },
+                    "margin": {
+                      "unit": "em",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "3",
+                      "right": "1.5",
+                      "bottom": "3",
+                      "left": "1.5",
+                      "isLinked": ""
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "743d95a4",
+                      "settings": {
+                        "image": { "url": "", "id": "" },
+                        "title_text": "Tanaman Bunga",
+                        "description_text": "Lorem ipsum dolor sit\nametc <br> onsectetur adipiscing elit ipsum.",
+                        "position": "left",
+                        "title_size": "div",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "0",
+                          "sizes": []
+                        },
+                        "image_size": { "unit": "%", "size": "0", "sizes": [] },
+                        "text_align": "left",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "5",
+                          "sizes": []
+                        },
+                        "title_color": "#1A2B30",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "24",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "none",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "#1A2B30AB",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "description_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": "1"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "2908dcb3",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "overflow": "hidden",
+        "html_tag": "section",
+        "padding": {
+          "unit": "px",
+          "top": "160",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": ""
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "6656dba8",
+          "settings": { "_column_size": "100", "_inline_size": "" },
+          "elements": [
+            {
+              "id": "ac16716",
+              "settings": {
+                "title": "Produk Populer",
+                "align": "center",
+                "title_color": "#1A2B30",
+                "typography_typography": "custom",
+                "typography_font_family": "Work Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "36",
+                  "sizes": []
+                },
+                "typography_font_weight": "bold",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "typography_text_decoration": "none",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.2",
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "7ba78dd3",
+              "settings": {
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "div",
+                "structure": "40",
+                "margin": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "5cb897bc",
+                  "settings": {
+                    "_column_size": "25",
+                    "_inline_size": "",
+                    "content_position": "top",
+                    "align": "center",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "554515f8",
+                      "settings": {
+                        "image": {
+                          "id": "2969",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-tanaman-1.png"
+                        },
+                        "title_text": "Tanaman kaktus",
+                        "description_text": "Rp 120.000",
+                        "title_size": "div",
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "title_color": "#1A2B30",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.2",
+                          "sizes": []
+                        },
+                        "description_color": "#1A2B30AB",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "31846aab",
+                  "settings": {
+                    "_column_size": "25",
+                    "_inline_size": "",
+                    "content_position": "top",
+                    "align": "center",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "3f0b04ba",
+                      "settings": {
+                        "image": {
+                          "id": "2970",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-tanaman-1-1.png"
+                        },
+                        "title_text": "Tanaman kaktus",
+                        "description_text": "Rp 120.000",
+                        "title_size": "div",
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "title_color": "#1A2B30",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.2",
+                          "sizes": []
+                        },
+                        "description_color": "#1A2B30AB",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "13236bea",
+                  "settings": {
+                    "_column_size": "25",
+                    "_inline_size": "",
+                    "content_position": "top",
+                    "align": "center",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "2c12b412",
+                      "settings": {
+                        "image": {
+                          "id": "2971",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-tanaman-1-2.png"
+                        },
+                        "title_text": "Tanaman kaktus",
+                        "description_text": "Rp 120.000",
+                        "title_size": "div",
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "title_color": "#1A2B30",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.2",
+                          "sizes": []
+                        },
+                        "description_color": "#1A2B30AB",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "2cb53a39",
+                  "settings": {
+                    "_column_size": "25",
+                    "_inline_size": "",
+                    "content_position": "top",
+                    "align": "center",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "3a368592",
+                      "settings": {
+                        "image": {
+                          "id": "2972",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-tanaman-1-3.png"
+                        },
+                        "title_text": "Tanaman kaktus",
+                        "description_text": "Rp 120.000",
+                        "title_size": "div",
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "title_color": "#1A2B30",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.2",
+                          "sizes": []
+                        },
+                        "description_color": "#1A2B30AB",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "396d9972",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "overflow": "hidden",
+        "html_tag": "section",
+        "structure": "20",
+        "background_background": "classic",
+        "background_image": {
+          "id": "2973",
+          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/CTA-tanaman.png"
+        },
+        "background_position_mobile": "center center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "6d860024",
+          "settings": { "_column_size": "50", "_inline_size": "" },
+          "elements": [
+            {
+              "id": "19be75bd",
+              "settings": {
+                "title": "Beli 3 Gratis 1",
+                "header_size": "span",
+                "align": "left",
+                "align_mobile": "center",
+                "title_color": "#1A2B30",
+                "typography_typography": "custom",
+                "typography_font_family": "Work Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "60",
+                  "sizes": []
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": "48",
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": "45",
+                  "sizes": []
+                },
+                "typography_font_weight": "bold",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "typography_text_decoration": "none",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.2",
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "72438e18",
+              "settings": {
+                "editor": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut lacus, auctor pretium ac ultrices.<\/p>",
+                "align": "left",
+                "text_color": "#1A2B30AB",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "22",
+                  "sizes": []
+                },
+                "typography_font_weight": "normal",
+                "align_mobile": "center",
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": "18",
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            },
+            {
+              "id": "2ecf5cd9",
+              "settings": {
+                "text": "Beli sekarang",
+                "align": "left",
+                "size": "md",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "18",
+                  "sizes": []
+                },
+                "typography_font_weight": "bold",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "typography_text_decoration": "none",
+                "background_color": "#FB8B24",
+                "hover_animation": "grow",
+                "align_mobile": "center",
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": "16",
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "button",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        },
+        {
+          "id": "7a0b8511",
+          "settings": { "_column_size": "50", "_inline_size": "" },
+          "elements": [],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "10fbdfe1",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "overflow": "hidden",
+        "html_tag": "section",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "369a145a",
+          "settings": { "_column_size": "100", "_inline_size": "" },
+          "elements": [
+            {
+              "id": "2d507a9e",
+              "settings": {
+                "title": "Produk Populer",
+                "align": "center",
+                "title_color": "#1A2B30",
+                "typography_typography": "custom",
+                "typography_font_family": "Work Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "36",
+                  "sizes": []
+                },
+                "typography_font_weight": "bold",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "typography_text_decoration": "none",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.2",
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "29e906f6",
+              "settings": {
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "div",
+                "structure": "40",
+                "margin": {
+                  "unit": "px",
+                  "top": "35",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "5d92b583",
+                  "settings": {
+                    "_column_size": "25",
+                    "_inline_size": "",
+                    "content_position": "top",
+                    "align": "center",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "26789373",
+                      "settings": {
+                        "image": {
+                          "id": "2969",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-tanaman-1.png"
+                        },
+                        "title_text": "Tanaman kaktus",
+                        "description_text": "Rp 120.000",
+                        "title_size": "div",
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "title_color": "#1A2B30",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.2",
+                          "sizes": []
+                        },
+                        "description_color": "#1A2B30AB",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "293fd6de",
+                  "settings": {
+                    "_column_size": "25",
+                    "_inline_size": "",
+                    "content_position": "top",
+                    "align": "center",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "33475654",
+                      "settings": {
+                        "image": {
+                          "id": "2970",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-tanaman-1-1.png"
+                        },
+                        "title_text": "Tanaman kaktus",
+                        "description_text": "Rp 120.000",
+                        "title_size": "div",
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "title_color": "#1A2B30",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.2",
+                          "sizes": []
+                        },
+                        "description_color": "#1A2B30AB",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "5afe405d",
+                  "settings": {
+                    "_column_size": "25",
+                    "_inline_size": "",
+                    "content_position": "top",
+                    "align": "center",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "76fd69ce",
+                      "settings": {
+                        "image": {
+                          "id": "2971",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-tanaman-1-2.png"
+                        },
+                        "title_text": "Tanaman kaktus",
+                        "description_text": "Rp 120.000",
+                        "title_size": "div",
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "title_color": "#1A2B30",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.2",
+                          "sizes": []
+                        },
+                        "description_color": "#1A2B30AB",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "4ab3d77f",
+                  "settings": {
+                    "_column_size": "25",
+                    "_inline_size": "",
+                    "content_position": "top",
+                    "align": "center",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "3fd4dd2d",
+                      "settings": {
+                        "image": {
+                          "id": "2972",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-tanaman-1-3.png"
+                        },
+                        "title_text": "Tanaman kaktus",
+                        "description_text": "Rp 120.000",
+                        "title_size": "div",
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "title_color": "#1A2B30",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.2",
+                          "sizes": []
+                        },
+                        "description_color": "#1A2B30AB",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "4c68a7c9",
+              "settings": {
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "div",
+                "structure": "40",
+                "margin": {
+                  "unit": "px",
+                  "top": "",
+                  "right": "0",
+                  "bottom": "",
+                  "left": "0",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [
+                {
+                  "id": "20c45e2f",
+                  "settings": {
+                    "_column_size": "25",
+                    "_inline_size": "",
+                    "content_position": "top",
+                    "align": "center",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "77b00b3",
+                      "settings": {
+                        "image": {
+                          "id": "2971",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-tanaman-1-2.png"
+                        },
+                        "title_text": "Tanaman kaktus",
+                        "description_text": "Rp 120.000",
+                        "title_size": "div",
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "title_color": "#1A2B30",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.2",
+                          "sizes": []
+                        },
+                        "description_color": "#1A2B30AB",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "3e98ca35",
+                  "settings": {
+                    "_column_size": "25",
+                    "_inline_size": "",
+                    "content_position": "top",
+                    "align": "center",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "7745c9f9",
+                      "settings": {
+                        "image": {
+                          "id": "2972",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-tanaman-1-3.png"
+                        },
+                        "title_text": "Tanaman kaktus",
+                        "description_text": "Rp 120.000",
+                        "title_size": "div",
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "title_color": "#1A2B30",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.2",
+                          "sizes": []
+                        },
+                        "description_color": "#1A2B30AB",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "6c2c890d",
+                  "settings": {
+                    "_column_size": "25",
+                    "_inline_size": "",
+                    "content_position": "top",
+                    "align": "center",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "13b6b852",
+                      "settings": {
+                        "image": {
+                          "id": "2969",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-tanaman-1.png"
+                        },
+                        "title_text": "Tanaman kaktus",
+                        "description_text": "Rp 120.000",
+                        "title_size": "div",
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "title_color": "#1A2B30",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.2",
+                          "sizes": []
+                        },
+                        "description_color": "#1A2B30AB",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "172c956f",
+                  "settings": {
+                    "_column_size": "25",
+                    "_inline_size": "",
+                    "content_position": "top",
+                    "align": "center",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "45edba1b",
+                      "settings": {
+                        "image": {
+                          "id": "2970",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-tanaman-1-1.png"
+                        },
+                        "title_text": "Tanaman kaktus",
+                        "description_text": "Rp 120.000",
+                        "title_size": "div",
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "title_color": "#1A2B30",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.2",
+                          "sizes": []
+                        },
+                        "description_color": "#1A2B30AB",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "8a5b1d1",
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "content_position": "middle",
+        "overflow": "hidden",
+        "html_tag": "section",
+        "margin": {
+          "unit": "px",
+          "top": "",
+          "right": "0",
+          "bottom": "",
+          "left": "0",
+          "isLinked": "1"
+        }
+      },
+      "elements": [
+        {
+          "id": "42972b0e",
+          "settings": { "_column_size": "100", "_inline_size": "" },
+          "elements": [
+            {
+              "id": "4dff8a3c",
+              "settings": {
+                "carousel": [
+                  {
+                    "id": "2978",
+                    "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-ig-tanaman-1-1.png"
+                  },
+                  {
+                    "id": "2979",
+                    "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-ig-tanaman-2-1.png"
+                  },
+                  {
+                    "id": "2980",
+                    "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-ig-tanaman-3-1.png"
+                  },
+                  {
+                    "id": "2981",
+                    "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-ig-tanaman-4-1.png"
+                  },
+                  {
+                    "id": "2982",
+                    "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-ig-tanaman-5-1.png"
+                  },
+                  {
+                    "id": "2983",
+                    "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-ig-tanaman-6-1.png"
+                  }
+                ],
+                "thumbnail_size": "full",
+                "slides_to_show": "6",
+                "slides_to_show_tablet": "6",
+                "slides_to_show_mobile": "3",
+                "navigation": "arrows",
+                "link_to": "file",
+                "open_lightbox": "yes"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image-carousel",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "31b4eee4",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "overflow": "hidden",
+        "html_tag": "footer",
+        "background_background": "classic",
+        "background_color": "#0F4C5C",
+        "padding": {
+          "unit": "px",
+          "top": "32",
+          "right": "0",
+          "bottom": "32",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "19ead005",
+          "settings": { "_column_size": "100", "_inline_size": "" },
+          "elements": [
+            {
+              "id": "1f42a1da",
+              "settings": {
+                "image": {
+                  "id": "2984",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/Plant.co_.png"
+                },
+                "image_size": "full",
+                "align_mobile": "center"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            },
+            {
+              "id": "f89308f",
+              "settings": {
+                "social_icon_list": [
+                  {
+                    "social_icon": {
+                      "value": "fab fa-instagram",
+                      "library": "fa-brands"
+                    },
+                    "_id": "f4bb0df",
+                    "social": "fa fa-instagram"
+                  },
+                  {
+                    "_id": "7535edd",
+                    "social_icon": {
+                      "value": "fab fa-facebook",
+                      "library": "fa-brands"
+                    },
+                    "social": "fa fa-facebook"
+                  },
+                  {
+                    "_id": "c9f16fb",
+                    "social_icon": {
+                      "value": "fab fa-youtube",
+                      "library": "fa-brands"
+                    },
+                    "social": "fa fa-youtube"
+                  }
+                ],
+                "shape": "circle",
+                "icon_color": "custom",
+                "icon_primary_color": "#FB8B24",
+                "icon_size": { "unit": "px", "size": "20", "sizes": [] },
+                "icon_padding": { "unit": "em", "size": "0.5", "sizes": [] },
+                "icon_spacing": { "unit": "px", "size": "15", "sizes": [] },
+                "row_gap": { "unit": "px", "size": "", "sizes": [] },
+                "_padding": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "0",
+                  "bottom": "32",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "social-icons",
+              "elType": "widget"
+            },
+            {
+              "id": "5bc3d080",
+              "settings": {
+                "title": "<b>P.S<\/b> Lorem ipsum dolor sit amet, consectetur adipiscing",
+                "header_size": "p",
+                "align": "center",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "16",
+                  "sizes": []
+                },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "typography_text_decoration": "none",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.5",
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "zxc157",
+  "type": "page"
+}

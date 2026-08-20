@@ -1,0 +1,3046 @@
+{
+  "content": [
+    {
+      "id": "375a6686",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "overflow": "hidden",
+        "html_tag": "header",
+        "background_background": "gradient",
+        "background_position": "top right",
+        "background_repeat": "no-repeat",
+        "background_size": "cover",
+        "margin": {
+          "unit": "px",
+          "top": "",
+          "right": "0",
+          "bottom": "",
+          "left": "0",
+          "isLinked": "1"
+        },
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_position_mobile": "top left",
+        "background_color": "#123E25",
+        "background_color_b": "#387B56",
+        "background_color_b_stop": { "unit": "%", "size": "90", "sizes": [] },
+        "background_gradient_angle": {
+          "unit": "deg",
+          "size": "45",
+          "sizes": []
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_image": {
+          "id": "3681",
+          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/bg-kat-fashion-4.png"
+        },
+        "background_overlay_position": "center center",
+        "background_overlay_repeat": "no-repeat",
+        "background_overlay_size": "cover",
+        "background_overlay_opacity": {
+          "unit": "px",
+          "size": "1",
+          "sizes": []
+        },
+        "border_radius": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "100",
+          "left": "0",
+          "isLinked": ""
+        },
+        "border_radius_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "50",
+          "left": "0",
+          "isLinked": ""
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "32",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "61c74bd9",
+          "settings": {
+            "_column_size": "100",
+            "_inline_size": "",
+            "padding": {
+              "unit": "em",
+              "top": "",
+              "right": "",
+              "bottom": "",
+              "left": "",
+              "isLinked": "1"
+            },
+            "content_position": "center",
+            "align": "center"
+          },
+          "elements": [
+            {
+              "id": "72cb98d9",
+              "settings": {
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "section",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "gap": "wide"
+              },
+              "elements": [
+                {
+                  "id": "5ee308ac",
+                  "settings": { "_column_size": "100", "_inline_size": "" },
+                  "elements": [
+                    {
+                      "id": "673faf6",
+                      "settings": {
+                        "logo_image": {
+                          "id": "3679",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/One.Herba_.Navigation.png"
+                        },
+                        "menus": [
+                          {
+                            "menu_label": "Home",
+                            "menu_link": {
+                              "url": "#home",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_id": "5e4bbb8"
+                          },
+                          {
+                            "menu_label": "Flash sale",
+                            "menu_link": {
+                              "url": "",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_id": "b9768ae"
+                          },
+                          {
+                            "menu_label": "All Produk",
+                            "menu_link": {
+                              "url": "#all-produk",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_id": "f728b29"
+                          },
+                          {
+                            "menu_label": "Testimoni",
+                            "menu_link": {
+                              "url": "#testimoni",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_id": "e585faf"
+                          }
+                        ],
+                        "menus_text_color": "#ffffff",
+                        "menus_typography_typography": "custom",
+                        "menus_typography_font_family": "Nunito Sans",
+                        "menus_typography_font_size": {
+                          "unit": "px",
+                          "size": "14"
+                        },
+                        "menus_typography_font_weight": "bold",
+                        "menus_typography_text_transform": "uppercase",
+                        "menus_typography_font_style": "normal",
+                        "menus_typography_text_decoration": "none",
+                        "menus_text_hover_color": "#9ae185",
+                        "menu_type": ""
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "lp_navigation_menu",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "1621815f",
+              "settings": {
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "section",
+                "margin": {
+                  "unit": "px",
+                  "top": "",
+                  "right": "0",
+                  "bottom": "",
+                  "left": "0",
+                  "isLinked": "1"
+                },
+                "gap": "wide",
+                "padding": {
+                  "unit": "px",
+                  "top": "64",
+                  "right": "0",
+                  "bottom": "32",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "content_width": { "unit": "px", "size": "930", "sizes": [] },
+                "padding_tablet": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "0",
+                  "bottom": "32",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "1b204c49",
+                  "settings": {
+                    "_column_size": "100",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "e686f64",
+                      "settings": {
+                        "title": "Supplier Suplement Herbal Yang Aman di Konsumsi",
+                        "header_size": "h1",
+                        "align": "center",
+                        "align_mobile": "center",
+                        "title_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Work Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "64",
+                          "sizes": []
+                        },
+                        "typography_font_size_tablet": {
+                          "unit": "px",
+                          "size": "45",
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "42",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.25",
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "117eb14b",
+                      "settings": {
+                        "editor": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut lacus, auctor pretium ac ultrices.<\/p>",
+                        "align": "center",
+                        "align_mobile": "center",
+                        "text_color": "#FFFFFFAB",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "22",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "normal",
+                        "typography_text_transform": "none",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.2",
+                          "sizes": []
+                        },
+                        "align_tablet": "center",
+                        "typography_font_size_tablet": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "4edc9b1c",
+                      "settings": {
+                        "text": "Beli Sekarang",
+                        "align": "center",
+                        "align_mobile": "center",
+                        "size": "md",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Muli",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "800",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "background_color": "#9AE185",
+                        "hover_animation": "grow",
+                        "button_text_color": "#286141",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "100",
+                          "right": "100",
+                          "bottom": "100",
+                          "left": "100",
+                          "isLinked": "1"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "714eaa1c",
+              "settings": {
+                "image": {
+                  "id": "3680",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-hero-intro-suppl.png"
+                },
+                "image_size": "full",
+                "width_tablet": { "unit": "%", "size": "60", "sizes": [] },
+                "width_mobile": { "unit": "%", "size": "80", "sizes": [] },
+                "_margin": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "-15",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_margin_tablet": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "-20",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_margin_mobile": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_z_index": "99"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "172f62cf",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "overflow": "hidden",
+        "html_tag": "section",
+        "padding": {
+          "unit": "px",
+          "top": "196",
+          "right": "0",
+          "bottom": "32",
+          "left": "0",
+          "isLinked": ""
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "32",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "1653203c",
+          "settings": {
+            "_column_size": "100",
+            "_inline_size": "",
+            "content_position": "top",
+            "align": "center"
+          },
+          "elements": [
+            {
+              "id": "20155645",
+              "settings": {
+                "wp_gallery": [
+                  {
+                    "id": "503",
+                    "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/google_PNG19644-6.png"
+                  },
+                  {
+                    "id": "505",
+                    "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/google_PNG19644-5.png"
+                  },
+                  {
+                    "id": "507",
+                    "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/google_PNG19644-4.png"
+                  },
+                  {
+                    "id": "512",
+                    "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/google_PNG19644-3.png"
+                  },
+                  {
+                    "id": "10058",
+                    "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/09\/google_PNG19644-2.png"
+                  }
+                ],
+                "thumbnail_size": "full",
+                "gallery_columns": "5"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image-gallery",
+              "elType": "widget"
+            },
+            {
+              "id": "3abf0617",
+              "settings": {
+                "align": "center",
+                "text": "Divider",
+                "color": "#0000001F",
+                "gap": { "unit": "px", "size": "50", "sizes": [] },
+                "gap_tablet": { "unit": "px", "size": "35", "sizes": [] }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "divider",
+              "elType": "widget"
+            },
+            {
+              "id": "194df618",
+              "settings": {
+                "gap": "wide",
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "div",
+                "structure": "20"
+              },
+              "elements": [
+                {
+                  "id": "1a89966e",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "",
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "72ed5e76",
+                      "settings": {
+                        "title": "Flash Sale",
+                        "align": "left",
+                        "align_mobile": "center",
+                        "title_color": "#123E25",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Work Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "36",
+                          "sizes": []
+                        },
+                        "typography_font_size_tablet": {
+                          "unit": "px",
+                          "size": "36",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "bold",
+                        "header_size": "h3",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.2",
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "34c403b3",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "",
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "130a3bdc",
+                      "settings": {
+                        "intro": "",
+                        "intro_color": "#123e25",
+                        "intro_typography_typography": "custom",
+                        "intro_typography_font_family": "Nunito Sans",
+                        "intro_typography_font_weight": "bold",
+                        "intro_typography_text_transform": "capitalize",
+                        "intro_typography_font_style": "normal",
+                        "intro_typography_text_decoration": "none",
+                        "year": "2021"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "countdown_simple",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "2c3956",
+              "settings": {
+                "gap": "wide",
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "div",
+                "structure": "30",
+                "margin": {
+                  "unit": "px",
+                  "top": "35",
+                  "right": "0",
+                  "bottom": "35",
+                  "left": "0",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [
+                {
+                  "id": "1e4c9a43",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#377955",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "3f9145f2",
+                      "settings": {
+                        "image": {
+                          "id": "3683",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/imgProd-flashsale-1.png"
+                        },
+                        "image_size": "full",
+                        "width_tablet": {
+                          "unit": "%",
+                          "size": "55",
+                          "sizes": []
+                        },
+                        "width_mobile": {
+                          "unit": "%",
+                          "size": "50",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "30",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "32d9b320",
+                      "settings": {
+                        "image": {
+                          "id": "3682",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/star-testimoni.png"
+                        },
+                        "title_text": "Supplefit Daya Tahan Tubuh",
+                        "description_text": "Rp 120.000",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#FFFFFF",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "600",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "#FFFFFF",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "bold",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "description_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "title_size": "div",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "7f55add",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#377955",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "45e3a12c",
+                      "settings": {
+                        "image": {
+                          "id": "3685",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/imgProd-flashsale-2.png"
+                        },
+                        "image_size": "full",
+                        "width_tablet": {
+                          "unit": "%",
+                          "size": "55",
+                          "sizes": []
+                        },
+                        "width_mobile": {
+                          "unit": "%",
+                          "size": "50",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "30",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "799d5a2c",
+                      "settings": {
+                        "image": {
+                          "id": "3682",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/star-testimoni.png"
+                        },
+                        "title_text": "Supplefit Daya Tahan Tubuh",
+                        "description_text": "Rp 120.000",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#FFFFFF",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "600",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "#FFFFFF",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "bold",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "description_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "title_size": "div",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "717cc13f",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#377955",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "4ea0fc75",
+                      "settings": {
+                        "image": {
+                          "id": "3683",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/imgProd-flashsale-1.png"
+                        },
+                        "image_size": "full",
+                        "width_tablet": {
+                          "unit": "%",
+                          "size": "55",
+                          "sizes": []
+                        },
+                        "width_mobile": {
+                          "unit": "%",
+                          "size": "50",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "30",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "27286a98",
+                      "settings": {
+                        "image": {
+                          "id": "3682",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/star-testimoni.png"
+                        },
+                        "title_text": "Supplefit Daya Tahan Tubuh",
+                        "description_text": "Rp 120.000",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#FFFFFF",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "600",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "#FFFFFF",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "bold",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "description_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "title_size": "div",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "30be3ab3",
+              "settings": {
+                "gap": "wider",
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "div",
+                "structure": "20",
+                "margin": {
+                  "unit": "px",
+                  "top": "35",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "249e5472",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#1B5A38",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "background_image": {
+                      "id": "3684",
+                      "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/bg-circle-bottom.png"
+                    },
+                    "background_position": "bottom right",
+                    "background_repeat": "no-repeat",
+                    "background_size": "cover"
+                  },
+                  "elements": [
+                    {
+                      "id": "13ea346b",
+                      "settings": {
+                        "image": {
+                          "id": "3683",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/imgProd-flashsale-1.png"
+                        },
+                        "title_text": "Vitamin dan<br>Supplement",
+                        "description_text": "Lorem ipsum dolor sit ametc<br>onsectetur adipiscing elit ipsum.<br><br>\n<span>\n<a>Lihat Semua<\/a>\n<\/span>",
+                        "position": "right",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "25",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "33",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "50",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#FFFFFF",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "24",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "#FFFFFFAB",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "description_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "link": {
+                          "url": "#",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "title_size": "div",
+                        "image_size_tablet": {
+                          "unit": "%",
+                          "size": "60",
+                          "sizes": []
+                        },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "7e9f57fa",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#1B5A38",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "background_image": {
+                      "id": "3684",
+                      "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/bg-circle-bottom.png"
+                    },
+                    "background_position": "bottom right",
+                    "background_repeat": "no-repeat",
+                    "background_size": "cover"
+                  },
+                  "elements": [
+                    {
+                      "id": "32bc61a1",
+                      "settings": {
+                        "image": {
+                          "id": "3685",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/imgProd-flashsale-2.png"
+                        },
+                        "title_text": "Supplement<br>Kecantikan",
+                        "description_text": "Lorem ipsum dolor sit ametc<br>onsectetur adipiscing elit ipsum.<br><br>\n<span>\n<a>Lihat Semua<\/a>\n<\/span>",
+                        "position": "right",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "25",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "33",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "50",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#FFFFFF",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "24",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "#FFFFFFAB",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "description_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "link": {
+                          "url": "#",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "title_size": "div",
+                        "image_size_tablet": {
+                          "unit": "%",
+                          "size": "60",
+                          "sizes": []
+                        },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "694ee054",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "overflow": "hidden",
+        "html_tag": "section",
+        "padding": {
+          "unit": "px",
+          "top": "32",
+          "right": "0",
+          "bottom": "32",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "54bda43",
+          "settings": {
+            "_column_size": "100",
+            "_inline_size": "",
+            "content_position": "top",
+            "align": "center"
+          },
+          "elements": [
+            {
+              "id": "363b7dd5",
+              "settings": {
+                "title": "Semua Produk one Herba",
+                "align": "center",
+                "align_mobile": "center",
+                "title_color": "#123E25",
+                "typography_typography": "custom",
+                "typography_font_family": "Work Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "46",
+                  "sizes": []
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": "40",
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_text_transform": "capitalize",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.2",
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "7d5c45c5",
+              "settings": {
+                "gap": "wide",
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "div",
+                "structure": "30",
+                "margin": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "399a21f1",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#377955",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "cc09e85",
+                      "settings": {
+                        "image": {
+                          "id": "3683",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/imgProd-flashsale-1.png"
+                        },
+                        "image_size": "full",
+                        "width_tablet": {
+                          "unit": "%",
+                          "size": "55",
+                          "sizes": []
+                        },
+                        "width_mobile": {
+                          "unit": "%",
+                          "size": "50",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "30",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "4bccd15b",
+                      "settings": {
+                        "image": {
+                          "id": "3682",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/star-testimoni.png"
+                        },
+                        "title_text": "Supplefit Daya Tahan Tubuh",
+                        "description_text": "Rp 120.000",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#FFFFFF",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "600",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "#FFFFFF",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "bold",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "description_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "title_size": "div",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "2ae9d0c1",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#377955",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "7fd72266",
+                      "settings": {
+                        "image": {
+                          "id": "3685",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/imgProd-flashsale-2.png"
+                        },
+                        "image_size": "full",
+                        "width_tablet": {
+                          "unit": "%",
+                          "size": "55",
+                          "sizes": []
+                        },
+                        "width_mobile": {
+                          "unit": "%",
+                          "size": "50",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "30",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "4070139a",
+                      "settings": {
+                        "image": {
+                          "id": "3682",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/star-testimoni.png"
+                        },
+                        "title_text": "Supplefit Daya Tahan Tubuh",
+                        "description_text": "Rp 120.000",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#FFFFFF",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "600",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "#FFFFFF",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "bold",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "description_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "title_size": "div",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "626e53ce",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#377955",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "1c22b5e5",
+                      "settings": {
+                        "image": {
+                          "id": "3683",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/imgProd-flashsale-1.png"
+                        },
+                        "image_size": "full",
+                        "width_tablet": {
+                          "unit": "%",
+                          "size": "55",
+                          "sizes": []
+                        },
+                        "width_mobile": {
+                          "unit": "%",
+                          "size": "50",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "30",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "4535f062",
+                      "settings": {
+                        "image": {
+                          "id": "3682",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/star-testimoni.png"
+                        },
+                        "title_text": "Supplefit Daya Tahan Tubuh",
+                        "description_text": "Rp 120.000",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#FFFFFF",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "600",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "#FFFFFF",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "bold",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "description_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "title_size": "div",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "5fc5bdc9",
+              "settings": {
+                "gap": "wide",
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "div",
+                "structure": "30",
+                "margin": {
+                  "unit": "px",
+                  "top": "",
+                  "right": "0",
+                  "bottom": "",
+                  "left": "0",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [
+                {
+                  "id": "25f444cc",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#377955",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "6873e45a",
+                      "settings": {
+                        "image": {
+                          "id": "3685",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/imgProd-flashsale-2.png"
+                        },
+                        "image_size": "full",
+                        "width_tablet": {
+                          "unit": "%",
+                          "size": "55",
+                          "sizes": []
+                        },
+                        "width_mobile": {
+                          "unit": "%",
+                          "size": "50",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "30",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "2695df9f",
+                      "settings": {
+                        "image": {
+                          "id": "3682",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/star-testimoni.png"
+                        },
+                        "title_text": "Supplefit Daya Tahan Tubuh",
+                        "description_text": "Rp 120.000",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#FFFFFF",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "600",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "#FFFFFF",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "bold",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "description_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "title_size": "div",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "6fd183a8",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#377955",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "419394fa",
+                      "settings": {
+                        "image": {
+                          "id": "3683",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/imgProd-flashsale-1.png"
+                        },
+                        "image_size": "full",
+                        "width_tablet": {
+                          "unit": "%",
+                          "size": "55",
+                          "sizes": []
+                        },
+                        "width_mobile": {
+                          "unit": "%",
+                          "size": "50",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "30",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "19303485",
+                      "settings": {
+                        "image": {
+                          "id": "3682",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/star-testimoni.png"
+                        },
+                        "title_text": "Supplefit Daya Tahan Tubuh",
+                        "description_text": "Rp 120.000",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#FFFFFF",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "600",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "#FFFFFF",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "bold",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "description_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "title_size": "div",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "10e806d1",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#377955",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "4eea9169",
+                      "settings": {
+                        "image": {
+                          "id": "3685",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/imgProd-flashsale-2.png"
+                        },
+                        "image_size": "full",
+                        "width_tablet": {
+                          "unit": "%",
+                          "size": "55",
+                          "sizes": []
+                        },
+                        "width_mobile": {
+                          "unit": "%",
+                          "size": "50",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "30",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "4695e471",
+                      "settings": {
+                        "image": {
+                          "id": "3682",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/star-testimoni.png"
+                        },
+                        "title_text": "Supplefit Daya Tahan Tubuh",
+                        "description_text": "Rp 120.000",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#FFFFFF",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "600",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "#FFFFFF",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "bold",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "description_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "title_size": "div",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "title_typography_line_height_tablet": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "40fe388e",
+              "settings": {
+                "text": "Lihat Semua produk",
+                "align": "center",
+                "align_mobile": "center",
+                "size": "md",
+                "typography_typography": "custom",
+                "typography_font_family": "Muli",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "18",
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "typography_text_decoration": "none",
+                "background_color": "#9AE185",
+                "hover_animation": "grow",
+                "button_text_color": "#286141",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "100",
+                  "right": "100",
+                  "bottom": "100",
+                  "left": "100",
+                  "isLinked": "1"
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "button",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "309ac63a",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "overflow": "hidden",
+        "html_tag": "section",
+        "padding": {
+          "unit": "px",
+          "top": "32",
+          "right": "0",
+          "bottom": "32",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "ed034cd",
+          "settings": {
+            "_column_size": "100",
+            "_inline_size": "",
+            "content_position": "top",
+            "align": "center"
+          },
+          "elements": [
+            {
+              "id": "3fce3eb9",
+              "settings": {
+                "title": "Testimoni",
+                "align": "center",
+                "align_mobile": "center",
+                "title_color": "#123E25",
+                "typography_typography": "custom",
+                "typography_font_family": "Work Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "46",
+                  "sizes": []
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": "40",
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_text_transform": "capitalize",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.2",
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "4f60036a",
+              "settings": {
+                "gap": "wider",
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "div",
+                "structure": "20",
+                "margin": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "margin_mobile": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "737f3b8c",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "34.985",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF"
+                  },
+                  "elements": [
+                    {
+                      "id": "56ac9d1d",
+                      "settings": {
+                        "image": {
+                          "id": "3686",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/testi-group-avatar.png"
+                        },
+                        "image_size": "full",
+                        "width": { "unit": "%", "size": "100", "sizes": [] },
+                        "width_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "30",
+                          "right": "0",
+                          "bottom": "30",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "16d13a56",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "65.015",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#377955",
+                    "margin": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": "1"
+                    },
+                    "background_image": {
+                      "id": "3687",
+                      "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/bg-quote-green.png"
+                    },
+                    "background_position": "top right",
+                    "background_repeat": "no-repeat",
+                    "background_size": "contain"
+                  },
+                  "elements": [
+                    {
+                      "id": "46b5c438",
+                      "settings": {
+                        "title": "Supplementnya bagus Sekali Recommended Banget",
+                        "header_size": "h4",
+                        "align": "left",
+                        "align_mobile": "center",
+                        "title_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "22",
+                          "sizes": []
+                        },
+                        "typography_font_size_tablet": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "800",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "5d7b9964",
+                      "settings": {
+                        "editor": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut lacus, auctor pretium ac ultrices. Dui lacus dignissim tincidunt urna, at enim tempo. Pellentesque amet Lorem ipsum dolor sit amet,<\/p>",
+                        "align": "left",
+                        "align_mobile": "center",
+                        "text_color": "#FFFFFF80",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "normal",
+                        "typography_text_transform": "none",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.8",
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "4cc0cc05",
+                      "settings": {
+                        "image": {
+                          "id": "508",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/testi-avatar.png"
+                        },
+                        "title_text": "Anisa Zahra",
+                        "description_text": "Founder Milenial",
+                        "image_size": { "unit": "%", "size": "", "sizes": [] },
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "5",
+                          "sizes": []
+                        },
+                        "title_color": "#FFFFFF",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "600",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.2",
+                          "sizes": []
+                        },
+                        "description_color": "#FFFFFF80",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Roboto",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "14",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "400",
+                        "description_typography_text_transform": "capitalize",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "position": "left",
+                        "title_size": "div",
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "4379ea53",
+              "settings": {
+                "content_width": { "unit": "px", "size": "1024", "sizes": [] },
+                "gap": "wide",
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "div",
+                "structure": "30",
+                "margin": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "209b2b3d",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": "1"
+                    },
+                    "border_color": "#CADDD3",
+                    "margin": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "2be71d9a",
+                      "settings": {
+                        "image": {
+                          "id": "393",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/free-delivery-1.png"
+                        },
+                        "title_text": "Gratis ongkir",
+                        "description_text": "",
+                        "position": "left",
+                        "title_size": "div",
+                        "image_size": {
+                          "unit": "%",
+                          "size": "35",
+                          "sizes": []
+                        },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#444444",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Nunito Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "800",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "24f0aa9e",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": "1"
+                    },
+                    "border_color": "#CADDD3",
+                    "margin": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "3a710cae",
+                      "settings": {
+                        "image": {
+                          "id": "394",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/support.png"
+                        },
+                        "title_text": "Support 24\/7",
+                        "description_text": "",
+                        "position": "left",
+                        "title_size": "div",
+                        "image_size": {
+                          "unit": "%",
+                          "size": "35",
+                          "sizes": []
+                        },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#444444",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Nunito Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "800",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "36028520",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": "1"
+                    },
+                    "border_color": "#CADDD3",
+                    "margin": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "655bd3e0",
+                      "settings": {
+                        "image": {
+                          "id": "396",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/shield-1.png"
+                        },
+                        "title_text": "Garansi Uang Kembali",
+                        "description_text": "",
+                        "position": "left",
+                        "title_size": "div",
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#444444",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Nunito Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "800",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "2f86ce27",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "overflow": "hidden",
+        "html_tag": "section",
+        "structure": "30",
+        "padding": {
+          "unit": "px",
+          "top": "32",
+          "right": "0",
+          "bottom": "32",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_background": "classic",
+        "background_color": "#123E25"
+      },
+      "elements": [
+        {
+          "id": "62524951",
+          "settings": {
+            "_column_size": "33",
+            "_inline_size": "50.327",
+            "content_position": "center",
+            "align": "center",
+            "_inline_size_tablet": "40"
+          },
+          "elements": [
+            {
+              "id": "6c30cb0",
+              "settings": {
+                "title": "<b>P.s<\/b> Lorem ipsum dolor sit amet, consectetur adipiscing",
+                "header_size": "p",
+                "align": "left",
+                "align_mobile": "center",
+                "title_color": "#FFFFFFAB",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "16",
+                  "sizes": []
+                },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.5",
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        },
+        {
+          "id": "71150901",
+          "settings": {
+            "_column_size": "33",
+            "_inline_size": "29.28",
+            "content_position": "center",
+            "align": "center",
+            "_inline_size_tablet": "30"
+          },
+          "elements": [
+            {
+              "id": "2d02754c",
+              "settings": {
+                "image": {
+                  "id": "4904",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/07\/One.Herba_.png"
+                },
+                "image_size": "full",
+                "align_mobile": "center"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        },
+        {
+          "id": "13ec48bb",
+          "settings": {
+            "_column_size": "33",
+            "_inline_size": "20.038",
+            "content_position": "center",
+            "align": "center",
+            "_inline_size_tablet": "30"
+          },
+          "elements": [
+            {
+              "id": "2720b82f",
+              "settings": {
+                "social_icon_list": [
+                  {
+                    "social_icon": {
+                      "value": "fab fa-instagram",
+                      "library": "fa-brands"
+                    },
+                    "_id": "42ac642",
+                    "social": "fa fa-instagram"
+                  },
+                  {
+                    "social_icon": {
+                      "value": "fab fa-facebook",
+                      "library": "fa-brands"
+                    },
+                    "_id": "79b0034",
+                    "social": "fa fa-facebook"
+                  },
+                  {
+                    "social_icon": {
+                      "value": "fab fa-youtube",
+                      "library": "fa-brands"
+                    },
+                    "_id": "50050ed",
+                    "social": "fa fa-youtube"
+                  }
+                ],
+                "shape": "circle",
+                "align": "right",
+                "align_mobile": "center",
+                "icon_color": "custom",
+                "icon_primary_color": "#9AE185",
+                "icon_secondary_color": "#123E25",
+                "icon_size": { "unit": "px", "size": "20", "sizes": [] },
+                "icon_spacing": { "unit": "px", "size": "15", "sizes": [] },
+                "hover_animation": "grow"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "social-icons",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "zxc159",
+  "type": "page"
+}

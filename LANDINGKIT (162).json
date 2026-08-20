@@ -1,0 +1,3057 @@
+{
+  "content": [
+    {
+      "id": "5fefc317",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "overflow": "hidden",
+        "html_tag": "header",
+        "background_position": "top center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover",
+        "margin": {
+          "unit": "px",
+          "top": "",
+          "right": "0",
+          "bottom": "",
+          "left": "0",
+          "isLinked": "1"
+        },
+        "padding": {
+          "unit": "px",
+          "top": "16",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": ""
+        },
+        "layout": "full_width",
+        "background_position_mobile": "top left",
+        "background_color": "#ffdd93",
+        "background_image": {
+          "id": "477",
+          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/bg-kat-kue.png"
+        },
+        "shape_divider_bottom_height": { "unit": "px", "size": "35" },
+        "shape_divider_bottom_flip": "yes",
+        "shape_divider_bottom_negative": "yes",
+        "shape_divider_bottom_above_content": "yes"
+      },
+      "elements": [
+        {
+          "id": "a9e101e",
+          "settings": {
+            "_column_size": "100",
+            "_inline_size": "",
+            "padding": {
+              "unit": "em",
+              "top": "",
+              "right": "",
+              "bottom": "",
+              "left": "",
+              "isLinked": "1"
+            }
+          },
+          "elements": [
+            {
+              "id": "2f3315b2",
+              "settings": { "anchor": "home" },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "menu-anchor",
+              "elType": "widget"
+            },
+            {
+              "id": "7859c826",
+              "settings": {
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "section",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "23e6eb39",
+                  "settings": { "_column_size": "100", "_inline_size": "" },
+                  "elements": [
+                    {
+                      "id": "261b0a13",
+                      "settings": {
+                        "logo_image": {
+                          "id": "981",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/OneGuitarLogo.png"
+                        },
+                        "logo_link": {
+                          "url": "#home",
+                          "is_external": "",
+                          "nofollow": ""
+                        },
+                        "menus": [
+                          {
+                            "menu_label": "Home",
+                            "menu_link": {
+                              "url": "#home",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_id": "962c9b7"
+                          },
+                          {
+                            "menu_label": "Flash Sale",
+                            "menu_link": {
+                              "url": "#flash-sale",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_id": "491a0da"
+                          },
+                          {
+                            "menu_label": "All Produk",
+                            "menu_link": {
+                              "url": "#all-produk",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_id": "814e06b"
+                          },
+                          {
+                            "menu_label": "Testimoni",
+                            "menu_link": {
+                              "url": "#testimoni",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_id": "ef2808d"
+                          }
+                        ],
+                        "menu_sticky_background": "#2a6343",
+                        "menus_text_color": "#ffffff",
+                        "menus_typography_typography": "custom",
+                        "menus_typography_font_family": "Work Sans",
+                        "menus_typography_font_size": {
+                          "unit": "px",
+                          "size": "16"
+                        },
+                        "menus_typography_font_weight": "bold",
+                        "menus_text_hover_color": "#d6a076",
+                        "menu_type": ""
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "lp_navigation_menu",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "1f2c64a0",
+              "settings": {
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "section",
+                "structure": "20",
+                "margin": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "0",
+                  "bottom": "32",
+                  "left": "0",
+                  "isLinked": "1"
+                },
+                "gap": "wide"
+              },
+              "elements": [
+                {
+                  "id": "2f0fccff",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "42.468",
+                    "content_position": "center",
+                    "align": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "5aa3c6e",
+                      "settings": {
+                        "image_size": "full",
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "25",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "image": {
+                          "id": "982",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-hero-guitar.png"
+                        },
+                        "align_mobile": "center"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "24088dda",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "57.532",
+                    "content_position": "center",
+                    "align": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "53e92d9b",
+                      "settings": {
+                        "title": "Koleksi Gitar Terlengkap dan Murah SeIndonesia",
+                        "header_size": "h1",
+                        "align": "left",
+                        "align_mobile": "center",
+                        "title_color": "#ffffff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Work Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "64",
+                          "sizes": []
+                        },
+                        "typography_font_size_tablet": {
+                          "unit": "px",
+                          "size": "45",
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "42",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "800",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.25",
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "69e83274",
+                      "settings": {
+                        "editor": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut lacus, auctor pretium ac ultrices.<\/p>",
+                        "align": "left",
+                        "align_mobile": "center",
+                        "text_color": "rgba(255,255,255,0.67)",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "normal",
+                        "typography_text_transform": "none",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.8",
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "79f040c6",
+                      "settings": {
+                        "text": "Beli Sekarang",
+                        "align": "left",
+                        "align_mobile": "center",
+                        "size": "md",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Muli",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "background_color": "#d6a076",
+                        "hover_animation": "grow",
+                        "button_text_color": "#121212",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "5",
+                          "right": "5",
+                          "bottom": "5",
+                          "left": "5",
+                          "isLinked": "1"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "981cede",
+              "settings": {
+                "color": "rgba(255,255,255,0.21)",
+                "align": "center",
+                "gap": { "unit": "px", "size": "50" },
+                "gap_mobile": { "unit": "px", "size": "35" },
+                "text": "Divider"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "divider",
+              "elType": "widget"
+            },
+            {
+              "id": "15eab3d5",
+              "settings": {
+                "title": "Koleksi Produk",
+                "align": "center",
+                "align_mobile": "center",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Work Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "36",
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.5",
+                  "sizes": []
+                },
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "83937b8",
+              "settings": {
+                "gap": "no",
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "div",
+                "structure": "30",
+                "margin": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "962af1b",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#3a3a3a",
+                    "margin": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "margin_tablet": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "52385824",
+                      "settings": {
+                        "image": {
+                          "id": "986",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/koleksiProduk-bas.png"
+                        },
+                        "title_text": "Guitar Bass",
+                        "description_text": "",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#ffffff",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "#5a3e00",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "title_size": "div",
+                        "text_align": "center",
+                        "text_align_mobile": "center",
+                        "_padding": {
+                          "unit": "em",
+                          "top": "0",
+                          "right": "1.5",
+                          "bottom": "2",
+                          "left": "1.5",
+                          "isLinked": ""
+                        },
+                        "_padding_tablet": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "image_size_tablet": { "unit": "%", "size": "100" },
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.2"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "5c584fa1",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#3a3a3a",
+                    "margin": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "margin_tablet": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "25977c5c",
+                      "settings": {
+                        "image": {
+                          "id": "989",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/koleksiProduk-elektrik.png"
+                        },
+                        "title_text": "Guitar electric",
+                        "description_text": "",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#ffffff",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "#5a3e00",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "title_size": "div",
+                        "text_align": "center",
+                        "text_align_mobile": "center",
+                        "_padding": {
+                          "unit": "em",
+                          "top": "0",
+                          "right": "1.5",
+                          "bottom": "2",
+                          "left": "1.5",
+                          "isLinked": ""
+                        },
+                        "_padding_tablet": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "image_size_tablet": { "unit": "%", "size": "100" },
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.2"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "7004dd40",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#3a3a3a",
+                    "margin": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "margin_tablet": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "51d218f7",
+                      "settings": {
+                        "image": {
+                          "id": "992",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/koleksiProduk-akustik.png"
+                        },
+                        "title_text": "Guitar accoustic",
+                        "description_text": "",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#ffffff",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "#5a3e00",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "title_size": "div",
+                        "text_align": "center",
+                        "text_align_mobile": "center",
+                        "_padding": {
+                          "unit": "em",
+                          "top": "0",
+                          "right": "1.5",
+                          "bottom": "2",
+                          "left": "1.5",
+                          "isLinked": ""
+                        },
+                        "_padding_tablet": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "image_size_tablet": { "unit": "%", "size": "100" },
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.2"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "4fabff07",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "html_tag": "section",
+        "structure": "20",
+        "background_background": "classic",
+        "background_image": {
+          "id": "995",
+          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/bgImg-flashsale.png"
+        },
+        "background_position": "center center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "a0d394f",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "",
+            "_inline_size_tablet": "55"
+          },
+          "elements": [
+            {
+              "id": "5147ba96",
+              "settings": { "anchor": "flash-sale" },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "menu-anchor",
+              "elType": "widget"
+            },
+            {
+              "id": "67d90ee6",
+              "settings": {
+                "title": "Temukan Guitar<br>Pilihanmu Sekarang",
+                "align": "center",
+                "align_mobile": "center",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Work Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "36",
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.5",
+                  "sizes": []
+                },
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "7a9b1d0d",
+              "settings": {
+                "editor": "<p>Lorem ipsum dolor sit ametc onsectetur adipiscing elit ipsum.<\/p>",
+                "align": "center",
+                "align_mobile": "center",
+                "text_color": "rgba(255,255,255,0.67)",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "18",
+                  "sizes": []
+                },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_text_decoration": "none",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.8",
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            },
+            {
+              "id": "76283751",
+              "settings": {
+                "intro": "",
+                "day": "20",
+                "month": "1",
+                "year": "2021",
+                "label_days": "Hari",
+                "label_hours": "Jam",
+                "label_minutes": "Menit",
+                "label_seconds": "Detik",
+                "intro_color": "#ffffff",
+                "intro_typography_typography": "custom",
+                "intro_typography_font_family": "Work Sans",
+                "intro_typography_font_weight": "600",
+                "intro_typography_text_transform": "capitalize",
+                "intro_typography_font_style": "normal",
+                "intro_typography_text_decoration": "none",
+                "text_color": "#ffffff"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "countdown_simple",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        },
+        {
+          "id": "64050b66",
+          "settings": {
+            "_column_size": "50",
+            "_inline_size": "",
+            "_inline_size_tablet": "45"
+          },
+          "elements": [],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "99da7a3",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "overflow": "hidden",
+        "html_tag": "section",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "32",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "7648ae4a",
+          "settings": { "_column_size": "100", "_inline_size": "" },
+          "elements": [
+            {
+              "id": "364801f5",
+              "settings": { "anchor": "all-produk" },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "menu-anchor",
+              "elType": "widget"
+            },
+            {
+              "id": "2f7b0a7d",
+              "settings": {
+                "title": "Best Seller di One.Guitar",
+                "align": "center",
+                "align_mobile": "center",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Work Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "36",
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.5",
+                  "sizes": []
+                },
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "7547ee6a",
+              "settings": {
+                "gap": "wide",
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "div",
+                "structure": "30",
+                "margin": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "6434bca4",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#3a3a3a",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "margin_tablet": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "3684328f",
+                      "settings": {
+                        "image": {
+                          "id": "1021",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/bestSeller-akustik.png"
+                        },
+                        "title_text": "Guitar accoustic",
+                        "description_text": "Rp 8.720.000",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#ffffff",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "rgba(255,255,255,0.20)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "line-through",
+                        "title_size": "div",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "text_align": "center",
+                        "text_align_mobile": "center",
+                        "_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "image_size_tablet": { "unit": "%", "size": "100" },
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.2"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "464069e9",
+                      "settings": {
+                        "title": "Rp 5.720.000",
+                        "header_size": "span",
+                        "align": "center",
+                        "title_color": "#ffffff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "18" },
+                        "typography_font_weight": "800",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.25"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "4511f696",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#3a3a3a",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "margin_tablet": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "475c5448",
+                      "settings": {
+                        "image": {
+                          "id": "1023",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/bestSeller-bass.png"
+                        },
+                        "title_text": "Guitar bass",
+                        "description_text": "Rp 8.720.000",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "75",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#ffffff",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "rgba(255,255,255,0.20)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "line-through",
+                        "title_size": "div",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "text_align": "center",
+                        "text_align_mobile": "center",
+                        "_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "image_size_tablet": { "unit": "%", "size": "100" },
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.2"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "6ef53404",
+                      "settings": {
+                        "title": "Rp 5.720.000",
+                        "header_size": "span",
+                        "align": "center",
+                        "title_color": "#ffffff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "18" },
+                        "typography_font_weight": "800",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.25"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "2610d53b",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#3a3a3a",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "margin_tablet": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "6181f23b",
+                      "settings": {
+                        "image": {
+                          "id": "1025",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/bestSeller-elektrik.png"
+                        },
+                        "title_text": "Guitar Electric",
+                        "description_text": "Rp 8.720.000",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#ffffff",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "rgba(255,255,255,0.20)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "line-through",
+                        "title_size": "div",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "text_align": "center",
+                        "text_align_mobile": "center",
+                        "_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "image_size_tablet": { "unit": "%", "size": "100" },
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.2"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "750ba0c8",
+                      "settings": {
+                        "title": "Rp 5.720.000",
+                        "header_size": "span",
+                        "align": "center",
+                        "title_color": "#ffffff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "18" },
+                        "typography_font_weight": "800",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.25"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "4ad2985c",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "overflow": "hidden",
+        "html_tag": "section",
+        "padding": {
+          "unit": "px",
+          "top": "32",
+          "right": "0",
+          "bottom": "32",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "2551536d",
+          "settings": { "_column_size": "100", "_inline_size": "" },
+          "elements": [
+            {
+              "id": "2954e685",
+              "settings": {
+                "title": "Semua Koleksi di One.Guitar",
+                "align": "center",
+                "align_mobile": "center",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Work Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "36",
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.5",
+                  "sizes": []
+                },
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "19ac8952",
+              "settings": {
+                "gap": "wide",
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "div",
+                "structure": "30",
+                "margin": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "42631ef5",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#3a3a3a",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "margin_tablet": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "43fe0703",
+                      "settings": {
+                        "image": {
+                          "id": "1028",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/allCollect-akustik-1.png"
+                        },
+                        "title_text": "Guitar accoustic",
+                        "description_text": "Rp 8.720.000",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#ffffff",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "rgba(255,255,255,0.20)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "line-through",
+                        "title_size": "div",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "text_align": "center",
+                        "text_align_mobile": "center",
+                        "_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "image_size_tablet": { "unit": "%", "size": "100" },
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.2"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "1379dfb2",
+                      "settings": {
+                        "title": "Rp 5.720.000",
+                        "header_size": "span",
+                        "align": "center",
+                        "title_color": "#ffffff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "18" },
+                        "typography_font_weight": "800",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.25"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "38dc631f",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#3a3a3a",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "margin_tablet": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "105d9c7d",
+                      "settings": {
+                        "image": {
+                          "id": "1029",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/allCollect-bass.png"
+                        },
+                        "title_text": "Guitar bass",
+                        "description_text": "Rp 8.720.000",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#ffffff",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "rgba(255,255,255,0.20)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "line-through",
+                        "title_size": "div",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "text_align": "center",
+                        "text_align_mobile": "center",
+                        "_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "image_size_tablet": { "unit": "%", "size": "100" },
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.2"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "1dd24057",
+                      "settings": {
+                        "title": "Rp 5.720.000",
+                        "header_size": "span",
+                        "align": "center",
+                        "title_color": "#ffffff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "18" },
+                        "typography_font_weight": "800",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.25"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "1f7b28e1",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#3a3a3a",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "margin_tablet": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "18e19b97",
+                      "settings": {
+                        "image": {
+                          "id": "1031",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/allCollect-elektrik.png"
+                        },
+                        "title_text": "Guitar Electric",
+                        "description_text": "Rp 8.720.000",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#ffffff",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "rgba(255,255,255,0.20)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "line-through",
+                        "title_size": "div",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "text_align": "center",
+                        "text_align_mobile": "center",
+                        "_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "image_size_tablet": { "unit": "%", "size": "100" },
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.2"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "697141b9",
+                      "settings": {
+                        "title": "Rp 5.720.000",
+                        "header_size": "span",
+                        "align": "center",
+                        "title_color": "#ffffff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "18" },
+                        "typography_font_weight": "800",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.25"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "3313bd71",
+              "settings": {
+                "gap": "wide",
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "div",
+                "structure": "30",
+                "margin": {
+                  "unit": "px",
+                  "top": "",
+                  "right": "0",
+                  "bottom": "",
+                  "left": "0",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [
+                {
+                  "id": "7e7642e7",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#3a3a3a",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "margin_tablet": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "6fba0761",
+                      "settings": {
+                        "image": {
+                          "id": "1028",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/allCollect-akustik-1.png"
+                        },
+                        "title_text": "Guitar accoustic",
+                        "description_text": "Rp 8.720.000",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#ffffff",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "rgba(255,255,255,0.20)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "line-through",
+                        "title_size": "div",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "text_align": "center",
+                        "text_align_mobile": "center",
+                        "_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "image_size_tablet": { "unit": "%", "size": "100" },
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.2"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "53bf99dc",
+                      "settings": {
+                        "title": "Rp 5.720.000",
+                        "header_size": "span",
+                        "align": "center",
+                        "title_color": "#ffffff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "18" },
+                        "typography_font_weight": "800",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.25"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "2dd93750",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#3a3a3a",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "margin_tablet": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "3615c5cb",
+                      "settings": {
+                        "image": {
+                          "id": "1029",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/allCollect-bass.png"
+                        },
+                        "title_text": "Guitar bass",
+                        "description_text": "Rp 8.720.000",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#ffffff",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "rgba(255,255,255,0.20)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "line-through",
+                        "title_size": "div",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "text_align": "center",
+                        "text_align_mobile": "center",
+                        "_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "image_size_tablet": { "unit": "%", "size": "100" },
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.2"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "6242be3f",
+                      "settings": {
+                        "title": "Rp 5.720.000",
+                        "header_size": "span",
+                        "align": "center",
+                        "title_color": "#ffffff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "18" },
+                        "typography_font_weight": "800",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.25"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "4c17b74d",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "align": "center",
+                    "background_background": "classic",
+                    "background_color": "#3a3a3a",
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "margin_tablet": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "4ab47f70",
+                      "settings": {
+                        "image": {
+                          "id": "1031",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/allCollect-elektrik.png"
+                        },
+                        "title_text": "Guitar Electric",
+                        "description_text": "Rp 8.720.000",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#ffffff",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "description_color": "rgba(255,255,255,0.20)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "line-through",
+                        "title_size": "div",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "text_align": "center",
+                        "text_align_mobile": "center",
+                        "_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "_padding_tablet": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        },
+                        "image_size_tablet": { "unit": "%", "size": "100" },
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.2"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "2ec92ffa",
+                      "settings": {
+                        "title": "Rp 5.720.000",
+                        "header_size": "span",
+                        "align": "center",
+                        "title_color": "#ffffff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "18" },
+                        "typography_font_weight": "800",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.25"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "51bd5b9b",
+              "settings": {
+                "text": "Lihat Semuanya",
+                "align": "center",
+                "align_mobile": "center",
+                "size": "md",
+                "typography_typography": "custom",
+                "typography_font_family": "Muli",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "18",
+                  "sizes": []
+                },
+                "typography_font_weight": "bold",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "typography_text_decoration": "none",
+                "background_color": "#d6a076",
+                "hover_animation": "grow",
+                "button_text_color": "#121212",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "5",
+                  "right": "5",
+                  "bottom": "5",
+                  "left": "5",
+                  "isLinked": "1"
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "35",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "button",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "891c1f3",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "overflow": "hidden",
+        "html_tag": "section",
+        "padding": {
+          "unit": "px",
+          "top": "32",
+          "right": "0",
+          "bottom": "32",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "50be617e",
+          "settings": { "_column_size": "100", "_inline_size": "" },
+          "elements": [
+            {
+              "id": "1607c73",
+              "settings": { "anchor": "testimoni" },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "menu-anchor",
+              "elType": "widget"
+            },
+            {
+              "id": "25f4e3dd",
+              "settings": {
+                "title": "Testimoni Pelanggan one Guitar",
+                "align": "center",
+                "align_mobile": "center",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Work Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "36",
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.5",
+                  "sizes": []
+                },
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "16a89870",
+              "settings": {
+                "gap": "wider",
+                "content_position": "middle",
+                "overflow": "hidden",
+                "html_tag": "div",
+                "margin": {
+                  "unit": "px",
+                  "top": "35",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "padding": {
+                  "unit": "em",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "background_background": "classic",
+                "background_image": {
+                  "id": "1034",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/bgImg-testimoni-guitar.png"
+                },
+                "background_position": "center right",
+                "background_repeat": "no-repeat",
+                "background_size": "cover",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "10",
+                  "right": "10",
+                  "bottom": "10",
+                  "left": "10",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [
+                {
+                  "id": "77b237ef",
+                  "settings": {
+                    "_column_size": "100",
+                    "_inline_size": "59.961",
+                    "content_position": "center",
+                    "align": "center",
+                    "margin": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": "1"
+                    },
+                    "background_image": {
+                      "id": "1034",
+                      "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/bgImg-testimoni-guitar.png"
+                    },
+                    "background_position": "top right",
+                    "background_repeat": "no-repeat",
+                    "background_size": "cover",
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "1a38b635",
+                      "settings": {
+                        "title": "Guitar yang sangat berkualitas dengan harga yang sangat terjangkau",
+                        "header_size": "h4",
+                        "align": "left",
+                        "align_mobile": "center",
+                        "title_color": "#ffffff",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Work Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "24",
+                          "sizes": []
+                        },
+                        "typography_font_size_tablet": {
+                          "unit": "px",
+                          "size": "24",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "800",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.25",
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "24",
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "2cd967d7",
+                      "settings": {
+                        "title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut lacus, auctor pretium ac ultrices. Dui lacus dignissim tincidunt urna, at enim tempo. Pellentesque amet Lorem ipsum dolor sit amet,",
+                        "header_size": "p",
+                        "align": "left",
+                        "align_mobile": "center",
+                        "title_color": "rgba(255,255,255,0.67)",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "normal",
+                        "typography_text_transform": "none",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.8",
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "20b9f14b",
+                      "settings": {
+                        "title_text": "John Guitar Doe",
+                        "description_text": "Founder OneGuitar Band",
+                        "image_size": {
+                          "unit": "%",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "5",
+                          "sizes": []
+                        },
+                        "title_color": "#ffffff",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Work Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "bold",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.2",
+                          "sizes": []
+                        },
+                        "description_color": "rgba(255,255,255,0.67)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Roboto",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "14",
+                          "sizes": []
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "capitalize",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none",
+                        "image": { "url": "", "id": "" },
+                        "position": "left",
+                        "title_size": "div",
+                        "image_size_tablet": { "unit": "%", "size": "40" },
+                        "content_vertical_alignment": "middle",
+                        "_margin": {
+                          "unit": "px",
+                          "top": "35",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "88f97bf",
+                  "settings": {
+                    "_column_size": "100",
+                    "_inline_size": "40.039"
+                  },
+                  "elements": [],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "6dc28996",
+              "settings": { "space": { "unit": "px", "size": "30" } },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "spacer",
+              "elType": "widget"
+            },
+            {
+              "id": "89e8ff1",
+              "settings": {
+                "color": "rgba(255,255,255,0.21)",
+                "align": "center",
+                "gap": { "unit": "px", "size": "50" },
+                "gap_mobile": { "unit": "px", "size": "35" },
+                "text": "Divider"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "divider",
+              "elType": "widget"
+            },
+            {
+              "id": "2c1507a0",
+              "settings": {
+                "gap": "wide",
+                "content_position": "top",
+                "html_tag": "div",
+                "structure": "30",
+                "margin": {
+                  "unit": "px",
+                  "top": "",
+                  "right": "0",
+                  "bottom": "",
+                  "left": "0",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [
+                {
+                  "id": "5fdcefdf",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "50.049",
+                    "_inline_size_tablet": "40"
+                  },
+                  "elements": [
+                    {
+                      "id": "607b8c32",
+                      "settings": {
+                        "title": "<b>P.s<\/b> Lorem ipsum dolor sit amet, consectetur adipiscing",
+                        "header_size": "p",
+                        "align": "left",
+                        "align_mobile": "center",
+                        "title_color": "#FFFFFFAB",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "typography_font_weight": "normal",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "3dad905a",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "24.976",
+                    "_inline_size_tablet": "30",
+                    "content_position": "top"
+                  },
+                  "elements": [
+                    {
+                      "id": "19a57dfd",
+                      "settings": {
+                        "image_size": "full",
+                        "align_mobile": "center",
+                        "image": {
+                          "id": "981",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/OneGuitarLogo.png"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "2c427dfa",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "24.971",
+                    "_inline_size_tablet": "30"
+                  },
+                  "elements": [
+                    {
+                      "id": "6cc22758",
+                      "settings": {
+                        "social_icon_list": [
+                          {
+                            "social_icon": {
+                              "value": "fab fa-instagram",
+                              "library": "fa-brands"
+                            },
+                            "_id": "42ac642",
+                            "social": "fa fa-instagram"
+                          },
+                          {
+                            "social_icon": {
+                              "value": "fab fa-facebook",
+                              "library": "fa-brands"
+                            },
+                            "_id": "79b0034",
+                            "social": "fa fa-facebook"
+                          },
+                          {
+                            "social_icon": {
+                              "value": "fab fa-youtube",
+                              "library": "fa-brands"
+                            },
+                            "_id": "50050ed",
+                            "social": "fa fa-youtube"
+                          }
+                        ],
+                        "align": "right",
+                        "align_mobile": "center",
+                        "icon_color": "custom",
+                        "icon_primary_color": "#d6a076",
+                        "icon_secondary_color": "#121212",
+                        "icon_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "icon_spacing": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "hover_animation": "grow"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "social-icons",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "zxc162",
+  "type": "page"
+}

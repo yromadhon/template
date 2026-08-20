@@ -1,0 +1,2929 @@
+{
+  "content": [
+    {
+      "id": "1f3d25ec",
+      "settings": {
+        "gap": "wide",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "0",
+          "bottom": "60",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_background": "classic",
+        "margin_mobile": {
+          "unit": "px",
+          "top": "",
+          "right": "0",
+          "bottom": "",
+          "left": "0",
+          "isLinked": "1"
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20",
+          "isLinked": ""
+        },
+        "custom_height": { "unit": "vh", "size": "60", "sizes": [] },
+        "background_color_b": "#fc8fcd",
+        "shape_divider_bottom_height": {
+          "unit": "px",
+          "size": "65",
+          "sizes": []
+        },
+        "shape_divider_bottom_negative": "yes",
+        "background_position": "bottom center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover",
+        "background_overlay_background": "classic",
+        "background_overlay_repeat": "no-repeat",
+        "background_overlay_size": "cover",
+        "_title": "Header",
+        "background_image": {
+          "id": "4090",
+          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/element.png"
+        },
+        "background_gradient_angle": {
+          "unit": "deg",
+          "size": "140",
+          "sizes": []
+        },
+        "background_overlay_position": "top center",
+        "background_overlay_opacity": {
+          "unit": "px",
+          "size": "0.86",
+          "sizes": []
+        },
+        "background_color_b_stop": { "unit": "%", "size": "85" },
+        "background_overlay_image": {
+          "id": "4104",
+          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/element-bg-1.png"
+        }
+      },
+      "elements": [
+        {
+          "id": "183035ff",
+          "settings": {
+            "_column_size": "100",
+            "_inline_size": "",
+            "content_position": "center",
+            "margin_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": ""
+            },
+            "background_background": "classic",
+            "background_color": "#5568e8",
+            "border_radius": {
+              "unit": "px",
+              "top": "15",
+              "right": "15",
+              "bottom": "15",
+              "left": "15",
+              "isLinked": "1"
+            },
+            "padding": {
+              "unit": "em",
+              "top": "4",
+              "right": "5",
+              "bottom": "4",
+              "left": "5",
+              "isLinked": ""
+            },
+            "padding_mobile": {
+              "unit": "em",
+              "top": "3",
+              "right": "2",
+              "bottom": "3",
+              "left": "2",
+              "isLinked": ""
+            }
+          },
+          "elements": [
+            {
+              "id": "78544503",
+              "settings": {
+                "align_mobile": "center",
+                "space_mobile": { "unit": "%", "size": "50", "sizes": [] },
+                "image": {
+                  "id": "15",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/logo.png"
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "40",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            },
+            {
+              "id": "48f161bf",
+              "settings": {
+                "title": "TERIMAKASIH SUDAH MEMBELI PRODUK DIGITAL KAMI",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "14",
+                  "sizes": []
+                },
+                "_background_background": "classic",
+                "_background_position": "top right",
+                "_background_repeat": "no-repeat",
+                "header_size": "p",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.3",
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "align": "center",
+                "typography_text_transform": "uppercase",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": "3",
+                  "sizes": []
+                },
+                "typography_font_weight": "800",
+                "align_mobile": "center",
+                "typography_font_family": "Nunito Sans",
+                "typography_line_height_mobile": { "unit": "em", "size": "1.5" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "7a904d5c",
+              "settings": {
+                "title": "Selamat Datang di Member Area\nProduk Digital Kami",
+                "align_mobile": "center",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "42",
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": "36",
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.3",
+                  "sizes": []
+                },
+                "typography_line_height_mobile": {
+                  "unit": "em",
+                  "size": "1.3",
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": "0.2",
+                  "sizes": []
+                },
+                "animation_duration": "fast",
+                "title_color": "#FFFFFF",
+                "typography_font_family": "Montserrat",
+                "typography_font_weight": "800",
+                "align": "center"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "62d77efc",
+              "settings": {
+                "editor": "<p><!--(figmeta)eyJmaWxlS2V5IjoidktiaUFEQnpjT3J5MEJ0aTlOWmVoRSIsInBhc3RlSUQiOi0xLCJkYXRhVHlwZSI6InNjZW5lIn0K(\/figmeta)--><!--(figma)ZmlnLWtpd2kCAAAAPx4AALV7+Z8jyVVnREqqo6unp+fwiTHGGGMMmJ6e8czYGOOsVKqUVZIyJzOl6h6M5SwpqyqnVZJQqqq7xsYYr\/diuTFm1yxe42XBGNbc5xpzLLvsYczlNcvCgjHmPj58+Av4fiPyUleb35jPZyree\/HyxYsX7714EaF+SzdO0+goDs\/nsRD37bpObxiEph8K\/Ndzm\/bQapu9HTsAKvuB7VdwQ3HbvSbgWuDs9MwOoHoQ3uzYABoKGAY2Za0pXiV5GOw53tC3O67JL9d7bui0bg6DttvvNId9b8c3m\/x+IwOHTbdHfDPHfbvl20EbpEuBZffsIchee\/hU3\/ZvgrhVJfq21yHxsnknSaHyDcCCBGmORpg6SL5tNoduT7EJhez7TsgRZW82jr3jKI3BZqErtKkxmLruQIFyP5mOk+mRfzohT8\/tPW37LjqE21T9lKBt+wA6bZBE07X6XbtHq0jL7A3MAJCx47t9D0Ct5Ztd8tW3Xbdjm72h69m+GTpuD8TGwLZC1we0RluiXe84SuyG3ek4XkBw0wcTFkmtwiXf3ul3TH\/ouZ2bO0rIFobqNe0mjFPyXQ7tG1TpvqDjWCRcCW52t12u6P1OD4P1FPXq9iSejruYlRAPeWYQDMM2xO1wNeAvflf5gGya\/p7NsYxuvxM6eg1qVBWabPd9dtUtt+MWWKPj7LRD9c1aAFsrSE0OXzTd5o4NfEN\/kqObWAW\/Y1L2pcBthUMlA9hW2\/SbBXa56bRatm\/rGdxn37A6\/UDb80q7T9r9gRn2CyNfVaMAeKDT7zo9N3BCDvGgFyXTpV7M9cDtOFxgATdrOlhNjEZVQZEFia2yB1YXIEkwN1cDtFpBA1PXVVFUd7qmmlkDHrbrAFhzThCdwSiaxNroCC\/fDi1l75bD6cmW01GDhI5ayZp9eBiPMkXrTq+HoA3aZtPdR6do+q5XorLlwj+wgL3mcLvTp17GtmntrZJqYXxnaakwWHN9Z8fRkS76HlwTrey4+wqACqHWIYAjdIaW6dG56yU2bLm+pUKnQaHNeDRbRMtkNsU3eYBgZCwrzAlYYrrOnl06mdE7PTmIF\/1pskzxjW9yGsJzbtidAICERgh\/2sWwZtN0uagsGhYTdMF+pa7smswHBsbITFoLLFNNoN6CxOZQf9HIEMW9FiwXs1uxOUmOpvigECYQJY5KXNLthxloaGYrmkNKPj9MRa22DJ7qmz5Jhun77r5yIU6iplH7qb7TQc7xlbXrWtTuLOGwXWQoNeq2PbDZLXOpxvZsNomjqTuPc8vW+z3t2dARnwUIe8Ay6G+Hvqlg44ZyeLXQambt2SJ5djZdRhN83rFbZKoYDk6gQsvY7QfI3o5a0fLrQbxYJvBZ0lwPXZVPt90wdLuAjO7sNI2t00U6W2BxmnbLRK5Ah7B8N4CLOj5gad+06bNYV2AGNh81lGdiKsgdFnwDeN1T+aKBxnI6gNYGCIHZopssFpRe+BbiT62vVADCEWnC7u2EXHyjGaXHOsoMC8kUJFG6hlSRqD2p7vV2QBK7ns1WBgM2htdsoanZd+azxfJu76tZLkwApXMXEzlh32mq8WVOaNu5eTvR+ex0ubNIxlpIXTtkxZylgob2z1r5jRctl\/Fiii5wOZ7yLSQslbikWqzT5cyP0+RZiC5MpNRRlin0kAUEhz6fxEGcTQoG9wM3SwehbXJdpQWf0CuMfRq7cs9i+qyFdtdzfVPt0XBmLQZWWsaFiS5kVYAyz4kYOhrd0utTKNtGPnoaZlMaSGwHoQPzAtbcyhvBfsFs2laayZqdQolFxtv4jLyFpWtmP+Qmj1ng893TdJkcngP9jF96pmUPEai6yKipzwJldUOlFhBRVATO0\/YwdIdZWodppnBiRLC2TpE\/4Pm2D5sPWZ8Bl31fzXgbiRttzeq4qg6oO5xWVBFx2e0N4dmKTZgtiBmGTtdGvgIuuy4KvKGag6Fh3VHDV21utYDrugO7B9kaGlOFyxq4PEyCToaaTqm60fRNRsYm+vbsm\/lnl4AOXF1mbIWLaJompY4vQB5FtREOkZuQUbM9WTSdAN4xsAHKFqpAtAZKFZSDLd\/tIohViqpVSHmOqldoOhs1KpQiHa15\/aCtaZmw9ZKSy9ooSVrUZkkoJF1idahpmaStkpJLulyStKT7SkIh6YpWFMsAplzY\/SvEXN7VFaoW+cAKrZD6oBopo2ZCH6rScpkPV4la5HOqpELicxGijjVkH7DnYbtHmW\/2ELmqjn6+HaUokvX6buAcYPW3HQsdgoJyRKLUqqAGd0NdKeEL+nbRVSffCqWhv12hrek8VODrwWgxm0yayUJHFeRkbvqPZBFMUUW8\/hYhuWRAxWOE8DJGv33DQ6bUEWxBAvdThcmdPlKZNFIcMjAY4HUhJzNsigpEcTLBxiTrC7Ep5BH+GAf4U4vwp673Lnx8B5g8xx\/DBwncJeE2\/tSO8aeuJAXL2RwfjAiLUMj5TMcUGIxutFwkd4RcO7l2Dbg8ufYIGuPk2nU0tZNHSKyfPEJi4+QREte8aIGs7EzHMb4zjk6TsfArQrfyMgydZ9HkNMY38lSVZM8XRgtW6kUnsZC1w+gkmZyDX6ZM+AAMCFmmo0UyXwKrkXcQLZIIn5yexItk1EqOThcwLVJ8dpoQ8ARHbbjS7TTVqRKwGmb102AejeBnK996qB1crGe2ScnQ3M4K8HsIaHFxOcGqBJTnODcpGLstPEytb\/VrK5qn8K\/yEwSAKsklmmGOGJ6N8piq10AYFhirM8tUGbsBEia7A3CtIt\/L7V5VC9Ub\/qKIwxYMQOkTKCNjcQouBz6tvF+iHlQZthVHS2XgP5EeKnJ0Ceu6p1gyLQzLC0ivURu0SkG0jexsuxY4PRY6667f7KHdMFs++zebPZUNLvX6Xaq0hQOYifYythxO6b6mbq+0dXs\/iny2V01T1X0PWLp90LdU+1Cg8Yf9gToiPoeBifa5wb46\/T\/PCvbZPh+LQ\/oLLKtLvV8Y6G36s9pOQPqLuLGi\/WzX71G\/F9MoaD8HGwyX8iXNUJ0dPrfVMTmPl3Z3fO6QnxfA19C+bA\/bLdrPb6E0Qvvytm6\/oK3HfUWo8S98Srev9HT7RSyO0X5xp7VN\/EtcT7Wv8kPVfqmnv7\/m7fVop0c6SB9or6Olno\/6YYf4Y2iJv9rc9gdoHze3B8SfQEu9nxxoOa8ZQCG0r93u7HN9vgwt+V6Hlnxfbu61OY\/XW7uq6P8Kq6UC4Q2Wp3DT6vvk28ZeS9xCcmPbbGn5dgsHP7QttNfR7qB9FG0bw3I8By3l77b1fDDaDvXptN1d+g3KI1XZ9Bzs5GjdXe+JJ9F6u96TlPPUrveaa2j9Xe\/aY2iDzm6X34Ud1yJ\/H9sK12XQtZs8G++jpR43untd0m\/2OqqyebrX3wvRfiXKEer1RrQB2q8awOBo3+QFIelDtKS\/2d\/ziUe+12Z74Pe3ue6joOuRfxxqPeKwpwrcQywT1+9ogFsDtMcD3Z8M9LyfGewpf7k18EMf7QTtdbQnQYDMK8QULfEZ2kfRztE+hvar0b4a7QLt42hTtE+gXaKlnU7RvgbtWRAgZwtxGy3l3UFLeedoKe9ZtJT3FrSU91a0lPc1aCnvbWgp72vRUt7bZRBcp8Cvk9ZAafgOAhT5zwhQ5jsJUOg\/J0Cp\/4IAxf5LApT7rwhQ8L8mQMlfD0Cp+m8IUPI3EKDkbyRAyd9EgJK\/mQAlfwsBSv5WApT8bQQo+dsJUPK7ACidv4MAJb+bACV\/JwFK\/rcEKPnfEaDk9xCg5O8iQMn\/ngAlfzcBSn4vgEcp+T8QoOT3EaDk7yFAye8nQMn\/kQAlfy8BSv5PBCj5+whQ8vcToOQPAHiMkn+AACV\/kAAl\/yABSv4hApT8nwlQ8ocIUPIPE6DkHyFAyT9KgJJ\/DMCrKfnHCVDyTxCg5J8kQMk\/RYCSf5oAJf8MAUr+WQKU\/HMEKPm\/EKDkDwN4nJJ\/ngAlf4QAJf8CAUr+RQKU\/EsEKPmXCVDyfyVAyb9CgJL\/GwFK\/u8AnqDkXyVAyf+DACX\/TwKU\/L8IUPL\/JkDJHyVAyb9GgJI\/RoCSf50AJf8GgCcp+TcJUPJvEaDk3yZAyR8nQMn\/hwAlf4IAJf8OAUr+vwQo+XcJUPL\/A6BS1O8RoOTfJ0DJ\/58AJf8BAUr+QwKU\/EkClPxHBCj5UwQo+Y8JUPKn5d23BiitltiuxTUh8xLLYE3ZjeZzFjnSOFzMTliWLWf4a2xPZgdCyoPzZZyKmtTXFcKo4fr6mPiUFRnqr3G0jBTvOqqvZIITosWi0Rw\/g3OskBtLjo1yLj2OxrPbKUDjODk6xuH4GOUdCsZxvIySCaB6DJVT1hIoHM9weI5x3QB4bRmfqMsn3bV+lhzgjDcivKHuUPWw2cuDMC790w45QmG0iDC3TbF5sKDMKUYGdkkpI4wHlJ2vCDmiIVA9GzMWkkvW2bWzJE0OUFRJUUeTXX1fFo0UBXcqnpZrkD1ND2eLE\/FGsZ4oo98RGwoIj1EkT6k56vZoChpODg57QLiqCSjrUHViadbFA8Crd71XxaXFDOcMsECTrZQdAC4fKvNZVDZbtWfFfXPOpaV6xFvFlfhk9kxiQYqH+0IYcV3ezwKxC0M24QDCaNyKzwUc5hDUTjKN2zEtA\/EGKc3kKIbcGip4YLqsnIo6kX3N2ECxihskLWxrdByxdI4XKVxMFpj60GlyeCMl7J7FC1xMxWEEYyIFyNpE3Vapy5ABTIxL5gm0SbG9yMbR5Hx+nGJfkWvj4qI4xa4i1\/VnAwwIEmy3QdWK2b1dys3DaDI5wD1LCx2pOJCXjrHKCwi\/tT27gwHeKeVWu0ISRv0AF0HjVNzAWWYxwUTyg0\/tOOdDXdfAy0ympTDW4Y26NB8IeTsZL3kiM9h3E0CNQGHYOjEzHeFgBWz9MFmkSyu3FKbQgHdV8bUdTl8Ya6PZyUkExbKoLY9hA6GtCq0QzIeYqLIjhrooPBqfZQGx1ixsKQxjgYMlpixlKcnQ509lSaN2ppBevLw9W9zKVZjC36MJBhurEXNFLi4vMxauITENSWOmwpcyOD85mE0y8alCMC4SmYZzISkFGDhVMrgCOn8Ls0GAwrC52DwZGoZaKDkHDRUFroYwdyinBPrxYYzjLCZvbB4mk3gPng8vTVWnGtnAkHSkdoRciVMpVfUgKhOfogCR9TyzNiYJksvinDqEs+D0gKfZA7CRIJaS6zWfTbHMeqD10+nhhDexU\/BUJW4kaT\/visfIMJtaayv\/vhulWL3MUKOcqqXK+enBJEmPIYzjUttwFsbRSafUjoMYdw+SPQ\/Bd1Xae1BU0t7hYRovsZq1RTROTpkj62X+a6Ap8t9aOl\/E0Rgc6yEToHJIZ3o4w1IoubtCjk8zL0NIeMhkM3Y047NklF+j5\/cvLNDVPb60cGRSh0hD0XAlw6M78Jr+0M8TIg+5+mPL2h+qTVneNQgimghqPCx25qbQGlN0xrBjcpggNLDa+ErLfC+SPL0PycXLYiykALw7QhN1zBa4BsvvzCThoscglt+c1XBvhHnknPUMLZgbGSHnX+uavb46nKxnCmwjdR0tmJCc8hYXoxSz5iUvnq31fS5v5LInJ3lBgJ5D8SUOX05zmL9xXmQ35\/MYiUPFi3FQkJWU74MpS5KVO04vwl6sbKi4sLDmAGd\/db0hcCmYPdLKYF9dOBhs+WMAxZC9lwTYyuHMqTA20tPDQ1xYwcnVjqhkvkrgcquojRailp4dMTJ63DuxbkBRG9E5PwRXBeaeLplwuUmhH0EJM2IncKe4j5JiHRyt2WIUB+pVDZF2KwV5I9NlsJMJE4bTGvZsO7viMzv75s0AgOyoDYivLMgqS2p4XciIPzIwkE6KoKlNT08ChBtMkwpsHVmIoXpJNTWgYyIpH50iQhcZtj7KLLsxZ+DiCecxsbmDpIQlqWWDyEJUsU15SAJYs9tJ+ZuEDYHwXtk+8OaBTB1SY15ZaZ\/InpBxv+W7e6QY2c8BajaeztXtQB23AbhIA9TInpDWdLpS8io5Vm8FWZaCc1USa56WyQCTY2ZcQswpJSX7BM+B5Y0XvilTdnYLux0fw99gH8jDU2FHXd5gCnhIGe63bYRE2+k0h24LT23sxoUa7tX1ryqkuRgVY0Z4pZwemdMjGArlJ7JbBTUSPL8s\/DwR1gK1XXRQBODb00UCfeQ4SeeT6Fz54BZKa40ql4O23uT0KJlmo80VArvhM13P44Nbelqe6vPjSXQ6HR3f44MTFKwIBIAIArWaAGv8bQn2+Ck6jL9R2yucQLVhdISVfvX8GIWKWBOGAjTx8TlWIL\/afZOoVVDN8MSSrnFJqNypSU9OIzXBBltNek3p4msZqDteizvuW2qjWdeQJn9ZWVJvZKDueB2+LHaVzQLRnV8+QppZArikAE18fcogGaAgRqtJX4G0UBThlwtEd75hDOdDaMDbsBXJ+yqoZjAj9QzKyUHtKyWmu7fLhGdPWdhwcvdfIGpm6wSZBP1X2WpSM1Y5xVpNQA9cpGp2m186qavTFzgfXCFoplY5vKutCcM+dIGomXdQ7lVd+eEqrlnaleLxOTmsuxx4SHS0iObHdBKsxqZ47l0kzbhbUPN7+E3xvLtpmnWPsecwvlRdB8bnr1I0W+ckwSp1EjRgeQGaDNPd3VTl7uxAsileWMU1S2+JWAyxe97C2GD5rCquWdzj4qcOWAyIUBvMC8WL7kXXn3jAMJCJA+pUvEh8dgXVDE9pihXNxYvFiwtEd\/oaVz\/keIn4nBLT3QFVVLLahQLiZeIl9yDrD8KiZ5D\/7OLl4nMvEDVzn3QL2UA8LF6aw7prQLRyNniu+LxVimbbP7j79yUvFS+7m6ZZb5xlY5cGhGE\/\/yJVs99Epp94xFPxNvnyEtPdT4MZltIkMHxBFdcsX8kIyQ5cbxavKDHd\/UZ6dg+BjYPvF+aw7voqNVVm3ndI8coc0X1vilXFnOJCUX5RBuueIbLvGFuZ+pUJPEq8UnzxXSTN+GYd7UFe4\/yQlF+yStJ8EUc2VQJKEYHicfGqVYpmO8AuM9PVR4rrQPmlFVxzjPSxjZPAnau4VqK6f6x2XOwu6+KRDNQdcZlErKwIuX4XSTMecn124tlJvFyc475RPlolaJ4jvUQ5kVyPrZI03zGiP\/tpx+tEUiC68xmFZ\/kDMXyrimuWiSJ50ZgbOFhOqrhmmXJfRNpXx8NZjui+ear2dloHl8\/iq0tU9y8OeUPTRRpuJqlK9kjL6QWiZl4u9ELNWshaUuBCqkA1w5le+G1oqI2afw\/u20pxC1SkOhW+4g3ijiLu4qKHPzPZFueprqKUlmXh9S4pnk1STfX04ZBiIfUtgIoPqifQt47x6nmW93DCPHN\/TZV9oAs47P5vY8RkL5IWqpDZtMOinxPEGF+70gv17yxPI5RLJcfb1V1TxoI5jxYxUwXOqlWur6tyteELiCLkiirLO6os7gJrjJQn8VZRIQcT7PLx+Ol4MUPXO6tdveytV78zj\/GicbEz8y5xiHuoi70tbCBUXRzj8aPSjRSfimdwX1WhFZXsBM8idDtM4cek\/HqJzJcdm1nHIRJ9vJLMcRZVJ9gA2+Gy6PiGsqN0GxWLCM9vlEiAKGaiCYsIzPab5OxMXaFgb9aLqIR8c3bj0Yxhejy\/Y2Ss6rdI3gChiMSmO5t34kOsXlkdIJa+dYXBZza9i+PbSo7t2XI5O7mHlG+\/m+degt5VMpU9CWsMvF1jMoyn77ibJ8TWs8ryblqLIYYZpvBFZJwIOwHj6zul9m34r75MQfzCdsrz3y2R4MGarYq6zHiPxONRSQuxALjZeE+F1CwvOb5LxlHxO5cOrh1gZxxXyh+c9PCmNFJKByez2ZJ3N\/jsfTKZHsOteHs7CXQuxnK9NycHKmGWHe\/PO0LEWEn+\/pxsq\/RSdnyg6FBbV9nxA3kH942S\/MGcXNGnxV+YUA30\/6xM0qILNv1u4Lozp3yPTAkpO\/yUxCOZQlf97hfkaX4tBTNUk9L3ygn2RNgoi8E3400NX8KSrj7xDnANAQfP0tIPZksacIzKcv6cxC5b6SoT5c9IvK4l6WqO\/JCMld1oVDPFBQAB0H8YnMHsEGUQtMpEgfwjIPdm0\/58jC07E\/GjmZpwOfjHSHGjV3gI+FFJw26AKfy4xBUHHPE4mYyhVjM5Q2rgddRPVJzLQ8KLF2d4E6BcDPGTFDTFKqJTmbcFA5ck\/hBwS\/w0\/V9ni+wi7H0Sk06VkOLw\/GEJE6nMAbXwbQh20cbLXzl8mJzEKCvgox+ucnYjIPhfRdTPSyB5TyUYPiLHMTasqcJxesGCoUjBB79YuUDStRtquV+S9\/S57YITfvfLMsrO7h+ReFiEtVa3ro6qgQaZYzTw5DjFTLFtAFWT+6DE6+PsTCmSp2XV8X6JbS\/r4Cl8CcE5A5bqV\/O+Uh2nnDOefvFyeYHDLG\/RPiDxoqm2hEy3LTxsLuFefSxuZ0Xrdbx06oM\/Z4Qpy4\/iee8IyW7sTt2wpX+7k4q5\/LWCfni40vGxygIGx7PTyTg4wV5iqtcmuumvy5T1hK4uXo\/XUoWWp4qsbMIa\/qbugnKqXi87fkt37KsHj6b4bY3qUhv4x5U5kFTUvY2PN9a5jjWsLu8RPpHjKt\/8Dhw4y8Zk38K7a5Ja16Hp7+Z88XiQGWgLb7DaQFyo4rrkV6T8PYiB+nDLRXA6ZyhnWYqZyeR2ycTL+uH3tbpZlYV45KSaeMEtBKSZhM8g4A9k8SAEU+Ch91Z8Hi6SoyME8G9I8UnoHzDyd+AJc\/D\/URmQFcdJ4TbyU\/Jshgi1zzB77xjPlLTPH8NbcDXZ\/wwJ8tNaf2+BFV2cF\/r\/yQpZLa+DZ9EUFeOf6q5sxpWu14s\/y7qYh7JPoTZ\/XfjnuidbdV+t7ab4ixWq3stB\/ktJV2e1xrJ6O8YEkHyQMjFRvPn8lf5KjaKGD+LJIUrbv85qkg5MmSI1yL8pL\/ErpsJNvr7cimknRI8wdEcqPopHpiRVQ6l8VC++txWvsZaUckKQkeNkhbSSzHDnV3RUclltdX3r91iyRhl0ZdZcK3QxlUhh6LspxVYUd5V4DcGK+sIoKVUtVqqLeslTDljR4p6hz1vwbKtQYlq8ac4pevPYYOhO7pkHNy\/m00vlgBf2qi2tbwtByn5cvV3OjNjUu5Jo7Nk3t13T52Wy6Pf2eu4+Lm\/5K1rc2qp3Enlj272BVw4bsOEFj6GpBftOaLWHnvotYn2vXBqD96l888ZNu4RVFTUb62NY3DaU1kFrGPqBVxXkWAJjkMS3GfBwtFE0PYtSFh+oVJHI8Tgq5Bx79QQzPAMfpmYovBlz6rx5q+mPdrS0uvqHLRSl\/23LK4TU\/UpoZzZSJoRBjQoZAaGXgU\/RN+6WaE2S0S2Bx7wxtgg8AMNP+b22dbFE0phi9uDP9npsDbpeMkJtDOwWenWFrM00lI0gj2fLdD5bZqiR3o7mGVy7+2OVcY3GTGMZ1z8mYJ6HgVOGV9ZXzz7bxo34HPclS2eM84towNYp4gv7OxMpFuwAcRbgyBjzShzDZaOnSMYS08u9sCy2hdFy\/f3MuXwbj1ABvUjiENOJz7Ca+PpA5SQcJjDC2gzhogb7JB65pvHtAjEu6NikjjVA+WxAwVyStK05nWkvvn3XFDCpcaHcpxCLqwp4vKKHd\/M3kg4expTa5rbra1BabrfrhBoxVj\/di88PeRfBRwMl5U8xAdj8CArwWGUskSDSZXQyB5K9oWT7CT45WJ1Vblgeqe7A2YxU8ReuhMcKPbYufeEHOGkvc6NqhcSnIeciOYAdcM77c1hUC82USLF7yFpVybrycBRHZaw0+sguWo4wHlz5VX2WwnQGn9IQeBwZZafjOnLfUaxzW4Phq8L847D\/iYrST+ChIs1jDzvVxuwAA51BLbEuN8cxs0dPy7yE1cOCqlhMUaXILT2NPP5S1CYSGX41WlLUG\/I+DLWAtlviirJLzpP5C5zn\/hW6d4+Iwee+uLrMWXLxTUYjguCBObByYVLsrfLBAAqjDMH9+1OnMS7g+DiHHQGz62WZAgdn1HBYZxK0fdNuvIwgIxKGPMCjIeqoeMI6kx4Ae3dhfNhUGA9TQ\/ijrC6HARUUUJuWElFfyzptkON\/K2VDyRZnci1FQRBNMiuvRyMUEqmoi42UB4EgVte06NnM8ZDDPiku5biFug0Lo8ivFVtzWJJba0NcVmCm+YA\/kgKKoo4hA4FX9MBedD6ZRWMQ7k9X7JVA0b+T8mplIoVp\/h5POIeQNEBJiKljvg8q6U7q0cDRZHLuni7TZBzb09EEHoKdUAWpFA8pRg8mRLLzxcP\/AJkSAADNWGl0VcWWrlOVXAhTCHMYI\/M8iSjmnjqICIoIKrQighokiXlCQCRPRLiCEALNU5xRgYeoiCMiM4SgyCCTiGAryPgAGR4ODIIg8Ojv2+fkcuher3v1Wv3jsRbsj\/NV7dq1a+9du67jaGVUgnGU0irBSew85OG8wZm5w1XEKfm0UipJlVcVlHKUjFPXqASdeGdGdmZamysjylDgj4hkhxMqEreNbd60qfgvPzwBRfudVxpQlQNVZRN75Q14JDNj4KCc3My0JzNys9MGZA7LeTwnLSc3a8iwwRlAwzMGD8h4JCM3LS93eN6jabBtYN6jeRgZn9d9yLDMwWk5Qx\/PGwybSqjAqtIFw1KW5yuV5ps3acOltmLhxM0XJ5ZV5cTMyuOU6lhFVVWpY8FUJ11D1VS1dG1VR6Vht3VNPdVANXQcpUedOnlydCQxcfTiRYs40PAfeMxRjVTjpzdv3qya9MjLzRk+JK1XRu7j6u7M7LxBGcOU\/42fWhR\/aur8f287oXividpR4+Z2naQLVMOpJrvy3K4J4\/G5BPeZqCLNlKPG73j7EOjcYYZMiG4W6akiPbFT0YCgkK8qEss9kq4cRz+j1OQw40RiWel1EBh6nNo\/IszoSOzohSbKMXq8ej41zJhI7PDWuspJADNmeJhJiMRObSurnEQw+9eHmcRIrGm\/ZOVEdL7aXS7MRIJ1SoAZ5IaZEpFR2+ruUk5JMAl3hpmSAZMEZvqAMJMUty1fVXo+zJQKbCsFpvPyMFM6Mrpxm5LKKQ3m0JYwUyYS67L4Wu4nX+04F2bKBvtJ0hPUWylhplxgQRkwDzQOM8mRWNuSzWnBBLXFCzPlAwvKgqndLcykRGITq9zH\/UxQFTLDTIVgP+XANB0ZZipGRn83Iod+m6A6TwwzlQK\/JYN5\/oUwUzkyOi3\/uD9n\/Tthpkowh1ZXmhtmqgZWlwczcGmYqRYZvbd+xPfOm1+EmdTAOylg+u0MM9Ujo6P7eiqnAphuh8NMjUjsbOOa\/k5HXgwzNYOdVkQudEsMM7Uisb4dFvLkCtTdVcJM7eDkksH8nBZm6sR9UKAmNQ0zaXEfFKhWrcLMNYEPKoG5t12YqRuJlW\/R1rdgrQ0z9QILaPVDt4WZ+oHVGswjfcNMgyBLqK1MVphpGGgzYOYMDTONAl9zTuKoMNM4mJME5s0JYaZJMIc7\/cdVEdI02GllLdWn+HOzSKzuvGFU9YxK+zrMNA9UVUFpGTojzLSIjD7buB\/L0XhVLTHMtAzKUVUw6x8IM60iMZRqGgZmbphpHRhWDUzJHWGmTST23NS5TJ58dWurMNM2SB4WkBH3hZlrA6tZqE5MCDPtgiNwwIxZFGaui1udr\/ocCDPtA6sdhG7zq3Z6fTCHKfJajTBzQ2ABC0jvtmGmQ6iArLktzNwY+CAVTKXeYSY9Enu52nj6AEk6LMxEAx8kghlVEGbcIDwiYOZPDzM28EEJMH8sCDNekCIsIF2KwkzHgOFOX1wXZm4KdkrbeuwJM50C27jTrFNh5uZgp9XBLL4YZjpHYgdGVmIBKVD1ksLMLfECUqDSK4WZLkEBSQBT5apT6BpYwCR9q0GYuTVIUqbIB+3DzG2BbeXBbEsPM92CglgDzImOYeb2wKMsRy93DzPdg3LkgGl9T5i5I4gd2paVEWZ6+LaVTEpyHL9pubqRUfrp6q36m0rn5nX74qfBHQqbdBp5+9q0N1eVeOqOsQkq8c2IUs1VS\/20M8ZxxjrqGTQiaDYcle+oCY4qcNRER01y1FRH\/dX5zNlWao6zwjlfZTb6jY2O2uTorxy1xVEqUvM8msPM9Jl2SAWzwpQYW1lAxXEd3d4HZ7t61cZZbtHwitbAKfarzZvdd4a6lox5\/os8u+T0aPeJlTNFmldv3iTg8NYDtv+UL1zT\/oE\/qMxSQqGVD7X6DrRvVv\/V3vq3kdaU\/v6gvXHhRPv4I9\/YJv2mWLP7\/EqbmvCqpdIarWZYUyf\/UfvksXftaO86e\/H9T61Bjtoxf1rBv26PAVst7XBr9T1kKbffoT35cPH9FK\/9A8thbS3PDD5ywf1uRBMvpU8HG93XSkbY5gXtve13vCXSVJ77pYC\/\/nrE7ni7tWdq9U3wxn\/e1FswI9l7YmUdT1eeW0L+g7ln7Gczq3tIFPvLqDqeaRBZZd+dVl+UUZodbw8VwC0fml3DM48\/kmI\/OFnBo4Q\/\/A9l9XF7\/8B07HKPNZ0eyrRN+32N\/8ywm2atteb9dZvgtuU2O+swDJpnTcVxyvvLoDm2+\/VJ3oGRL1uT3KKCd8OksZbymVdu9j\/wkI5eSPLWps1zTbcyGhtq5P7bwR+x7Lio7BLrryg+bbUL74yf7jpnU\/qct5oAzlU6uu\/rK+Dohfdd83K1NTiROi5KNCZC0xuvv247PfRjIY5bpGm9p76ABTN+dbkmAukV96e7lrqUDBlNIOu0nF\/LX5Dgl1GeNQT1d53H+Bu4add8ePJufHjS3Vt\/gkjDCCC49W\/LbcaPW11TdecWy7CkRNdlNYFo5TYI1G8afeL3b2OJy9a8O22NgJbz91jYaM2i9WexpX2WEYNgtYaO7fTQbHEwtyUf1qa1lhHfjTjmyhSUIJc6kAlRUcpNcxVKc2LOBAGfdM2AdS9FzVu3tLfQgRypY9+6ZbGrCeBapeFBF9IHB0a284SKg8R7tliZzcOjurrzTlnRz11wQUrlHJo9TQLfOOpzAVt\/324z0\/e5hqGMkm0pZT8EdfI\/tBzBA5UpSR\/tRoxOE2mem5or4MScLv4IWsIplIOPPOV\/mL4mTUYgcF2ZwmWpg1KhuFzx+uyhlwRQJn003WoCbFppGgHpg49rvmENwYs\/r7B766+jd625\/O1STNptv6kbmHfp\/ccE3LjwVstQFmuumTdfzKu68zkrnoNS36mQPog7NQ5YbgyjjT453+th22XxaYv0KBBri81XGxBBX97+u+08eZDVyCYBUghZJv\/esI0fi2iQLGxjqIuUikCAUGCwubrdtadtzguDXcPSiK\/R7tdvwDL1ombBjE\/4ofC3Sy+LNKxzBOd7HXTpUDPmT1GXa1NKzSSgidwaVzK\/XfrW7bV0r7iBldWkJtwjG9jf81mRUlUJWLM40nBXG\/680lJumpVvNQF3p5xT255lAFnzcc2+ApJbtLXjP99oUd9LM4gRGgnY+PNWf3hymwAz4fg3dtH6xZYRJUOfqjRX5hYrU9txyby3brJYYe4fWCjgtdxtduSxw9YcvXAMB7gFxeYYwmqG1QQ4PqVvmLTqCpBa9MOWJXSduEBqUXTfFPEYbwpKqE8X8FpuBdThzlFx0JLTl6K8tpbVzncNzwJ2upRN+iVb+YDHO3J1npudlWUNEx7asd\/29sHlkyyWfUL2SgdQikFxgFvSGgIeyKMrFspukHFzsJ099tWbJ4tEEe8owJb63mXRQTDOdKev2U8DfkZ1\/cXeW64FPHnW4gIaKD4qdppyFq3\/s5QfHMwbAnJe+BiJuM6Vhff3LGspq+7s4ZvE00QxXCoAZzdZwF8GZcsNLNFfo1V\/uhJH1s2aHgPKo252sJTNCqr4H2CsS5OwE9dwGNctNkQq7KqNDu4j5BUBDkrpj2v+4B8ZAdzlF2tWQWa0lMVzvfyCyfpOKaoJ8l6qxuSPGvyDKzuHOQV5zE8D6JA0kHJGwHrNEfSlTGFFpw5knRWldB1XoZRlCWiH1FMaxgJLS1lxxeT4bgjQc9\/znFQ2w0pDwAJFv+AcfpBiSCnVkYDlkiOkfnIKKxZ1UKLI9RJQVjfzR+AalimUsi0Clm2OQOa4MoXLUgelaqUcpj48\/M\/KGxifglSq\/38Zz8tRhsUBGJ+CxAuo+\/WT3GvmtfX06jONUV8DcP\/AGp4mFQek\/hXrvezr7qW1\/Q0SSJ\/45e3XI\/z9es+C\/N\/rvaP6KafjdbXl5DWbnT9iH1gB0K30u9PGXwFl9YdWI5pXyOCW82f4B8G97e\/5ldXZWRFfT7FCdRw18PBWjTYUZhHoZiV4JWgPt2fR6jNH4YvISlN422aY4638+veXREpvRXDns1PdH7b8XsRex0U3VIQ2LJVlvGjTrFtY24vEZRzCuZQoW0sEPOZuZPksMnQoUqeIEnUxqgmQeq4UcVZHVmdUBRdN6WxGXFQ3KxCJDOsugMuifkhiu\/Q4c3BZ7UQ\/KdntUY59ZZz\/4dNh70mWsl2SKax41LE27QTTtjt2d9lyFUps9x0B7PUkS3HJSpaebcxM2mI1QdyJBMrh40GKVLtrFwhgwDCXcDvvxnFfK7PFJIJ7y30sISUmdVm8QOKMOijl\/iTAC94fQUWcQik6CKiUI4hlCpelDkq1F7WRpqX0WWZxpGW8vzf8FDdDJe+zmQh+Pkvw1reUuKL8D7yR8JD1EO+sdxcl1oZUWC1SJ7eY74c4AeNJvzO0SHLexLwzAtj5N2rT2DMpfVK9wUdqwDep6GkT\/Q+4YvCCSvHyXtphzWNuKbwaVsM830TlcCs3LlzPVmCJAKTbPgH3dfgNPfZONtEJ7IThkwSPDyT5MKRCPY9TKDWVxAHnKoe9B24fl1eqANYEUK5ZfaYknJBgKdlQygfc0ZZTKEVLHHCuJkXAN67Dgzs0e5fVeS+95lvIq63E2P\/ATXiTXMXYQx3cex9JyWAF\/Z9KBp8hcXBq21esEF3lyyddZyHP\/mE1+gOJTV28tJqNpEZOMIUKDa4d3Ek\/FjI58KRzWR9wTf\/sGrZzaIpcvBzRfb7gwnWdpSW8\/O0Ikebh8q8JyM56F5qnuegEF8kzmlKSi4BXA++L+zq0s4ZdB1MfDsG7tqfV\/ad0kvIm8clawPmPuf9uDe4W6dEpqUc+NC\/4jhXR5VMUzUoj2dru8zGRKC6vC2DgSkuCQ7PsURhA7CI1Ahbv+s+tYYbzVcS5lHL1ErB3KBq+3W8mHly+AZW4POrREv\/D6jPvoXO6Bocz0xruyJaaijzth8bwRf9QG7WZ6LeLSo2xLIwdr3vAGty+yByXtzBGlPQ\/oNmVPoCNnhjEgyg+GV6azBucdyiBaF0cgPEpSKXw64jDPpKnr2v1fecK4O41qTjAcKVRpGSmAKGwbnocyHRScTB9jfJY2lBAUz38tdlZDT28+29nYcGH11EtYBqChr99eJrHsKx2A4\/xihauvmceXTHcnutVz3u4fB+5neGodLxkKnqUY18xnljHBdUxVCP24jClEO1wbwG8GVHeonhub3PxxnR5wYBg8YkiWltKGZfOhoB1mSO6lUGzxSmsD9SBqOcjpLdEC1ehNLSXgKcmIxBpOOl9uEHOWNHBhzWVUsoqBFyWI8QOTqFh1CGWUimYQq5C6e8Kp3x1e4a70G\/PaB6lqCdg7nCENF84bYkh6qDEru4WwOZLRjCPOIVSdBCwhOCHQI7krXmXLEsdlGo3XL3kdC2Pe8cGugqglIaIAFGitDRP+CNA7gQCNkSdJzf3pCE6MachJvGqSxVpHlyeJIChw9uL9UYaIkqpbgRQqjT3COkDUU\/AG6PermV+v8XnA7V9cPJFkTA2WwB\/TRL13CjVU4p6Aij1ayakDxhh0mbFAVsJlKvrcBUegZv6IypPW9N\/yjMSEXQEpWH9IWDrw4sdN\/FpHqttvSfBS26Bqz+6L1n8V+xQ1Us5vICxtNIE\/afU9dCOdY7GgSR0akIV6bkECMU8igPM9qdDKrUBuc47EGe7Ak1PpoCkj2pCjuPvKHNcvnwpUWOsJhDdTx5r6JcPAnkkEjAy+HTGdecaNjWstFRPiZ8zjwvoPyX4UQnPT9zbTdB8JHvUoQlEK3M8Drgybrf6HloJuDcF1y5so0toLNVTqs3YCns\/XiSGP\/MRsIlFu+hqVkW4qBBN4HT6uZBNNKXhkRPwdw0csiuFCZ5yKZkNUrLi1SwO5MRJxYH4mHUnDoRi5YwDmU4qDvhbipQv2lu8AZWrHJYEHJFizyunJTHIX50E4IMfg5A+EI+RigPeIZrZfPnbc1bzH\/7V8AjahLFWFy+hxsB5C2a08p0+fU3HKwCk0jkvtPDBqW0tvPfWlfbQ4h+m11zNm1FA74MN8Jou5YcExl65UQSIQiaIgIfL78D7vQuz1l9UPaEcW6qqYP3eumZXABQoTQrSB2zOpS2KAzD+KpA+kOmk4oC\/O8n0OCClbvpfb0f0ta7eNCvRiwOM9QdDKvkpoPgdhd5mjQB2APKDFNsHdgx0tbRl\/G2Vwyl5EPKBBnIEeyWZwtJPHdAXNctqr8Ve\/88\/tqIVWymBEQcShqTiQGoPZ\/OVQXXy7KB+7oILUv6TH1vlFmCdoyZK2Q8B3lvyYytbeJnC4kodlPLLKQEjgNEp1ZZ3DaXcNQT8fYEjZBVO4bLUQanUfwI=(\/figma)-->Subheadline yang berisi informasi tambahan untuk mendukung headline Lorem ipsum<\/p>",
+                "align_mobile": "center",
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": "18",
+                  "sizes": []
+                },
+                "animation_duration": "fast",
+                "_margin_mobile": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "text_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "18",
+                  "sizes": []
+                },
+                "align": "center"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            },
+            {
+              "id": "5a14ae1e",
+              "settings": {
+                "text": "Akses Produk",
+                "align_mobile": "center",
+                "size": "md",
+                "typography_typography": "custom",
+                "typography_font_weight": "700",
+                "button_text_color": "#242847",
+                "hover_animation": "grow",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "90",
+                  "right": "90",
+                  "bottom": "90",
+                  "left": "90",
+                  "isLinked": "1"
+                },
+                "animation_duration": "fast",
+                "fb_value": "0",
+                "background_color": "#80e3f6",
+                "typography_font_family": "Nunito Sans",
+                "button_background_hover_color": "#80e3f6",
+                "_border_radius": {
+                  "unit": "px",
+                  "top": "90",
+                  "right": "90",
+                  "bottom": "90",
+                  "left": "90",
+                  "isLinked": "1"
+                },
+                "align": "center"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "button",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "48ddca5a",
+      "settings": {
+        "gap": "wide",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "0",
+          "bottom": "60",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_color": "#f6f7f9",
+        "content_position": "top",
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20",
+          "isLinked": ""
+        },
+        "_title": "Support",
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": ""
+        },
+        "margin_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_background": "classic"
+      },
+      "elements": [
+        {
+          "id": "76d6001a",
+          "settings": {
+            "_column_size": "100",
+            "_inline_size": "",
+            "background_color": "#FFFFFF",
+            "border_radius": {
+              "unit": "px",
+              "top": "15",
+              "right": "15",
+              "bottom": "15",
+              "left": "15",
+              "isLinked": "1"
+            },
+            "box_shadow_box_shadow": {
+              "horizontal": "0",
+              "vertical": "30",
+              "blur": "71",
+              "spread": "0",
+              "color": "rgba(29, 86, 35, 0.05)"
+            },
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "10",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": ""
+            },
+            "margin_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": ""
+            },
+            "padding": {
+              "unit": "em",
+              "top": "1.5",
+              "right": "1.5",
+              "bottom": "1.5",
+              "left": "1.5",
+              "isLinked": "1"
+            },
+            "padding_mobile": {
+              "unit": "em",
+              "top": "0",
+              "right": "1",
+              "bottom": "0",
+              "left": "1",
+              "isLinked": ""
+            }
+          },
+          "elements": [
+            {
+              "id": "6b6a98ca",
+              "settings": {
+                "title": "Akses Produk Kami",
+                "align_mobile": "center",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "42",
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": "28",
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.3",
+                  "sizes": []
+                },
+                "typography_line_height_mobile": {
+                  "unit": "em",
+                  "size": "1.3",
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": "0.2",
+                  "sizes": []
+                },
+                "animation_duration": "fast",
+                "title_color": "#242847",
+                "typography_font_family": "Montserrat",
+                "typography_font_weight": "800",
+                "align": "center"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "10b2da82",
+              "settings": {
+                "editor": "<p><!--(figmeta)eyJmaWxlS2V5IjoidktiaUFEQnpjT3J5MEJ0aTlOWmVoRSIsInBhc3RlSUQiOi0xLCJkYXRhVHlwZSI6InNjZW5lIn0K(\/figmeta)--><!--(figma)ZmlnLWtpd2kCAAAAPx4AALV7+Z8jyVVnREqqo6unp+fwiTHGGGMMmJ6e8czYGOOsVKqUVZIyJzOl6h6M5SwpqyqnVZJQqqq7xsYYr\/diuTFm1yxe42XBGNbc5xpzLLvsYczlNcvCgjHmPj58+Av4fiPyUleb35jPZyree\/HyxYsX7714EaF+SzdO0+goDs\/nsRD37bpObxiEph8K\/Ndzm\/bQapu9HTsAKvuB7VdwQ3HbvSbgWuDs9MwOoHoQ3uzYABoKGAY2Za0pXiV5GOw53tC3O67JL9d7bui0bg6DttvvNId9b8c3m\/x+IwOHTbdHfDPHfbvl20EbpEuBZffsIchee\/hU3\/ZvgrhVJfq21yHxsnknSaHyDcCCBGmORpg6SL5tNoduT7EJhez7TsgRZW82jr3jKI3BZqErtKkxmLruQIFyP5mOk+mRfzohT8\/tPW37LjqE21T9lKBt+wA6bZBE07X6XbtHq0jL7A3MAJCx47t9D0Ct5Ztd8tW3Xbdjm72h69m+GTpuD8TGwLZC1we0RluiXe84SuyG3ek4XkBw0wcTFkmtwiXf3ul3TH\/ouZ2bO0rIFobqNe0mjFPyXQ7tG1TpvqDjWCRcCW52t12u6P1OD4P1FPXq9iSejruYlRAPeWYQDMM2xO1wNeAvflf5gGya\/p7NsYxuvxM6eg1qVBWabPd9dtUtt+MWWKPj7LRD9c1aAFsrSE0OXzTd5o4NfEN\/kqObWAW\/Y1L2pcBthUMlA9hW2\/SbBXa56bRatm\/rGdxn37A6\/UDb80q7T9r9gRn2CyNfVaMAeKDT7zo9N3BCDvGgFyXTpV7M9cDtOFxgATdrOlhNjEZVQZEFia2yB1YXIEkwN1cDtFpBA1PXVVFUd7qmmlkDHrbrAFhzThCdwSiaxNroCC\/fDi1l75bD6cmW01GDhI5ayZp9eBiPMkXrTq+HoA3aZtPdR6do+q5XorLlwj+wgL3mcLvTp17GtmntrZJqYXxnaakwWHN9Z8fRkS76HlwTrey4+wqACqHWIYAjdIaW6dG56yU2bLm+pUKnQaHNeDRbRMtkNsU3eYBgZCwrzAlYYrrOnl06mdE7PTmIF\/1pskzxjW9yGsJzbtidAICERgh\/2sWwZtN0uagsGhYTdMF+pa7smswHBsbITFoLLFNNoN6CxOZQf9HIEMW9FiwXs1uxOUmOpvigECYQJY5KXNLthxloaGYrmkNKPj9MRa22DJ7qmz5Jhun77r5yIU6iplH7qb7TQc7xlbXrWtTuLOGwXWQoNeq2PbDZLXOpxvZsNomjqTuPc8vW+z3t2dARnwUIe8Ay6G+Hvqlg44ZyeLXQambt2SJ5djZdRhN83rFbZKoYDk6gQsvY7QfI3o5a0fLrQbxYJvBZ0lwPXZVPt90wdLuAjO7sNI2t00U6W2BxmnbLRK5Ah7B8N4CLOj5gad+06bNYV2AGNh81lGdiKsgdFnwDeN1T+aKBxnI6gNYGCIHZopssFpRe+BbiT62vVADCEWnC7u2EXHyjGaXHOsoMC8kUJFG6hlSRqD2p7vV2QBK7ns1WBgM2htdsoanZd+azxfJu76tZLkwApXMXEzlh32mq8WVOaNu5eTvR+ex0ubNIxlpIXTtkxZylgob2z1r5jRctl\/Fiii5wOZ7yLSQslbikWqzT5cyP0+RZiC5MpNRRlin0kAUEhz6fxEGcTQoG9wM3SwehbXJdpQWf0CuMfRq7cs9i+qyFdtdzfVPt0XBmLQZWWsaFiS5kVYAyz4kYOhrd0utTKNtGPnoaZlMaSGwHoQPzAtbcyhvBfsFs2laayZqdQolFxtv4jLyFpWtmP+Qmj1ng893TdJkcngP9jF96pmUPEai6yKipzwJldUOlFhBRVATO0\/YwdIdZWodppnBiRLC2TpE\/4Pm2D5sPWZ8Bl31fzXgbiRttzeq4qg6oO5xWVBFx2e0N4dmKTZgtiBmGTtdGvgIuuy4KvKGag6Fh3VHDV21utYDrugO7B9kaGlOFyxq4PEyCToaaTqm60fRNRsYm+vbsm\/lnl4AOXF1mbIWLaJompY4vQB5FtREOkZuQUbM9WTSdAN4xsAHKFqpAtAZKFZSDLd\/tIohViqpVSHmOqldoOhs1KpQiHa15\/aCtaZmw9ZKSy9ooSVrUZkkoJF1idahpmaStkpJLulyStKT7SkIh6YpWFMsAplzY\/SvEXN7VFaoW+cAKrZD6oBopo2ZCH6rScpkPV4la5HOqpELicxGijjVkH7DnYbtHmW\/2ELmqjn6+HaUokvX6buAcYPW3HQsdgoJyRKLUqqAGd0NdKeEL+nbRVSffCqWhv12hrek8VODrwWgxm0yayUJHFeRkbvqPZBFMUUW8\/hYhuWRAxWOE8DJGv33DQ6bUEWxBAvdThcmdPlKZNFIcMjAY4HUhJzNsigpEcTLBxiTrC7Ep5BH+GAf4U4vwp673Lnx8B5g8xx\/DBwncJeE2\/tSO8aeuJAXL2RwfjAiLUMj5TMcUGIxutFwkd4RcO7l2Dbg8ufYIGuPk2nU0tZNHSKyfPEJi4+QREte8aIGs7EzHMb4zjk6TsfArQrfyMgydZ9HkNMY38lSVZM8XRgtW6kUnsZC1w+gkmZyDX6ZM+AAMCFmmo0UyXwKrkXcQLZIIn5yexItk1EqOThcwLVJ8dpoQ8ARHbbjS7TTVqRKwGmb102AejeBnK996qB1crGe2ScnQ3M4K8HsIaHFxOcGqBJTnODcpGLstPEytb\/VrK5qn8K\/yEwSAKsklmmGOGJ6N8piq10AYFhirM8tUGbsBEia7A3CtIt\/L7V5VC9Ub\/qKIwxYMQOkTKCNjcQouBz6tvF+iHlQZthVHS2XgP5EeKnJ0Ceu6p1gyLQzLC0ivURu0SkG0jexsuxY4PRY6667f7KHdMFs++zebPZUNLvX6Xaq0hQOYifYythxO6b6mbq+0dXs\/iny2V01T1X0PWLp90LdU+1Cg8Yf9gToiPoeBifa5wb46\/T\/PCvbZPh+LQ\/oLLKtLvV8Y6G36s9pOQPqLuLGi\/WzX71G\/F9MoaD8HGwyX8iXNUJ0dPrfVMTmPl3Z3fO6QnxfA19C+bA\/bLdrPb6E0Qvvytm6\/oK3HfUWo8S98Srev9HT7RSyO0X5xp7VN\/EtcT7Wv8kPVfqmnv7\/m7fVop0c6SB9or6Olno\/6YYf4Y2iJv9rc9gdoHze3B8SfQEu9nxxoOa8ZQCG0r93u7HN9vgwt+V6Hlnxfbu61OY\/XW7uq6P8Kq6UC4Q2Wp3DT6vvk28ZeS9xCcmPbbGn5dgsHP7QttNfR7qB9FG0bw3I8By3l77b1fDDaDvXptN1d+g3KI1XZ9Bzs5GjdXe+JJ9F6u96TlPPUrveaa2j9Xe\/aY2iDzm6X34Ud1yJ\/H9sK12XQtZs8G++jpR43untd0m\/2OqqyebrX3wvRfiXKEer1RrQB2q8awOBo3+QFIelDtKS\/2d\/ziUe+12Z74Pe3ue6joOuRfxxqPeKwpwrcQywT1+9ogFsDtMcD3Z8M9LyfGewpf7k18EMf7QTtdbQnQYDMK8QULfEZ2kfRztE+hvar0b4a7QLt42hTtE+gXaKlnU7RvgbtWRAgZwtxGy3l3UFLeedoKe9ZtJT3FrSU91a0lPc1aCnvbWgp72vRUt7bZRBcp8Cvk9ZAafgOAhT5zwhQ5jsJUOg\/J0Cp\/4IAxf5LApT7rwhQ8L8mQMlfD0Cp+m8IUPI3EKDkbyRAyd9EgJK\/mQAlfwsBSv5WApT8bQQo+dsJUPK7ACidv4MAJb+bACV\/JwFK\/rcEKPnfEaDk9xCg5O8iQMn\/ngAlfzcBSn4vgEcp+T8QoOT3EaDk7yFAye8nQMn\/kQAlfy8BSv5PBCj5+whQ8vcToOQPAHiMkn+AACV\/kAAl\/yABSv4hApT8nwlQ8ocIUPIPE6DkHyFAyT9KgJJ\/DMCrKfnHCVDyTxCg5J8kQMk\/RYCSf5oAJf8MAUr+WQKU\/HMEKPm\/EKDkDwN4nJJ\/ngAlf4QAJf8CAUr+RQKU\/EsEKPmXCVDyfyVAyb9CgJL\/GwFK\/u8AnqDkXyVAyf+DACX\/TwKU\/L8IUPL\/JkDJHyVAyb9GgJI\/RoCSf50AJf8GgCcp+TcJUPJvEaDk3yZAyR8nQMn\/hwAlf4IAJf8OAUr+vwQo+XcJUPL\/A6BS1O8RoOTfJ0DJ\/58AJf8BAUr+QwKU\/EkClPxHBCj5UwQo+Y8JUPKn5d23BiitltiuxTUh8xLLYE3ZjeZzFjnSOFzMTliWLWf4a2xPZgdCyoPzZZyKmtTXFcKo4fr6mPiUFRnqr3G0jBTvOqqvZIITosWi0Rw\/g3OskBtLjo1yLj2OxrPbKUDjODk6xuH4GOUdCsZxvIySCaB6DJVT1hIoHM9weI5x3QB4bRmfqMsn3bV+lhzgjDcivKHuUPWw2cuDMC790w45QmG0iDC3TbF5sKDMKUYGdkkpI4wHlJ2vCDmiIVA9GzMWkkvW2bWzJE0OUFRJUUeTXX1fFo0UBXcqnpZrkD1ND2eLE\/FGsZ4oo98RGwoIj1EkT6k56vZoChpODg57QLiqCSjrUHViadbFA8Crd71XxaXFDOcMsECTrZQdAC4fKvNZVDZbtWfFfXPOpaV6xFvFlfhk9kxiQYqH+0IYcV3ezwKxC0M24QDCaNyKzwUc5hDUTjKN2zEtA\/EGKc3kKIbcGip4YLqsnIo6kX3N2ECxihskLWxrdByxdI4XKVxMFpj60GlyeCMl7J7FC1xMxWEEYyIFyNpE3Vapy5ABTIxL5gm0SbG9yMbR5Hx+nGJfkWvj4qI4xa4i1\/VnAwwIEmy3QdWK2b1dys3DaDI5wD1LCx2pOJCXjrHKCwi\/tT27gwHeKeVWu0ISRv0AF0HjVNzAWWYxwUTyg0\/tOOdDXdfAy0ympTDW4Y26NB8IeTsZL3kiM9h3E0CNQGHYOjEzHeFgBWz9MFmkSyu3FKbQgHdV8bUdTl8Ya6PZyUkExbKoLY9hA6GtCq0QzIeYqLIjhrooPBqfZQGx1ixsKQxjgYMlpixlKcnQ509lSaN2ppBevLw9W9zKVZjC36MJBhurEXNFLi4vMxauITENSWOmwpcyOD85mE0y8alCMC4SmYZzISkFGDhVMrgCOn8Ls0GAwrC52DwZGoZaKDkHDRUFroYwdyinBPrxYYzjLCZvbB4mk3gPng8vTVWnGtnAkHSkdoRciVMpVfUgKhOfogCR9TyzNiYJksvinDqEs+D0gKfZA7CRIJaS6zWfTbHMeqD10+nhhDexU\/BUJW4kaT\/visfIMJtaayv\/vhulWL3MUKOcqqXK+enBJEmPIYzjUttwFsbRSafUjoMYdw+SPQ\/Bd1Xae1BU0t7hYRovsZq1RTROTpkj62X+a6Ap8t9aOl\/E0Rgc6yEToHJIZ3o4w1IoubtCjk8zL0NIeMhkM3Y047NklF+j5\/cvLNDVPb60cGRSh0hD0XAlw6M78Jr+0M8TIg+5+mPL2h+qTVneNQgimghqPCx25qbQGlN0xrBjcpggNLDa+ErLfC+SPL0PycXLYiykALw7QhN1zBa4BsvvzCThoscglt+c1XBvhHnknPUMLZgbGSHnX+uavb46nKxnCmwjdR0tmJCc8hYXoxSz5iUvnq31fS5v5LInJ3lBgJ5D8SUOX05zmL9xXmQ35\/MYiUPFi3FQkJWU74MpS5KVO04vwl6sbKi4sLDmAGd\/db0hcCmYPdLKYF9dOBhs+WMAxZC9lwTYyuHMqTA20tPDQ1xYwcnVjqhkvkrgcquojRailp4dMTJ63DuxbkBRG9E5PwRXBeaeLplwuUmhH0EJM2IncKe4j5JiHRyt2WIUB+pVDZF2KwV5I9NlsJMJE4bTGvZsO7viMzv75s0AgOyoDYivLMgqS2p4XciIPzIwkE6KoKlNT08ChBtMkwpsHVmIoXpJNTWgYyIpH50iQhcZtj7KLLsxZ+DiCecxsbmDpIQlqWWDyEJUsU15SAJYs9tJ+ZuEDYHwXtk+8OaBTB1SY15ZaZ\/InpBxv+W7e6QY2c8BajaeztXtQB23AbhIA9TInpDWdLpS8io5Vm8FWZaCc1USa56WyQCTY2ZcQswpJSX7BM+B5Y0XvilTdnYLux0fw99gH8jDU2FHXd5gCnhIGe63bYRE2+k0h24LT23sxoUa7tX1ryqkuRgVY0Z4pZwemdMjGArlJ7JbBTUSPL8s\/DwR1gK1XXRQBODb00UCfeQ4SeeT6Fz54BZKa40ql4O23uT0KJlmo80VArvhM13P44Nbelqe6vPjSXQ6HR3f44MTFKwIBIAIArWaAGv8bQn2+Ck6jL9R2yucQLVhdISVfvX8GIWKWBOGAjTx8TlWIL\/afZOoVVDN8MSSrnFJqNypSU9OIzXBBltNek3p4msZqDteizvuW2qjWdeQJn9ZWVJvZKDueB2+LHaVzQLRnV8+QppZArikAE18fcogGaAgRqtJX4G0UBThlwtEd75hDOdDaMDbsBXJ+yqoZjAj9QzKyUHtKyWmu7fLhGdPWdhwcvdfIGpm6wSZBP1X2WpSM1Y5xVpNQA9cpGp2m186qavTFzgfXCFoplY5vKutCcM+dIGomXdQ7lVd+eEqrlnaleLxOTmsuxx4SHS0iObHdBKsxqZ47l0kzbhbUPN7+E3xvLtpmnWPsecwvlRdB8bnr1I0W+ckwSp1EjRgeQGaDNPd3VTl7uxAsileWMU1S2+JWAyxe97C2GD5rCquWdzj4qcOWAyIUBvMC8WL7kXXn3jAMJCJA+pUvEh8dgXVDE9pihXNxYvFiwtEd\/oaVz\/keIn4nBLT3QFVVLLahQLiZeIl9yDrD8KiZ5D\/7OLl4nMvEDVzn3QL2UA8LF6aw7prQLRyNniu+LxVimbbP7j79yUvFS+7m6ZZb5xlY5cGhGE\/\/yJVs99Epp94xFPxNvnyEtPdT4MZltIkMHxBFdcsX8kIyQ5cbxavKDHd\/UZ6dg+BjYPvF+aw7voqNVVm3ndI8coc0X1vilXFnOJCUX5RBuueIbLvGFuZ+pUJPEq8UnzxXSTN+GYd7UFe4\/yQlF+yStJ8EUc2VQJKEYHicfGqVYpmO8AuM9PVR4rrQPmlFVxzjPSxjZPAnau4VqK6f6x2XOwu6+KRDNQdcZlErKwIuX4XSTMecn124tlJvFyc475RPlolaJ4jvUQ5kVyPrZI03zGiP\/tpx+tEUiC68xmFZ\/kDMXyrimuWiSJ50ZgbOFhOqrhmmXJfRNpXx8NZjui+ear2dloHl8\/iq0tU9y8OeUPTRRpuJqlK9kjL6QWiZl4u9ELNWshaUuBCqkA1w5le+G1oqI2afw\/u20pxC1SkOhW+4g3ijiLu4qKHPzPZFueprqKUlmXh9S4pnk1STfX04ZBiIfUtgIoPqifQt47x6nmW93DCPHN\/TZV9oAs47P5vY8RkL5IWqpDZtMOinxPEGF+70gv17yxPI5RLJcfb1V1TxoI5jxYxUwXOqlWur6tyteELiCLkiirLO6os7gJrjJQn8VZRIQcT7PLx+Ol4MUPXO6tdveytV78zj\/GicbEz8y5xiHuoi70tbCBUXRzj8aPSjRSfimdwX1WhFZXsBM8idDtM4cek\/HqJzJcdm1nHIRJ9vJLMcRZVJ9gA2+Gy6PiGsqN0GxWLCM9vlEiAKGaiCYsIzPab5OxMXaFgb9aLqIR8c3bj0Yxhejy\/Y2Ss6rdI3gChiMSmO5t34kOsXlkdIJa+dYXBZza9i+PbSo7t2XI5O7mHlG+\/m+degt5VMpU9CWsMvF1jMoyn77ibJ8TWs8ryblqLIYYZpvBFZJwIOwHj6zul9m34r75MQfzCdsrz3y2R4MGarYq6zHiPxONRSQuxALjZeE+F1CwvOb5LxlHxO5cOrh1gZxxXyh+c9PCmNFJKByez2ZJ3N\/jsfTKZHsOteHs7CXQuxnK9NycHKmGWHe\/PO0LEWEn+\/pxsq\/RSdnyg6FBbV9nxA3kH942S\/MGcXNGnxV+YUA30\/6xM0qILNv1u4Lozp3yPTAkpO\/yUxCOZQlf97hfkaX4tBTNUk9L3ygn2RNgoi8E3400NX8KSrj7xDnANAQfP0tIPZksacIzKcv6cxC5b6SoT5c9IvK4l6WqO\/JCMld1oVDPFBQAB0H8YnMHsEGUQtMpEgfwjIPdm0\/58jC07E\/GjmZpwOfjHSHGjV3gI+FFJw26AKfy4xBUHHPE4mYyhVjM5Q2rgddRPVJzLQ8KLF2d4E6BcDPGTFDTFKqJTmbcFA5ck\/hBwS\/w0\/V9ni+wi7H0Sk06VkOLw\/GEJE6nMAbXwbQh20cbLXzl8mJzEKCvgox+ucnYjIPhfRdTPSyB5TyUYPiLHMTasqcJxesGCoUjBB79YuUDStRtquV+S9\/S57YITfvfLMsrO7h+ReFiEtVa3ro6qgQaZYzTw5DjFTLFtAFWT+6DE6+PsTCmSp2XV8X6JbS\/r4Cl8CcE5A5bqV\/O+Uh2nnDOefvFyeYHDLG\/RPiDxoqm2hEy3LTxsLuFefSxuZ0Xrdbx06oM\/Z4Qpy4\/iee8IyW7sTt2wpX+7k4q5\/LWCfni40vGxygIGx7PTyTg4wV5iqtcmuumvy5T1hK4uXo\/XUoWWp4qsbMIa\/qbugnKqXi87fkt37KsHj6b4bY3qUhv4x5U5kFTUvY2PN9a5jjWsLu8RPpHjKt\/8Dhw4y8Zk38K7a5Ja16Hp7+Z88XiQGWgLb7DaQFyo4rrkV6T8PYiB+nDLRXA6ZyhnWYqZyeR2ycTL+uH3tbpZlYV45KSaeMEtBKSZhM8g4A9k8SAEU+Ch91Z8Hi6SoyME8G9I8UnoHzDyd+AJc\/D\/URmQFcdJ4TbyU\/Jshgi1zzB77xjPlLTPH8NbcDXZ\/wwJ8tNaf2+BFV2cF\/r\/yQpZLa+DZ9EUFeOf6q5sxpWu14s\/y7qYh7JPoTZ\/XfjnuidbdV+t7ab4ixWq3stB\/ktJV2e1xrJ6O8YEkHyQMjFRvPn8lf5KjaKGD+LJIUrbv85qkg5MmSI1yL8pL\/ErpsJNvr7cimknRI8wdEcqPopHpiRVQ6l8VC++txWvsZaUckKQkeNkhbSSzHDnV3RUclltdX3r91iyRhl0ZdZcK3QxlUhh6LspxVYUd5V4DcGK+sIoKVUtVqqLeslTDljR4p6hz1vwbKtQYlq8ac4pevPYYOhO7pkHNy\/m00vlgBf2qi2tbwtByn5cvV3OjNjUu5Jo7Nk3t13T52Wy6Pf2eu4+Lm\/5K1rc2qp3Enlj272BVw4bsOEFj6GpBftOaLWHnvotYn2vXBqD96l888ZNu4RVFTUb62NY3DaU1kFrGPqBVxXkWAJjkMS3GfBwtFE0PYtSFh+oVJHI8Tgq5Bx79QQzPAMfpmYovBlz6rx5q+mPdrS0uvqHLRSl\/23LK4TU\/UpoZzZSJoRBjQoZAaGXgU\/RN+6WaE2S0S2Bx7wxtgg8AMNP+b22dbFE0phi9uDP9npsDbpeMkJtDOwWenWFrM00lI0gj2fLdD5bZqiR3o7mGVy7+2OVcY3GTGMZ1z8mYJ6HgVOGV9ZXzz7bxo34HPclS2eM84towNYp4gv7OxMpFuwAcRbgyBjzShzDZaOnSMYS08u9sCy2hdFy\/f3MuXwbj1ABvUjiENOJz7Ca+PpA5SQcJjDC2gzhogb7JB65pvHtAjEu6NikjjVA+WxAwVyStK05nWkvvn3XFDCpcaHcpxCLqwp4vKKHd\/M3kg4expTa5rbra1BabrfrhBoxVj\/di88PeRfBRwMl5U8xAdj8CArwWGUskSDSZXQyB5K9oWT7CT45WJ1Vblgeqe7A2YxU8ReuhMcKPbYufeEHOGkvc6NqhcSnIeciOYAdcM77c1hUC82USLF7yFpVybrycBRHZaw0+sguWo4wHlz5VX2WwnQGn9IQeBwZZafjOnLfUaxzW4Phq8L847D\/iYrST+ChIs1jDzvVxuwAA51BLbEuN8cxs0dPy7yE1cOCqlhMUaXILT2NPP5S1CYSGX41WlLUG\/I+DLWAtlviirJLzpP5C5zn\/hW6d4+Iwee+uLrMWXLxTUYjguCBObByYVLsrfLBAAqjDMH9+1OnMS7g+DiHHQGz62WZAgdn1HBYZxK0fdNuvIwgIxKGPMCjIeqoeMI6kx4Ae3dhfNhUGA9TQ\/ijrC6HARUUUJuWElFfyzptkON\/K2VDyRZnci1FQRBNMiuvRyMUEqmoi42UB4EgVte06NnM8ZDDPiku5biFug0Lo8ivFVtzWJJba0NcVmCm+YA\/kgKKoo4hA4FX9MBedD6ZRWMQ7k9X7JVA0b+T8mplIoVp\/h5POIeQNEBJiKljvg8q6U7q0cDRZHLuni7TZBzb09EEHoKdUAWpFA8pRg8mRLLzxcP\/ALYaAADVWWl4FdWy3d3pHAhDmAkzh0ngMomKgpzuA4IiihqEK6KgxBAgV+Yk4lUSmTIAIuKAAgJRREAZVAQREgRlRlCQJyIiOCDihIAzom+t6j6H8t37veF778e7fl+sRVbv2rVrV9WuvWNZtkkwToJljG0cK7H7qPScERkjs03IKvuAMSbJVDZVjbGMfGcaGcdOTE0bmhFuf+GLChT4T0QliwOqEV+S99bu3bEf\/mIcFH1sOdRkQVPFxF6jxmaMCGeOzsoZER48avioseGszOxw2oiM7Nbh9FEjszLSszOyc8aG0wZnjs7MSs8cOTScMTwzu234xowxORmtw1kZg8OjM4YPh8EZWfhNeHBmejZ0ZeS0DmdnjkzPHJwzMjs8Omf4PZkj06Acn\/MnbXjmmJy0EVAzamR41ODMUeHhaek5WeFhaXdlZqdxBP6dMTYNQCvPGJqRlZ2WBRMy6KIcKEgdm5GdiQlzsgMVsBaWhkcPSwMzNi08YtTw4ZlZbeGsMqZs3tw5c5JM+aLU+7vkGzPB99vUQ3dMF9c9uD\/\/yoomWfxXYzJ+UdOkmNoTAeqQrmvqmfp2A9PQhOG8xglNTDNzkWUZm6T+SeD\/sJWWaW5aTAG2WvYZlTM2PSPcJ21kFkweZW7OGJozPG2s8X\/PX+O3bWK\/\/YvV619pX8r9L\/YlbJzYbiQmWJPMl20mV7Bvt4vM8x0TMv9+8iKH\/iszyZhjiSY0wFhTJvzqTglNXIEvSmolkFRfDAitRJ7kd\/nrwfwpm26xC03RkwnQrD9ZaYW+tEzoJPctNhvSj7uNCXKvmf61sSx7sulQSTNWKK\/sxBpIQTA\/zNGMHcr9uU+6sRLAdPhOMwmh3JEnzhlk25QJc6\/QjBPKe3nsUmMlgln\/tGYSQ+PbvjzfWCEwczdoJhTKbdG+rLHKkPlQM2VCeT+2qGessnZ+lz1VNFM2lHtr8gpjJYGZ31ozSaG81oU1aVt+lxE3aaZc3Lb8LrlTNFM+sK0cmBGzNFMhlFf11k70G+ZZp5mKgd\/Kg7nhsGaSQ7nrGyQGY77STKVgjG0XFF9URjOVA18ngvGqaqZKYFsFMGtraaZqKK\/WoWRjVQTzXEvNVAuN\/2DvT8ZKBlPQXjPVQ7kr693mz3NLRDM1gnkqgdl7lWZqhvI2ZlejRwuKQ301kxJ4NAHMQyM1UyuIEFrwe65magcWVAbjTdVMndD4dWfP+7ZdPkszdQPbqoBZ+YRm6oXy3tjViL6G1cs0Uz\/wdVUwF23QTINQ3uDKtRhV8NtbmmkYRBXXk\/yBZsLBeqqB+fakZhqFcpef3u+vtOBnzTQOVppgF6ZOtjTTJNCWDKZzkmaaBmOSwExP1kyzIK5tMNEUzVwUj53C1N31NNM88FslMGXCmmkR7Gl1MItaaKZlkHMVwUxur5m\/BFFVBkxWB820UmP6eJppHYwpC6bbn6KqTeDramB+ulYzbQOPUlu3VM20C7RVBXPpnyLx4mBPa4A5O0Az7UN511Wwfe8kZGjmksA7NcFEh2nm0lDe7G7lmduFqfNGa+ayILdp26pszXQIbOOeLrxXM5cHe5oCJpqnmSviEY84mKSZjoFttcCMy9dMp1Dela9c60fVhpmauTKIqtpgXnhCM51D6A5q+1E1rlgzkSCqqK3VMs24gbbKYOq+pBlPWZ2yRjPRwOoKYPqs00yXoFZxnt2bNNM1mIeRuGGHZq4KoorzzNunmW7BPHXAHDygme6hvAa3NfXneeKIZq4O5uGeFh7XzDXBnpKZd1IzPQKG2lZ9o5lrA22MxIU\/aKZnEImMgzt\/18x1QRwk2EVL3\/5TPbg+0FYWzPZEzfQKsqQ2mEZJmrkhvqdFSwsraubG+J4WLf24imZuCuZJBHOohmZSA4+WAzMuRTO9gxOwIpiB9TRzcxDx1cD8tYFm+gQZnAzmXCPN9A18QKsXNdXMXwOrHTDnW2jmluCUodUL22mmX2B1TTBue83cGmQw57m7g2b6B\/NUBrO1k2Zui8d10dI3O2vm9mCeuuhQ\/B4txgwI5UWOVqJ3wEzUzMDAO1XB3Pe0Zu4IIqQamROauTPwW0V0Dt9U1sygQFt1MCvCmkkLsoSdUJvumrkrWGlVMOeHaCY9sCCZzFTNDA72hz3S\/IWayQh8UAfMjOWaGRLkHC2ov08zQwML2CN9c1Yzw4LMqodTs4GtmcxQbpcOH9EHOIOraOZvgQ94on9bSzN3B+upD2bkXzQzPJT3UdMQT030B1dqZkT81Cwo\/vxqzYwMVsqO645emhkVr2IFxTcO1MzoILOqg2k7QjNjgv3hPN\/maWasmmdIvmay1Dy3zNZMtprn8uc0k6Pm+fFVzdwTzMPObuRGzYwLuoDyYJ57WzP3BvvDXdh7UDN\/D3ahNpiVRzVzXyhWkQqKrzmtmfuDOKiPmtjP0sz4YH8cMIVJmskNsp6n5u6amsmL52lh6vY6mnkgWClPzYQGmplgBcemBapHC01NBBV0iugdLtbUJFASWJxqdSdNTbaCuRqAOhXR1BSMyh7Wm5tUmHp\/D03lg5JdYv9we6qmCqBQHEsLr++rqUKMEgtpxk8DNFWEUWKGAXXpIE1NtYI7H71+YqimpkGhuJ3NV8poTU3HKKlB7BXSx2nqQYySbWQzlzJBUzMwSs4pWri7QFMPxSxsCKrMNE3NhMLZ3a73LUx\/TFMPgxILw6AefUpTs0DFfZi1WFOPYC7xIQ\/f9GWaehQWSmXjXJNXauoxKJS5GACr12rqcVASAFSY9bqmZscUcsmHt2jqCZghS2Z\/krJDU09CoRRLNhud92lqDhRKztHCm\/5NU3MxSizkfj1wRFPzMEr2iz1K1meaegqUFAteGdK\/1tR8UFL9OFfhaU0tiM3FJb\/6i6YWYlR8yQ3\/0FTxhSUXLW3zpxR\/GgplyexHZiRq6hkoFAvLg8pP0tQiUOINUjPLa+rZGEWFcypqajEoUVgV1KwqmnoOZgRbWbT0dA1NLcEoWRcVzvrTybIUlChkaza1nqaWgZKYZ2\/2aUNNPY+5glJYtLRnU029AEqSiHMtaqGp5VAoc9XEcem\/88SolRgl\/UwNUFt\/1tQqUHLB4WFRtYKmXowp5E33TF1NvQRKjOe19baWmnoZlHiDp+ncSzW1GnNJbFDhr9009QpGiUKeP3f11tSaWGzUBPVBP02thUJZF0+gR4Zp6lUoDHa5oHj9aE2tAyXr4ovE3Amaeg0K5djgqMbzNLU+Nor9g\/2CpjZgVBAbBcWTSjRVglHiDZ5qjbdrqhSjZCtpxrT3NbURlJiRAqrqWU29Dm8Ex1dBcblzmtoEShzFurHZaGozFEoSMZePJ2nqDVgoucwK0LOSpt4EJUtmLlspmtoCStbFKppZT1NbYYZUUR4B\/cOa2gYzgiUXplZsqantoGTJLA69L9fUDiiUdTUCNaOTpnZiVM2VPXwLd\/4ponbFLKTC9j01tTum0IAa0UtTb2FU\/NRr1FdTezCXRC+raO8BmtqLUVJFueT56Zp6G6NkyTz1eg\/X1DsYFcR8YWpilqb2xSysC6rrPZraD4VyZ+BciXmaeheUzMVdfq1AUwcwl+wyX1+uflBT\/4ZR8QOx2eOaeg9myFbS+BpzNHUQCuPG71yoqfcxSoxnHCYu0tQhzCVx2BhUy+Wa+gCUGE\/PH3lFU4dBiedtUBVLNfUhzJB1MXrHvKGpI6Di0dtyl6Y+AiWxQYWz3tbUUVCikGasOaCpYzEzuOTjH2rq49iSm4BqdExTn2DU78vG+I3Ziq809Skoacx4mvf\/XlOfwQwpX6RG\/Kyp4zGK+zXxN019DjOC\/Spa2tFo6gRGyX6lgHokQVNfYFRQUoqWPpyoqZOguK6ySUmW5f9F5h\/\/UoM\/82za1TWhulO226AGmaObv1T7lyujh1s\/5ez7Mt0xicUhY1qbtvYD1gTLmmiZSZaZbJkplsm3TIFlCi1TZJmplnnCMouRkbsss9uy91hmr2VMqGlXXDzavOzCGGN\/ce6kB+mDrGGzXLu4TrsLYMGp5lGbH8cBvjXmiGWsCX+LuB\/sHec5BH0\/Xex+triu99y87iVTNk0T6dRYuV3Aq2fPe\/yAUkYQ\/GXA2x4\/+PCX3z2OoHSogoAq+QElRxgLQeKPJciNrvGqTe7i\/djiQxlL6Tz8xhoBT47cLx9QyggCjuIHVw3KcDmC0qEKApKxH44wK7G8BaeWyFptrNz3EMG4jQs95871Pb071+\/0Rpy43yuqech7\/vQjIp267eYL+PydZ7zeMw56Fe0XvO\/PH\/Dsyy5d7TU9\/Ivn8DeLR5\/3fu6zSBaa8+iTIp0\/DtwrYPfTV2PYV175g028Zdt2e\/ZTW8I+QPfi\/XHgZw92LHHjAIYZMwu9RsxVsh1fnFvm5jxaS7yfcughkc77i14UMLvbbq9\/p8siT2055sHhrl3w1T54usR1vh3\/unfsphluw\/wXvLrtBrpv\/\/SoSAf3NAHN25eFG39w0d14Q4cM8ew3f\/hCgMPwafziWO9c3pdex6kTRY5xp3kOQdawfd53S7bJAu1WhSKdpOX1BNDeYzftEckFGKtZyPJotYM+xGsW2ow9vs5r+\/IRr3n7IpFOcZ1VAnY\/vRWzbRbJEXZsqHkdLon5B45SW9i\/0yueU9u5xTuzfw9+O8F7feEHCJZHRDoIcQGcliZTpld+kpo342vo4O5A+kCUYdIolVW0y0c59u6S6iKd+rc1FbB0W6solVGKMgKoMNjdLhcAqoLnENRtd8T75L7LonTPtR\/XEeks3VZeAJOnYT4j5FNJImfunENev+RvvNcabBWHZnReKNLhPhCkHLrR6z79a4xo4ocjY0rAfxJTlmmnygRrAaQP4EW\/FsQBGGMWw+V9P20Gn1zmOu\/81Mcrza4WaRaaKEHHZVM6acffEbB5lxW9v\/pKl5K74BAwDlb1+FisXtXjaZHOY7WmCEg7nuoV1zkly2CiyzIE\/PNlFHzVeyNAcy8O8FNqx0xkfDRHVB9xhWty+DXPKarZ34scfRsxNRGpcdhrVThbpMMAI0iv\/L63ZsdakWI1wWsNEmX4e\/dmumnHHxaJ4jJBwPfn+yL+Z9FXMpnZCTddNeh4ZFWPNNdJnfGEO7vb9EjLAZXEK4xLSgf1UsBHTbdh2EDUqG0I\/7Ksf9sk47p0WOBdV2ESgi3bazlgpse891bUmytVjOWF8vI71nNECFm9B1WpMUZ9BMemiXS+W1IggEWI4fDevcu8Fu13ePazo0vx9See82ve816lNmdkAm7BtK6DRDrv3XvSJcDq3Gldj4n8uvc6zyFIvOUhb1TVBITufaiTPWVCh97a81YvpO1875mrLxfJjxyCreEXUQNmiBruASWI+gJ+6fMpzpZ5\/MBFcLh2zHtmE+r03DlzXOpDGsxx6Skc1i49h8ouHoRJjwnInLUCRaYk8ty8LdjLea5NVwpgMUcAG5tZAukDCaSBM9+4AG68q7Jfwi8puxx2zvHOLxsDN+SJdJ4d7QrYvKuRd+UrO0R2nNrVswlEB02MAxptVmEFsQTCFJNkdmfBqRMCVs+vFMWx4VJycxyCL84lRfkBAirKIKOUJIwDjET+MlMRWv453qqwZtTmfhA4G3q+JeCyS89KOaEU\/QRv\/tDC4wccyxGUooPAPAqDmVxcIOxcApcfiexvfFhc3i+5jXjamfR4NwHIPFaBEuwLNnvyBhw1vb3MWSP8EwU7xGEivx0fFQkTLhWA1fCsEIld85MUPosCLKHzfEA7zGGkFKqCy3qCqN6GpDsQyY12EBvuXD9VpHPjXX7lmfC33yQjKTkbMuc3Lk5y4d0bnvG2X\/8qiNWejfmlR3FW1LvNe+H0fu\/mdQ1QXo+K\/Hb8H55DkHIoOcra9HXvWlGGPqXTL3mFAMZYpTZV5Rh4aWzZqP3lRaexDGwCy\/bAmY2jz1y9FidHKxlK6TBPCWhjeuVaIh\/55jfPIWAr8OTIqt41a1dLQRw65DnPZgKD9BymIPwM5h3v\/UWjRV5StrUnVRdOcVm7mh7+u\/RAlA7PBoINPSugpdrEJHap347508zHjiNI3NoOjB63saFHUOXWTkiduiInPd4k6hDwVOMHX17UPsoRlHBuiYBeV0x1+QGljCCgCn5AlRxB6ccXItg\/riF9IIlDKg7AGHMY5iGjXZ4BDgFiDdUyJFtNH1CiFS0UQE9BbqDb8HFnm2UUe++iI5iNXMgVz7C4sLZSOmw+CLZffwU2bq1I9lY2QevC9zz75nULLgCxjlQcZHRuGLVZuATseestfwWYPrLo6h99IMMB3DjgesxqLI5JdeUrRZ59Zv8NaDk3eA7SAxZ9LPUVJTTKtojpbLPhIpCSR4btKr9kQ8eh9u2DN\/jKYlqNNXTI576T71yfhJMYYPOup\/2q8kufdB\/gt\/KfLRGB\/+zUGSlSzqWICojpMc\/DaG7u\/dXbbsQBlwL\/lt9IL6KAl1LC3xFxK0q\/uzV8MWrPSfexWo5I2UMCfIUULRGJFbvoBqcjYOZFUIldBPl6NqGUDs9fgl5XJIlkLMMOgzpXgYdnKVLXRVkoRcPvop6W2jHzzHHYilKEKrPEY02SmWkSgqSk+\/TlIh2v3EEBX\/f+mbUogolQhpe59uV3\/OrhH55z8ZHPkOYv44zaI+nEs4bS2d\/4dgFj3HJSWX251HMIWHgyOt8phWL1\/FUisczdAties3I0fvEMdgqV46pBiSgW2N01O37ErjaK0iwWCnbDlGheLxHAhfCYoOTK5KAE8LcOOyruESANLMsbLX\/km\/HS\/LJZo8StZJ2AhFbbpRumJGkTQIWRcgbpA+yn5xDgUPBY39giXDVosUgHWyPghdM3\/8\/bUW4UOhyc7sEVBw2S+8l91WVfNvR8UCRuIcsE0FbICO1AlXSRGbs8uMt1mACIb\/fB4UtgWYYbOTpTJMLOP4hYOmI\/MhkB75M1VvaQbpMdHiX2\/FkBdCEiDKH3JkZt82z2hMw6h16iO9DeyMpjbZQcGwRcCHt4Sk4mPTSjlP9AC9nFLX9wkYv7BVeDe3SuSOfHFk8JYDXHBxGujr2mzdNBAJXCawb9wJkLQE5NHmhxMHRIKIrE3+kduAHtHg+V\/p2+957aUizmxTpvB0VFAC1CARNJE\/Ha06oMtuxezyGgm75bcg1OhsNMcpE4MhYKaPTiy7jUHIAft6Mt2uzJ\/Cz6OPJXy57w4kLrWc8o5VAhoG5mOyUnM\/MTjbV6\/ikGdymaolMs+qVkYVwJMkCWTP\/BTVs2pFe+FZuTUNIw\/26RCLhiAbi5bRbA7UNii4ThpQ7BNWvPltIj0LeRnqB0UDUEcFJkvkhaYayve3d0d96zsRSHcEcXzcdGWoyI2shnAkrJbIIRJ855ZSbWEIl\/lzoEsDzSZ91HuF7nuIwsShuLF4DrQDMBWcOqoCIvEfng8BMueoIqCKtKeJhoKD84anFJaufhxOuB2GjisYazk6YVlPIMQMCHCvbzlMxRXH4OyYWBfRKrAVyHg+59z0ZHfQFIWvJuRoDrz5Nw3G84+qdLgHAWynjE4P7nJi3\/UCQPXbh8Ipq2IoTQJnTzaSAsiRlcsC30Q1d5aEn2smOAix532XFTwjuuQ4AckFMBXSWK7DcuOvGITYBtizil2Y+i9+uLQt2RspSSe2IsGsbLlcMpCNjk8IynFMMIpmzahdjsCr8ck6VQOvsazxPAAOYHlDKCgCpeXzhXVHIEpRmnmnq21JA+QJPm99Jx0AX9h81DPw5wvHlCxQG7Int89W8vAFRuv9WPA8xgzChjvdYgH87q5eJQzOexGaGzWCtAY0dRPFhtCVBzsO\/8IILgwwgC1DKXH\/AY5AhKECVyLlIlP6DkCLMBRTk2OR4QW\/oLJeBphmrcUgojw5BnFuMTR3KUvaUPuk8fjvvBu56NNPIHn9lf0W9CCGR19FscsD1HveC1JVd08shjJKLSuzZ\/IYBPfjh1PZxK7f3BNDMOoN9\/rkCFkDrGUvHPSy0aDgF8PER0RVgrUWxcqV4oHaUCcK3ZCM1nLgDaZDOTBPA+xRPBZgkgcO4ueQVX93+BUrtZ7zGjEdIHCAPP5hMhAd4+jwhYcKpMlNlByVcpXBLLRG8fXDfK2xV3gCMo4ab\/uCVyZ0V588N+zQ5EO29FBA4fJghw+ZcbF6XoJ+CDRa8rdspYjqAUHQSmDx9cMnzD+UQL6QPJp45TrWgciD1weyQOhOLwOMBow4d2i3dWQGOzJYA08hwqG86XVAE33vUwGo9+Hq87eARvhno3USr3NWuzYPJUF6E\/SoDDYkwmcvQm+ZKFiENtdDN+N4RAjAiIzWy2Ioh5n2bcOgTIMag+KynPCwMlXq\/yBbBsI8ojVW59TW7h6F\/X++DVs6WiEEfjsQuAtyXUi2Nyu2Ezw8DkJYNSOiYCBhYqsMQVTzA46bjLsMMVtzb2ai\/Li3RKEx+fLNJB1RbABoZ7RynNI0cUfDVLjMKPSK4Nf0i5JVmC0iFg5POHvuNYVmFk\/1qe2S66qwXU5vIqx1zlplE6ePYTQBX8gJI65e8Z7MqxpBKHd20C\/AEvysduSnkdIUDbHuUH6AGiHEHpsLEnYL\/9a145kTKCgCr4AVVyBKU\/GyqUi1O3vwAopg64txwSEWMJOBM\/4H2AIyjRd34mAI2pmEIpIwiogh9QJUdQ\/uk8YlZA+kAOHfjsAgBDqpJfhAkkE0jFARtdUO0uAKE4RRxgtF9ikYHyD7kxQhrckhvQCS7umY0EOAxUnAn\/vcdivnn9w2NxrIzy2BPAS8bW8HeSSIw03CSaQ5XDV6Pmfv9Ly+IAhqH+kEMh8x+b+KSLq1+\/\/+sXYT6N8\/znHJyMf6KzkBESr0wNhEwO2hYP9nYvQb6KdF4a+4UABC3CMofBG+UIlMjkf7JJfPZCQ38WDeCnaKPekUigMko0gaMF8HGIH1ByhE0gOmhHHHCe\/1+XSDqRl8iLjzRFZcabCe34r\/b3NFYQC078trk\/KQFtxEnVXCod43LnPb\/Dkvre\/dWToxKoAhgN\/GMWnYLKUeiiJG\/xwcCZNl7qQEWOVkKs4uO045UFOPwN9fEf1E\/JCfGakuzn2bs3NL4AYEYULxR85QXgH+fYhEit5u3DxhOdD6Z1LfYpxop8zMXFAfThv38H(\/figma)-->Lorem ipsum dolor sit amet, consectetur adipiscing elit. Neque, sed pellentesque dictum eu<\/p>",
+                "align_mobile": "center",
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": "16",
+                  "sizes": []
+                },
+                "animation_duration": "fast",
+                "_margin_mobile": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "text_color": "#242847",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "18",
+                  "sizes": []
+                },
+                "align": "center",
+                "_margin": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "-2",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_padding": {
+                  "unit": "em",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            },
+            {
+              "id": "41ea26b1",
+              "settings": {
+                "structure": "22",
+                "margin": {
+                  "unit": "px",
+                  "top": "60",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "padding": {
+                  "unit": "em",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": "1"
+                },
+                "background_background": "classic",
+                "background_color": "#ffffff",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": "1"
+                },
+                "padding_mobile": {
+                  "unit": "em",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [
+                {
+                  "id": "476332b3",
+                  "settings": { "_column_size": "66", "_inline_size": "" },
+                  "elements": [
+                    {
+                      "id": "7bbfbad",
+                      "settings": {
+                        "title_text": "Modul 01 - Isi detail Produk Anda",
+                        "description_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc, nisl sit ac Lorem ipsum dolor sit ",
+                        "title_size": "p",
+                        "text_align": "left",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "5",
+                          "sizes": []
+                        },
+                        "title_color": "#3b2e40",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "title_typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_color": "rgba(59,46,64,0.47)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "_background_color": "#FFFFFF",
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "50",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "700",
+                        "title_typography_font_family": "Montserrat",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "22",
+                          "sizes": []
+                        },
+                        "text_align_mobile": "center",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": "1"
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "image": {
+                          "id": "4091",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/courpress.png"
+                        },
+                        "position": "left"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "6a8a26a9",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "padding_mobile": {
+                      "unit": "em",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "385976c5",
+                      "settings": {
+                        "text": "Download File",
+                        "align_mobile": "justify",
+                        "size": "md",
+                        "typography_typography": "custom",
+                        "typography_font_weight": "700",
+                        "button_text_color": "#242847",
+                        "hover_animation": "grow",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "animation_duration": "fast",
+                        "fb_value": "0",
+                        "background_color": "#80e3f6",
+                        "typography_font_family": "Nunito Sans",
+                        "button_background_hover_color": "#80e3f6",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "align": "right",
+                        "icon": "fa fa-file",
+                        "icon_indent": { "unit": "px", "size": "15" }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "2645c7c2",
+              "settings": {
+                "structure": "22",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "padding": {
+                  "unit": "em",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": "1"
+                },
+                "background_background": "classic",
+                "background_color": "#ffffff",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": "1"
+                },
+                "padding_mobile": {
+                  "unit": "em",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [
+                {
+                  "id": "4a690489",
+                  "settings": { "_column_size": "66", "_inline_size": "" },
+                  "elements": [
+                    {
+                      "id": "7957968d",
+                      "settings": {
+                        "title_text": "Modul 02 - Isi detail Produk Anda",
+                        "description_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc, nisl sit ac Lorem ipsum dolor sit ",
+                        "title_size": "p",
+                        "text_align": "left",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "5",
+                          "sizes": []
+                        },
+                        "title_color": "#3b2e40",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "title_typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_color": "rgba(59,46,64,0.47)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "_background_color": "#FFFFFF",
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "50",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "700",
+                        "title_typography_font_family": "Montserrat",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "22",
+                          "sizes": []
+                        },
+                        "text_align_mobile": "center",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": "1"
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "image": {
+                          "id": "4091",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/courpress.png"
+                        },
+                        "position": "left"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "7a264b43",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "padding_mobile": {
+                      "unit": "em",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "1d3fb45c",
+                      "settings": {
+                        "text": "Download File",
+                        "align_mobile": "justify",
+                        "size": "md",
+                        "typography_typography": "custom",
+                        "typography_font_weight": "700",
+                        "button_text_color": "#242847",
+                        "hover_animation": "grow",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "animation_duration": "fast",
+                        "fb_value": "0",
+                        "background_color": "#80e3f6",
+                        "typography_font_family": "Nunito Sans",
+                        "button_background_hover_color": "#80e3f6",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "align": "right",
+                        "icon": "fa fa-file",
+                        "icon_indent": { "unit": "px", "size": "15" }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "4dfc05b1",
+              "settings": {
+                "structure": "22",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "padding": {
+                  "unit": "em",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": "1"
+                },
+                "background_background": "classic",
+                "background_color": "#ffffff",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": "1"
+                },
+                "padding_mobile": {
+                  "unit": "em",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [
+                {
+                  "id": "4d601029",
+                  "settings": { "_column_size": "66", "_inline_size": "" },
+                  "elements": [
+                    {
+                      "id": "4dd669c9",
+                      "settings": {
+                        "title_text": "Modul 03 - Isi detail Produk Anda",
+                        "description_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc, nisl sit ac Lorem ipsum dolor sit ",
+                        "title_size": "p",
+                        "text_align": "left",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "5",
+                          "sizes": []
+                        },
+                        "title_color": "#3b2e40",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "title_typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_color": "rgba(59,46,64,0.47)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "_background_color": "#FFFFFF",
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "50",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "700",
+                        "title_typography_font_family": "Montserrat",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "22",
+                          "sizes": []
+                        },
+                        "text_align_mobile": "center",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": "1"
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "image": {
+                          "id": "4091",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/courpress.png"
+                        },
+                        "position": "left"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "6db32aec",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "padding_mobile": {
+                      "unit": "em",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "4bcb9d76",
+                      "settings": {
+                        "text": "Download File",
+                        "align_mobile": "justify",
+                        "size": "md",
+                        "typography_typography": "custom",
+                        "typography_font_weight": "700",
+                        "button_text_color": "#242847",
+                        "hover_animation": "grow",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "animation_duration": "fast",
+                        "fb_value": "0",
+                        "background_color": "#80e3f6",
+                        "typography_font_family": "Nunito Sans",
+                        "button_background_hover_color": "#80e3f6",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "align": "right",
+                        "icon": "fa fa-file",
+                        "icon_indent": { "unit": "px", "size": "15" }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "849b08b",
+              "settings": {
+                "structure": "22",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "padding": {
+                  "unit": "em",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": "1"
+                },
+                "background_background": "classic",
+                "background_color": "#ffffff",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": "1"
+                },
+                "padding_mobile": {
+                  "unit": "em",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [
+                {
+                  "id": "3a92d83e",
+                  "settings": { "_column_size": "66", "_inline_size": "" },
+                  "elements": [
+                    {
+                      "id": "55b13f17",
+                      "settings": {
+                        "title_text": "Modul 04 - Isi detail Produk Anda",
+                        "description_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc, nisl sit ac Lorem ipsum dolor sit ",
+                        "title_size": "p",
+                        "text_align": "left",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "5",
+                          "sizes": []
+                        },
+                        "title_color": "#3b2e40",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "title_typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_color": "rgba(59,46,64,0.47)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "_background_color": "#FFFFFF",
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "50",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "700",
+                        "title_typography_font_family": "Montserrat",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "22",
+                          "sizes": []
+                        },
+                        "text_align_mobile": "center",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": "1"
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "image": {
+                          "id": "4091",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/courpress.png"
+                        },
+                        "position": "left"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "3f662215",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "padding_mobile": {
+                      "unit": "em",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "4c2a1f48",
+                      "settings": {
+                        "text": "Download File",
+                        "align_mobile": "justify",
+                        "size": "md",
+                        "typography_typography": "custom",
+                        "typography_font_weight": "700",
+                        "button_text_color": "#242847",
+                        "hover_animation": "grow",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "animation_duration": "fast",
+                        "fb_value": "0",
+                        "background_color": "#80e3f6",
+                        "typography_font_family": "Nunito Sans",
+                        "button_background_hover_color": "#80e3f6",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "align": "right",
+                        "icon": "fa fa-file",
+                        "icon_indent": { "unit": "px", "size": "15" }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "271cfae6",
+      "settings": {
+        "gap": "wide",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "0",
+          "bottom": "60",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_color": "#FFFFFF",
+        "content_position": "top",
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20",
+          "isLinked": ""
+        },
+        "_title": "Support",
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": ""
+        },
+        "margin_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "4034d3b1",
+          "settings": {
+            "_column_size": "100",
+            "_inline_size": "",
+            "background_color": "#FFFFFF",
+            "border_radius": {
+              "unit": "px",
+              "top": "15",
+              "right": "15",
+              "bottom": "15",
+              "left": "15",
+              "isLinked": "1"
+            },
+            "box_shadow_box_shadow": {
+              "horizontal": "0",
+              "vertical": "30",
+              "blur": "71",
+              "spread": "0",
+              "color": "rgba(29, 86, 35, 0.05)"
+            },
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "10",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": ""
+            },
+            "margin_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": ""
+            },
+            "padding": {
+              "unit": "em",
+              "top": "1.5",
+              "right": "1.5",
+              "bottom": "1.5",
+              "left": "1.5",
+              "isLinked": "1"
+            },
+            "padding_mobile": {
+              "unit": "em",
+              "top": "0",
+              "right": "1",
+              "bottom": "0",
+              "left": "1",
+              "isLinked": ""
+            }
+          },
+          "elements": [
+            {
+              "id": "72898e9b",
+              "settings": {
+                "title": "Akses Bonus",
+                "align_mobile": "center",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "42",
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": "28",
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.3",
+                  "sizes": []
+                },
+                "typography_line_height_mobile": {
+                  "unit": "em",
+                  "size": "1.3",
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": "0.2",
+                  "sizes": []
+                },
+                "animation_duration": "fast",
+                "title_color": "#242847",
+                "typography_font_family": "Montserrat",
+                "typography_font_weight": "800",
+                "align": "center"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "62778dd9",
+              "settings": {
+                "editor": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc, nisl sit ac Lorem ipsum dolor sit<\/p>",
+                "align_mobile": "center",
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": "16",
+                  "sizes": []
+                },
+                "animation_duration": "fast",
+                "_margin_mobile": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "text_color": "#242847",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "18",
+                  "sizes": []
+                },
+                "align": "center",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "40",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_padding": {
+                  "unit": "em",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            },
+            {
+              "id": "1656e433",
+              "settings": { "structure": "20" },
+              "elements": [
+                {
+                  "id": "2c603ee6",
+                  "settings": { "_column_size": "50", "_inline_size": "" },
+                  "elements": [
+                    {
+                      "id": "1fed713d",
+                      "settings": {
+                        "text": "Bonus Produk Untuk Pembeli 01",
+                        "align_mobile": "center",
+                        "size": "md",
+                        "typography_typography": "custom",
+                        "typography_font_weight": "700",
+                        "button_text_color": "#242847",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "animation_duration": "fast",
+                        "fb_value": "0",
+                        "background_color": "#80e3f6",
+                        "typography_font_family": "Nunito Sans",
+                        "button_background_hover_color": "#3bc8dd",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "align": "justify",
+                        "icon_indent": { "unit": "px", "size": "15" }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "2ff8243e",
+                      "settings": {
+                        "text": "Bonus Produk Untuk Pembeli 02",
+                        "align_mobile": "center",
+                        "size": "md",
+                        "typography_typography": "custom",
+                        "typography_font_weight": "700",
+                        "button_text_color": "#242847",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "animation_duration": "fast",
+                        "fb_value": "0",
+                        "background_color": "#80e3f6",
+                        "typography_font_family": "Nunito Sans",
+                        "button_background_hover_color": "#3bc8dd",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "align": "justify",
+                        "icon_indent": { "unit": "px", "size": "15" }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "647d9e3b",
+                      "settings": {
+                        "text": "Bonus Produk Untuk Pembeli 03",
+                        "align_mobile": "center",
+                        "size": "md",
+                        "typography_typography": "custom",
+                        "typography_font_weight": "700",
+                        "button_text_color": "#242847",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "animation_duration": "fast",
+                        "fb_value": "0",
+                        "background_color": "#80e3f6",
+                        "typography_font_family": "Nunito Sans",
+                        "button_background_hover_color": "#3bc8dd",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "align": "justify",
+                        "icon_indent": { "unit": "px", "size": "15" }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "1259eae2",
+                      "settings": {
+                        "text": "Bonus Produk Untuk Pembeli 04",
+                        "align_mobile": "center",
+                        "size": "md",
+                        "typography_typography": "custom",
+                        "typography_font_weight": "700",
+                        "button_text_color": "#242847",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "animation_duration": "fast",
+                        "fb_value": "0",
+                        "background_color": "#80e3f6",
+                        "typography_font_family": "Nunito Sans",
+                        "button_background_hover_color": "#3bc8dd",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "align": "justify",
+                        "icon_indent": { "unit": "px", "size": "15" }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "55223da4",
+                  "settings": { "_column_size": "50", "_inline_size": "" },
+                  "elements": [
+                    {
+                      "id": "66db1a15",
+                      "settings": {
+                        "text": "Bonus Produk Untuk Pembeli 05",
+                        "align_mobile": "center",
+                        "size": "md",
+                        "typography_typography": "custom",
+                        "typography_font_weight": "700",
+                        "button_text_color": "#242847",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "animation_duration": "fast",
+                        "fb_value": "0",
+                        "background_color": "#80e3f6",
+                        "typography_font_family": "Nunito Sans",
+                        "button_background_hover_color": "#3bc8dd",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "align": "justify",
+                        "icon_indent": { "unit": "px", "size": "15" }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "55ad6278",
+                      "settings": {
+                        "text": "Bonus Produk Untuk Pembeli 06",
+                        "align_mobile": "center",
+                        "size": "md",
+                        "typography_typography": "custom",
+                        "typography_font_weight": "700",
+                        "button_text_color": "#242847",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "animation_duration": "fast",
+                        "fb_value": "0",
+                        "background_color": "#80e3f6",
+                        "typography_font_family": "Nunito Sans",
+                        "button_background_hover_color": "#3bc8dd",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "align": "justify",
+                        "icon_indent": { "unit": "px", "size": "15" }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "33c10302",
+                      "settings": {
+                        "text": "Bonus Produk Untuk Pembeli 07",
+                        "align_mobile": "center",
+                        "size": "md",
+                        "typography_typography": "custom",
+                        "typography_font_weight": "700",
+                        "button_text_color": "#242847",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "animation_duration": "fast",
+                        "fb_value": "0",
+                        "background_color": "#80e3f6",
+                        "typography_font_family": "Nunito Sans",
+                        "button_background_hover_color": "#3bc8dd",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "align": "justify",
+                        "icon_indent": { "unit": "px", "size": "15" }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "2cd903fc",
+                      "settings": {
+                        "text": "Bonus Produk Untuk Pembeli 08",
+                        "align_mobile": "center",
+                        "size": "md",
+                        "typography_typography": "custom",
+                        "typography_font_weight": "700",
+                        "button_text_color": "#242847",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "animation_duration": "fast",
+                        "fb_value": "0",
+                        "background_color": "#80e3f6",
+                        "typography_font_family": "Nunito Sans",
+                        "button_background_hover_color": "#3bc8dd",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "align": "justify",
+                        "icon_indent": { "unit": "px", "size": "15" }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "571d7825",
+      "settings": {
+        "gap": "wide",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "0",
+          "bottom": "60",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_color": "#5568e8",
+        "content_position": "top",
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "60",
+          "left": "20",
+          "isLinked": ""
+        },
+        "_title": "Support",
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": ""
+        },
+        "margin_mobile": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_background": "classic"
+      },
+      "elements": [
+        {
+          "id": "64817968",
+          "settings": {
+            "_column_size": "100",
+            "_inline_size": "",
+            "background_color": "#FFFFFF",
+            "border_radius": {
+              "unit": "px",
+              "top": "15",
+              "right": "15",
+              "bottom": "15",
+              "left": "15",
+              "isLinked": "1"
+            },
+            "box_shadow_box_shadow": {
+              "horizontal": "0",
+              "vertical": "30",
+              "blur": "71",
+              "spread": "0",
+              "color": "rgba(29, 86, 35, 0.05)"
+            },
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "10",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": ""
+            },
+            "margin_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": ""
+            },
+            "padding": {
+              "unit": "em",
+              "top": "1.5",
+              "right": "1.5",
+              "bottom": "1.5",
+              "left": "1.5",
+              "isLinked": "1"
+            },
+            "padding_mobile": {
+              "unit": "em",
+              "top": "0",
+              "right": "1",
+              "bottom": "0",
+              "left": "1",
+              "isLinked": ""
+            }
+          },
+          "elements": [
+            {
+              "id": "57d6f51e",
+              "settings": {
+                "title": "Kalau Mengalami Kesulitan",
+                "align_mobile": "center",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "42",
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": "28",
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": "1.3",
+                  "sizes": []
+                },
+                "typography_line_height_mobile": {
+                  "unit": "em",
+                  "size": "1.3",
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": "0.2",
+                  "sizes": []
+                },
+                "animation_duration": "fast",
+                "title_color": "#ffffff",
+                "typography_font_family": "Montserrat",
+                "typography_font_weight": "800",
+                "align": "center"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "34081d8c",
+              "settings": {
+                "editor": "<p><!--(figmeta)eyJmaWxlS2V5IjoiZ0VXVnJjNUN0cUFib2k4amI1TzlzaCIsInBhc3RlSUQiOi0xLCJkYXRhVHlwZSI6InNjZW5lIn0K(\/figmeta)--><!--(figma)ZmlnLWtpd2kCAAAAPx4AALV7+Z8jyVVnREqqo6unp+fwiTHGGGMMmJ6e8czYGOOsVKqUVZIyJzOl6h6M5SwpqyqnVZJQqqq7xsYYr\/diuTFm1yxe42XBGNbc5xpzLLvsYczlNcvCgjHmPj58+Av4fiPyUleb35jPZyree\/HyxYsX7714EaF+SzdO0+goDs\/nsRD37bpObxiEph8K\/Ndzm\/bQapu9HTsAKvuB7VdwQ3HbvSbgWuDs9MwOoHoQ3uzYABoKGAY2Za0pXiV5GOw53tC3O67JL9d7bui0bg6DttvvNId9b8c3m\/x+IwOHTbdHfDPHfbvl20EbpEuBZffsIchee\/hU3\/ZvgrhVJfq21yHxsnknSaHyDcCCBGmORpg6SL5tNoduT7EJhez7TsgRZW82jr3jKI3BZqErtKkxmLruQIFyP5mOk+mRfzohT8\/tPW37LjqE21T9lKBt+wA6bZBE07X6XbtHq0jL7A3MAJCx47t9D0Ct5Ztd8tW3Xbdjm72h69m+GTpuD8TGwLZC1we0RluiXe84SuyG3ek4XkBw0wcTFkmtwiXf3ul3TH\/ouZ2bO0rIFobqNe0mjFPyXQ7tG1TpvqDjWCRcCW52t12u6P1OD4P1FPXq9iSejruYlRAPeWYQDMM2xO1wNeAvflf5gGya\/p7NsYxuvxM6eg1qVBWabPd9dtUtt+MWWKPj7LRD9c1aAFsrSE0OXzTd5o4NfEN\/kqObWAW\/Y1L2pcBthUMlA9hW2\/SbBXa56bRatm\/rGdxn37A6\/UDb80q7T9r9gRn2CyNfVaMAeKDT7zo9N3BCDvGgFyXTpV7M9cDtOFxgATdrOlhNjEZVQZEFia2yB1YXIEkwN1cDtFpBA1PXVVFUd7qmmlkDHrbrAFhzThCdwSiaxNroCC\/fDi1l75bD6cmW01GDhI5ayZp9eBiPMkXrTq+HoA3aZtPdR6do+q5XorLlwj+wgL3mcLvTp17GtmntrZJqYXxnaakwWHN9Z8fRkS76HlwTrey4+wqACqHWIYAjdIaW6dG56yU2bLm+pUKnQaHNeDRbRMtkNsU3eYBgZCwrzAlYYrrOnl06mdE7PTmIF\/1pskzxjW9yGsJzbtidAICERgh\/2sWwZtN0uagsGhYTdMF+pa7smswHBsbITFoLLFNNoN6CxOZQf9HIEMW9FiwXs1uxOUmOpvigECYQJY5KXNLthxloaGYrmkNKPj9MRa22DJ7qmz5Jhun77r5yIU6iplH7qb7TQc7xlbXrWtTuLOGwXWQoNeq2PbDZLXOpxvZsNomjqTuPc8vW+z3t2dARnwUIe8Ay6G+Hvqlg44ZyeLXQambt2SJ5djZdRhN83rFbZKoYDk6gQsvY7QfI3o5a0fLrQbxYJvBZ0lwPXZVPt90wdLuAjO7sNI2t00U6W2BxmnbLRK5Ah7B8N4CLOj5gad+06bNYV2AGNh81lGdiKsgdFnwDeN1T+aKBxnI6gNYGCIHZopssFpRe+BbiT62vVADCEWnC7u2EXHyjGaXHOsoMC8kUJFG6hlSRqD2p7vV2QBK7ns1WBgM2htdsoanZd+azxfJu76tZLkwApXMXEzlh32mq8WVOaNu5eTvR+ex0ubNIxlpIXTtkxZylgob2z1r5jRctl\/Fiii5wOZ7yLSQslbikWqzT5cyP0+RZiC5MpNRRlin0kAUEhz6fxEGcTQoG9wM3SwehbXJdpQWf0CuMfRq7cs9i+qyFdtdzfVPt0XBmLQZWWsaFiS5kVYAyz4kYOhrd0utTKNtGPnoaZlMaSGwHoQPzAtbcyhvBfsFs2laayZqdQolFxtv4jLyFpWtmP+Qmj1ng893TdJkcngP9jF96pmUPEai6yKipzwJldUOlFhBRVATO0\/YwdIdZWodppnBiRLC2TpE\/4Pm2D5sPWZ8Bl31fzXgbiRttzeq4qg6oO5xWVBFx2e0N4dmKTZgtiBmGTtdGvgIuuy4KvKGag6Fh3VHDV21utYDrugO7B9kaGlOFyxq4PEyCToaaTqm60fRNRsYm+vbsm\/lnl4AOXF1mbIWLaJompY4vQB5FtREOkZuQUbM9WTSdAN4xsAHKFqpAtAZKFZSDLd\/tIohViqpVSHmOqldoOhs1KpQiHa15\/aCtaZmw9ZKSy9ooSVrUZkkoJF1idahpmaStkpJLulyStKT7SkIh6YpWFMsAplzY\/SvEXN7VFaoW+cAKrZD6oBopo2ZCH6rScpkPV4la5HOqpELicxGijjVkH7DnYbtHmW\/2ELmqjn6+HaUokvX6buAcYPW3HQsdgoJyRKLUqqAGd0NdKeEL+nbRVSffCqWhv12hrek8VODrwWgxm0yayUJHFeRkbvqPZBFMUUW8\/hYhuWRAxWOE8DJGv33DQ6bUEWxBAvdThcmdPlKZNFIcMjAY4HUhJzNsigpEcTLBxiTrC7Ep5BH+GAf4U4vwp673Lnx8B5g8xx\/DBwncJeE2\/tSO8aeuJAXL2RwfjAiLUMj5TMcUGIxutFwkd4RcO7l2Dbg8ufYIGuPk2nU0tZNHSKyfPEJi4+QREte8aIGs7EzHMb4zjk6TsfArQrfyMgydZ9HkNMY38lSVZM8XRgtW6kUnsZC1w+gkmZyDX6ZM+AAMCFmmo0UyXwKrkXcQLZIIn5yexItk1EqOThcwLVJ8dpoQ8ARHbbjS7TTVqRKwGmb102AejeBnK996qB1crGe2ScnQ3M4K8HsIaHFxOcGqBJTnODcpGLstPEytb\/VrK5qn8K\/yEwSAKsklmmGOGJ6N8piq10AYFhirM8tUGbsBEia7A3CtIt\/L7V5VC9Ub\/qKIwxYMQOkTKCNjcQouBz6tvF+iHlQZthVHS2XgP5EeKnJ0Ceu6p1gyLQzLC0ivURu0SkG0jexsuxY4PRY6667f7KHdMFs++zebPZUNLvX6Xaq0hQOYifYythxO6b6mbq+0dXs\/iny2V01T1X0PWLp90LdU+1Cg8Yf9gToiPoeBifa5wb46\/T\/PCvbZPh+LQ\/oLLKtLvV8Y6G36s9pOQPqLuLGi\/WzX71G\/F9MoaD8HGwyX8iXNUJ0dPrfVMTmPl3Z3fO6QnxfA19C+bA\/bLdrPb6E0Qvvytm6\/oK3HfUWo8S98Srev9HT7RSyO0X5xp7VN\/EtcT7Wv8kPVfqmnv7\/m7fVop0c6SB9or6Olno\/6YYf4Y2iJv9rc9gdoHze3B8SfQEu9nxxoOa8ZQCG0r93u7HN9vgwt+V6Hlnxfbu61OY\/XW7uq6P8Kq6UC4Q2Wp3DT6vvk28ZeS9xCcmPbbGn5dgsHP7QttNfR7qB9FG0bw3I8By3l77b1fDDaDvXptN1d+g3KI1XZ9Bzs5GjdXe+JJ9F6u96TlPPUrveaa2j9Xe\/aY2iDzm6X34Ud1yJ\/H9sK12XQtZs8G++jpR43untd0m\/2OqqyebrX3wvRfiXKEer1RrQB2q8awOBo3+QFIelDtKS\/2d\/ziUe+12Z74Pe3ue6joOuRfxxqPeKwpwrcQywT1+9ogFsDtMcD3Z8M9LyfGewpf7k18EMf7QTtdbQnQYDMK8QULfEZ2kfRztE+hvar0b4a7QLt42hTtE+gXaKlnU7RvgbtWRAgZwtxGy3l3UFLeedoKe9ZtJT3FrSU91a0lPc1aCnvbWgp72vRUt7bZRBcp8Cvk9ZAafgOAhT5zwhQ5jsJUOg\/J0Cp\/4IAxf5LApT7rwhQ8L8mQMlfD0Cp+m8IUPI3EKDkbyRAyd9EgJK\/mQAlfwsBSv5WApT8bQQo+dsJUPK7ACidv4MAJb+bACV\/JwFK\/rcEKPnfEaDk9xCg5O8iQMn\/ngAlfzcBSn4vgEcp+T8QoOT3EaDk7yFAye8nQMn\/kQAlfy8BSv5PBCj5+whQ8vcToOQPAHiMkn+AACV\/kAAl\/yABSv4hApT8nwlQ8ocIUPIPE6DkHyFAyT9KgJJ\/DMCrKfnHCVDyTxCg5J8kQMk\/RYCSf5oAJf8MAUr+WQKU\/HMEKPm\/EKDkDwN4nJJ\/ngAlf4QAJf8CAUr+RQKU\/EsEKPmXCVDyfyVAyb9CgJL\/GwFK\/u8AnqDkXyVAyf+DACX\/TwKU\/L8IUPL\/JkDJHyVAyb9GgJI\/RoCSf50AJf8GgCcp+TcJUPJvEaDk3yZAyR8nQMn\/hwAlf4IAJf8OAUr+vwQo+XcJUPL\/A6BS1O8RoOTfJ0DJ\/58AJf8BAUr+QwKU\/EkClPxHBCj5UwQo+Y8JUPKn5d23BiitltiuxTUh8xLLYE3ZjeZzFjnSOFzMTliWLWf4a2xPZgdCyoPzZZyKmtTXFcKo4fr6mPiUFRnqr3G0jBTvOqqvZIITosWi0Rw\/g3OskBtLjo1yLj2OxrPbKUDjODk6xuH4GOUdCsZxvIySCaB6DJVT1hIoHM9weI5x3QB4bRmfqMsn3bV+lhzgjDcivKHuUPWw2cuDMC790w45QmG0iDC3TbF5sKDMKUYGdkkpI4wHlJ2vCDmiIVA9GzMWkkvW2bWzJE0OUFRJUUeTXX1fFo0UBXcqnpZrkD1ND2eLE\/FGsZ4oo98RGwoIj1EkT6k56vZoChpODg57QLiqCSjrUHViadbFA8Crd71XxaXFDOcMsECTrZQdAC4fKvNZVDZbtWfFfXPOpaV6xFvFlfhk9kxiQYqH+0IYcV3ezwKxC0M24QDCaNyKzwUc5hDUTjKN2zEtA\/EGKc3kKIbcGip4YLqsnIo6kX3N2ECxihskLWxrdByxdI4XKVxMFpj60GlyeCMl7J7FC1xMxWEEYyIFyNpE3Vapy5ABTIxL5gm0SbG9yMbR5Hx+nGJfkWvj4qI4xa4i1\/VnAwwIEmy3QdWK2b1dys3DaDI5wD1LCx2pOJCXjrHKCwi\/tT27gwHeKeVWu0ISRv0AF0HjVNzAWWYxwUTyg0\/tOOdDXdfAy0ympTDW4Y26NB8IeTsZL3kiM9h3E0CNQGHYOjEzHeFgBWz9MFmkSyu3FKbQgHdV8bUdTl8Ya6PZyUkExbKoLY9hA6GtCq0QzIeYqLIjhrooPBqfZQGx1ixsKQxjgYMlpixlKcnQ509lSaN2ppBevLw9W9zKVZjC36MJBhurEXNFLi4vMxauITENSWOmwpcyOD85mE0y8alCMC4SmYZzISkFGDhVMrgCOn8Ls0GAwrC52DwZGoZaKDkHDRUFroYwdyinBPrxYYzjLCZvbB4mk3gPng8vTVWnGtnAkHSkdoRciVMpVfUgKhOfogCR9TyzNiYJksvinDqEs+D0gKfZA7CRIJaS6zWfTbHMeqD10+nhhDexU\/BUJW4kaT\/visfIMJtaayv\/vhulWL3MUKOcqqXK+enBJEmPIYzjUttwFsbRSafUjoMYdw+SPQ\/Bd1Xae1BU0t7hYRovsZq1RTROTpkj62X+a6Ap8t9aOl\/E0Rgc6yEToHJIZ3o4w1IoubtCjk8zL0NIeMhkM3Y047NklF+j5\/cvLNDVPb60cGRSh0hD0XAlw6M78Jr+0M8TIg+5+mPL2h+qTVneNQgimghqPCx25qbQGlN0xrBjcpggNLDa+ErLfC+SPL0PycXLYiykALw7QhN1zBa4BsvvzCThoscglt+c1XBvhHnknPUMLZgbGSHnX+uavb46nKxnCmwjdR0tmJCc8hYXoxSz5iUvnq31fS5v5LInJ3lBgJ5D8SUOX05zmL9xXmQ35\/MYiUPFi3FQkJWU74MpS5KVO04vwl6sbKi4sLDmAGd\/db0hcCmYPdLKYF9dOBhs+WMAxZC9lwTYyuHMqTA20tPDQ1xYwcnVjqhkvkrgcquojRailp4dMTJ63DuxbkBRG9E5PwRXBeaeLplwuUmhH0EJM2IncKe4j5JiHRyt2WIUB+pVDZF2KwV5I9NlsJMJE4bTGvZsO7viMzv75s0AgOyoDYivLMgqS2p4XciIPzIwkE6KoKlNT08ChBtMkwpsHVmIoXpJNTWgYyIpH50iQhcZtj7KLLsxZ+DiCecxsbmDpIQlqWWDyEJUsU15SAJYs9tJ+ZuEDYHwXtk+8OaBTB1SY15ZaZ\/InpBxv+W7e6QY2c8BajaeztXtQB23AbhIA9TInpDWdLpS8io5Vm8FWZaCc1USa56WyQCTY2ZcQswpJSX7BM+B5Y0XvilTdnYLux0fw99gH8jDU2FHXd5gCnhIGe63bYRE2+k0h24LT23sxoUa7tX1ryqkuRgVY0Z4pZwemdMjGArlJ7JbBTUSPL8s\/DwR1gK1XXRQBODb00UCfeQ4SeeT6Fz54BZKa40ql4O23uT0KJlmo80VArvhM13P44Nbelqe6vPjSXQ6HR3f44MTFKwIBIAIArWaAGv8bQn2+Ck6jL9R2yucQLVhdISVfvX8GIWKWBOGAjTx8TlWIL\/afZOoVVDN8MSSrnFJqNypSU9OIzXBBltNek3p4msZqDteizvuW2qjWdeQJn9ZWVJvZKDueB2+LHaVzQLRnV8+QppZArikAE18fcogGaAgRqtJX4G0UBThlwtEd75hDOdDaMDbsBXJ+yqoZjAj9QzKyUHtKyWmu7fLhGdPWdhwcvdfIGpm6wSZBP1X2WpSM1Y5xVpNQA9cpGp2m186qavTFzgfXCFoplY5vKutCcM+dIGomXdQ7lVd+eEqrlnaleLxOTmsuxx4SHS0iObHdBKsxqZ47l0kzbhbUPN7+E3xvLtpmnWPsecwvlRdB8bnr1I0W+ckwSp1EjRgeQGaDNPd3VTl7uxAsileWMU1S2+JWAyxe97C2GD5rCquWdzj4qcOWAyIUBvMC8WL7kXXn3jAMJCJA+pUvEh8dgXVDE9pihXNxYvFiwtEd\/oaVz\/keIn4nBLT3QFVVLLahQLiZeIl9yDrD8KiZ5D\/7OLl4nMvEDVzn3QL2UA8LF6aw7prQLRyNniu+LxVimbbP7j79yUvFS+7m6ZZb5xlY5cGhGE\/\/yJVs99Epp94xFPxNvnyEtPdT4MZltIkMHxBFdcsX8kIyQ5cbxavKDHd\/UZ6dg+BjYPvF+aw7voqNVVm3ndI8coc0X1vilXFnOJCUX5RBuueIbLvGFuZ+pUJPEq8UnzxXSTN+GYd7UFe4\/yQlF+yStJ8EUc2VQJKEYHicfGqVYpmO8AuM9PVR4rrQPmlFVxzjPSxjZPAnau4VqK6f6x2XOwu6+KRDNQdcZlErKwIuX4XSTMecn124tlJvFyc475RPlolaJ4jvUQ5kVyPrZI03zGiP\/tpx+tEUiC68xmFZ\/kDMXyrimuWiSJ50ZgbOFhOqrhmmXJfRNpXx8NZjui+ear2dloHl8\/iq0tU9y8OeUPTRRpuJqlK9kjL6QWiZl4u9ELNWshaUuBCqkA1w5le+G1oqI2afw\/u20pxC1SkOhW+4g3ijiLu4qKHPzPZFueprqKUlmXh9S4pnk1STfX04ZBiIfUtgIoPqifQt47x6nmW93DCPHN\/TZV9oAs47P5vY8RkL5IWqpDZtMOinxPEGF+70gv17yxPI5RLJcfb1V1TxoI5jxYxUwXOqlWur6tyteELiCLkiirLO6os7gJrjJQn8VZRIQcT7PLx+Ol4MUPXO6tdveytV78zj\/GicbEz8y5xiHuoi70tbCBUXRzj8aPSjRSfimdwX1WhFZXsBM8idDtM4cek\/HqJzJcdm1nHIRJ9vJLMcRZVJ9gA2+Gy6PiGsqN0GxWLCM9vlEiAKGaiCYsIzPab5OxMXaFgb9aLqIR8c3bj0Yxhejy\/Y2Ss6rdI3gChiMSmO5t34kOsXlkdIJa+dYXBZza9i+PbSo7t2XI5O7mHlG+\/m+degt5VMpU9CWsMvF1jMoyn77ibJ8TWs8ryblqLIYYZpvBFZJwIOwHj6zul9m34r75MQfzCdsrz3y2R4MGarYq6zHiPxONRSQuxALjZeE+F1CwvOb5LxlHxO5cOrh1gZxxXyh+c9PCmNFJKByez2ZJ3N\/jsfTKZHsOteHs7CXQuxnK9NycHKmGWHe\/PO0LEWEn+\/pxsq\/RSdnyg6FBbV9nxA3kH942S\/MGcXNGnxV+YUA30\/6xM0qILNv1u4Lozp3yPTAkpO\/yUxCOZQlf97hfkaX4tBTNUk9L3ygn2RNgoi8E3400NX8KSrj7xDnANAQfP0tIPZksacIzKcv6cxC5b6SoT5c9IvK4l6WqO\/JCMld1oVDPFBQAB0H8YnMHsEGUQtMpEgfwjIPdm0\/58jC07E\/GjmZpwOfjHSHGjV3gI+FFJw26AKfy4xBUHHPE4mYyhVjM5Q2rgddRPVJzLQ8KLF2d4E6BcDPGTFDTFKqJTmbcFA5ck\/hBwS\/w0\/V9ni+wi7H0Sk06VkOLw\/GEJE6nMAbXwbQh20cbLXzl8mJzEKCvgox+ucnYjIPhfRdTPSyB5TyUYPiLHMTasqcJxesGCoUjBB79YuUDStRtquV+S9\/S57YITfvfLMsrO7h+ReFiEtVa3ro6qgQaZYzTw5DjFTLFtAFWT+6DE6+PsTCmSp2XV8X6JbS\/r4Cl8CcE5A5bqV\/O+Uh2nnDOefvFyeYHDLG\/RPiDxoqm2hEy3LTxsLuFefSxuZ0Xrdbx06oM\/Z4Qpy4\/iee8IyW7sTt2wpX+7k4q5\/LWCfni40vGxygIGx7PTyTg4wV5iqtcmuumvy5T1hK4uXo\/XUoWWp4qsbMIa\/qbugnKqXi87fkt37KsHj6b4bY3qUhv4x5U5kFTUvY2PN9a5jjWsLu8RPpHjKt\/8Dhw4y8Zk38K7a5Ja16Hp7+Z88XiQGWgLb7DaQFyo4rrkV6T8PYiB+nDLRXA6ZyhnWYqZyeR2ycTL+uH3tbpZlYV45KSaeMEtBKSZhM8g4A9k8SAEU+Ch91Z8Hi6SoyME8G9I8UnoHzDyd+AJc\/D\/URmQFcdJ4TbyU\/Jshgi1zzB77xjPlLTPH8NbcDXZ\/wwJ8tNaf2+BFV2cF\/r\/yQpZLa+DZ9EUFeOf6q5sxpWu14s\/y7qYh7JPoTZ\/XfjnuidbdV+t7ab4ixWq3stB\/ktJV2e1xrJ6O8YEkHyQMjFRvPn8lf5KjaKGD+LJIUrbv85qkg5MmSI1yL8pL\/ErpsJNvr7cimknRI8wdEcqPopHpiRVQ6l8VC++txWvsZaUckKQkeNkhbSSzHDnV3RUclltdX3r91iyRhl0ZdZcK3QxlUhh6LspxVYUd5V4DcGK+sIoKVUtVqqLeslTDljR4p6hz1vwbKtQYlq8ac4pevPYYOhO7pkHNy\/m00vlgBf2qi2tbwtByn5cvV3OjNjUu5Jo7Nk3t13T52Wy6Pf2eu4+Lm\/5K1rc2qp3Enlj272BVw4bsOEFj6GpBftOaLWHnvotYn2vXBqD96l888ZNu4RVFTUb62NY3DaU1kFrGPqBVxXkWAJjkMS3GfBwtFE0PYtSFh+oVJHI8Tgq5Bx79QQzPAMfpmYovBlz6rx5q+mPdrS0uvqHLRSl\/23LK4TU\/UpoZzZSJoRBjQoZAaGXgU\/RN+6WaE2S0S2Bx7wxtgg8AMNP+b22dbFE0phi9uDP9npsDbpeMkJtDOwWenWFrM00lI0gj2fLdD5bZqiR3o7mGVy7+2OVcY3GTGMZ1z8mYJ6HgVOGV9ZXzz7bxo34HPclS2eM84towNYp4gv7OxMpFuwAcRbgyBjzShzDZaOnSMYS08u9sCy2hdFy\/f3MuXwbj1ABvUjiENOJz7Ca+PpA5SQcJjDC2gzhogb7JB65pvHtAjEu6NikjjVA+WxAwVyStK05nWkvvn3XFDCpcaHcpxCLqwp4vKKHd\/M3kg4expTa5rbra1BabrfrhBoxVj\/di88PeRfBRwMl5U8xAdj8CArwWGUskSDSZXQyB5K9oWT7CT45WJ1Vblgeqe7A2YxU8ReuhMcKPbYufeEHOGkvc6NqhcSnIeciOYAdcM77c1hUC82USLF7yFpVybrycBRHZaw0+sguWo4wHlz5VX2WwnQGn9IQeBwZZafjOnLfUaxzW4Phq8L847D\/iYrST+ChIs1jDzvVxuwAA51BLbEuN8cxs0dPy7yE1cOCqlhMUaXILT2NPP5S1CYSGX41WlLUG\/I+DLWAtlviirJLzpP5C5zn\/hW6d4+Iwee+uLrMWXLxTUYjguCBObByYVLsrfLBAAqjDMH9+1OnMS7g+DiHHQGz62WZAgdn1HBYZxK0fdNuvIwgIxKGPMCjIeqoeMI6kx4Ae3dhfNhUGA9TQ\/ijrC6HARUUUJuWElFfyzptkON\/K2VDyRZnci1FQRBNMiuvRyMUEqmoi42UB4EgVte06NnM8ZDDPiku5biFug0Lo8ivFVtzWJJba0NcVmCm+YA\/kgKKoo4hA4FX9MBedD6ZRWMQ7k9X7JVA0b+T8mplIoVp\/h5POIeQNEBJiKljvg8q6U7q0cDRZHLuni7TZBzb09EEHoKdUAWpFA8pRg8mRLLzxcP\/AOwOAADNWAl0TtcWPvec5I+IiCAIkvwi5nl4hua\/56ZoeVRb9LWqtKIijSHG0CKpNCLU1JZSRVXNWmqeIqlZjTWVGqNmpcaaiuftb98\/v9u3Xtd676311nqWZH+53zn77LP3Pvvsew1DCiX8lCGEFH6Gf7Peb6f0SkgeIFxGgfeFEIGiiCgqhCF4nCgn\/KT\/y\/GJCe46T0cUgqB\/LEIMTCgGXDdt965d+T94MIgUPXNfQZNBmoL92yX1jH+nR3yyu0VKl5TkxCR3u5Q+fXr3G+BuFd8ryV3L3bJ3UrK7eb\/eKX3cryT0TEjsF9+Llg0Q3oWDRgoRPJygbcGorc3XsBEjazc8FiwKsyVhGUJ0LiFKivB0YkqDLiPKiggZKaKEm8yIVuVFBVHRMIQcGl2u3NAmzz6bGhkRgYEKv8gphqgkKmMdo8qLKclJA3q728Un9xdtExJTesb3E\/YzPKqR\/6iq4f5v9uaXvyF\/w0gV4knGsb395ci4YYVU94U3D\/iBCcB+\/IWrPv0nk\/NHUQy9RGrlOgWEYch0ceNDJ2O40pIvxlIcZYZ4FOtkpGvogejjwlDE7B7rZJSX8SNmWp6T8XOlVe0YIgx\/OVxEt3Yy\/q60C\/uiheEipupSJ+NypdEGoC1TmH5OJsCrLYCYi3WdTAGvNkHMla5OJtC70wLETB3iZAq60iaWGi6MQGJa5TqZIFdat9goYRQkZsZ1J1PIlXbpYRXMGTGsR6iTCfbOCSAmrKqTKey1LYiYkk2dTIgrrW6B6vD1iGF5HZ1MEa9HBTHhiU4m1Lsfg5i+\/ZxMUW\/kYNuUsU6mmNe2QsQ0netkinv3AybvOycT5mWCiRly1MmUcKXdrVxWGIWJOXvTyZR0pR5+N0kYITIrbrzhZEq5Uu9W7oj9ZMUFBjqZcO9+ihCzsrCTKe1KazTqWeRB1obMsk6mjDcPQmlO7cpOpqwrrUPjFfBoVtzVZ5xMhM+jZEGck4n0WlCUmJXPOZkoV+qmneXsOTdaORm3d04xYqa1cTLlXKm3DrSG37LidrR3MtFev8G2x3\/I0fJe2wKIKd3dycR4cwcWTB3oZCp4LShOTPOhTqaiKy16ST\/EJ2tD3TFOppI3PrAtZ4KTqey1LZCYmzOcTBVf7mTFPf+Nk6nqzRDYVnytk6nmtS2MmA1\/OFnVXWlFatQVRgliGu90MjVcabcOBKO6ZMUd\/NHJ1PR6B3NuHHMytbxzgoj58IKTqe09WeSDuOTbTqaO1wfIqvCHTqauL6tGursoJ1PPzqoCgYGGYVfxP1Z2Id8vXauTKn5\/SctNV3s1zq7SZHCrre4vNwYMaZ3uJ\/y\/dAlRXdQ03jeGGUa6IT4wRIYhhhsi0xAjDJFliJGGGGWIyYaYQ97caYhdhtxjiL2GEK6ShnhA92BC7Azdu6harwLSwxgUy4gzXzk7x5Qbd840cwYU0+pUjEvv2b3bnN3H1GDUR5tS9Orbqeag3Bks1aSmuxhc2HdGdxq\/yVQN3vwdyjQkKdT8IKJDV\/1l6eu6xc+DtQo6clY\/s2Kk7v\/Ofl2l43itTjzI1eF+kzSUlqk1XauozB76vctzdar1F\/1owVKtqHbrYd3X48d8scs+DTvMiA7nNOTB1tLiB48WhFoN3lxH1kZYqtfFh+bhd6tYoe0ba09eLR6hq2c1sA62\/oqlClu8ncEX1y\/qn2bVtlREBz9r+Iaq1vLpIdag3ChLhi0O4D9o7h393YzSFiWNvjY0ylIVXBv13KkxrAxS\/TSrDwNs+dycMpbq\/06oXnizqAVJ\/rAfBMsr+o2usbTLk1o16Zygq3b8gf6YrnfN3KrVgm27yG3rdGK3C2TQEq2KZQhrTM95+oWGgdaZwRO1CqlR1Go0Kl1DfvBpU\/sBgnTpYaC11b3EVC0LSdpQJfNvZ8\/Tshke3iWtvz4\/2qKTMD6fMsUklwoJENr+gZa0Xe0DxNgUSbo0X2g4yiy3pK4lN9+prH3gja5lLAnKB0CJWv+k\/czg+hYr9QFibIqkEAcpEedvG01efaLVG12zGXyWfEAPvnxBq0sPL+uSR\/fS9i6zmyQAzRKy0aiNT8GlhwtMdWzvah10pLwZdGQWbZR27skbr5t0Pp+NbIIk9bEMPksuSrFq5lG\/PT5krr792IPUXhuZaaqkj3uZwzfsNCGrdAzR\/CBscXMN3yZ266bV4Xcvm6Rdf\/VcA\/3WulGalh2k489\/RA9WsWSDfIBOklYASJge61fwbtQX1+fRdk7qSU1Hs6RAxzHQBY+YdIoQhhnmtC2nYcCv5rjJ1\/RrhWvold\/f1ZSkXdlH+U4TxsrvB2qqP6ZaVPZzBkkfL9I35m0zeeHTLwVryJJHX7RNaja6p5ZX26xhQOd3NIMxPRP5lKqrbRqRKZ3gSj18Q0utXuxShFKjsYasllXCfkDGmjCJdmIqDMO6+YYIKjcGwgD71Jw+jxlABn4zTUsAipyQ++4dfApgvAL45Nf1+lTMNtQdrZ4cWkOTTuj90VNZqscL+jJ4ZkULjdRWSKlyS5ZR8YiiPY6D66Jsrfk5xsCXfj6A8sO7xfl\/0O5t\/fyq25qOSxZbm2++SBYGCgzpERLBIyl4\/rjJyf\/+YpXqjNRyYqkt+smh+1riF35kzPH3KDjpWuYv8f\/oOq4LbddEUhZ4AZfg7a0aUtbYrqtf71+5bpAwdMGSVLnICfO3VXsKSLOQoEjaoEnnOVrS9Urn0wuIETKkxjLbDgCeDsoHXmi4Q\/N0HwAljpMPr7a5b9sLQBqE9OT98BRwxUA8aMt0vhbbFYN2Swacz6YLjaWqfTKGwfLp101UVboqPzXp7JiQuBQlAK9Tc1mEvSDAtaGWVgAxxx\/Q+EYo66b6+mZbevCeeSpmBEuFOw6gxc\/rqGTsMxUSDBcv5MgSr2vOONaKbQCI36QjQeZO3cKg5rKTmmzUCiViUG6eRj6hkChcHfApJLbFD7a6a\/MIFDOeglMLHZQ4HlaKTWMVSHVj3ggG3zaPJ+smeBSKH+mgLiAKdc\/8k8RBMJjyAf9XqfphNq4nqIteckuzfuwCC0IK49ycqXy1K0NsYIDsTojNM6l0XtTUvvKh5f0ARGV+rTECAeUpSHPogFQ4qAA35j1vj4AlmALZ6+IQ+8G0LW4egcrGU7AsdECKK3RNXdgnqZugWADIagGmAqAhOZvvXKJz58pV2X\/dTTuwcn+4N4ElJxDAy2Mnm8f23stBQE0KeQ7lWrjeMTA3Z9fM5zS1FTl8PDEEcyHpZlnNoK+5E\/mao7CJYd09OZB0dXkkAAXGVCOu7Ne4wHCBUuE2qbeYA8M9sloWS7Vn9wsMsCwlJKeaiSAhgddG+mtFmjmlIdM\/zbAfLO03X2MEcoKn4FKCjq3uG5qVImBYBZK2O5sBEppDS1nNsb5b+QQHXwL4nAhAXzaoB+R7pH695QxQnKhV0QqD69erx7PZJIDXCi\/i8sUmPb9qOccWOiBVuN+rDFAeeAQUYQok6wCAUowA5ilYFjog\/\/yIoYXl89JuzSk+QLjV+URhOCSF1n4A7RjxoN1Z+4hRtvMRI30etTZyKwL3nx4xClwunywfgAeZ8gF4mWfD7VDHcYB+7AILQv7JEePkx4mCJkjeDwAlIB+x3kU3\/4+O2GXy+q0DY9kN1Jm9wgC3DXvs65sHTNqNiYNEhMnZOaR4TU5XXgEA+YcRLQtR6cMU1ELo4OIIpdg8VoFUv1RcygDHlkfgPsMU9PusAyGEUkheBQDLYgTbgSkwDDrYUiglJhurQNq7whYVLlsA3NF05tGxHWPzIFk9APyGEexIuvjgL7YZknbVlkGwrGaPQA5jCiTrAIC76U0aI1Ed2vCy0AGJN0QDJ+fcnONapkz4jO6ao3ZnGZD+IzUkz3K7yjFrNvobVub\/6jg7v6i429WdpA049XDZ+cCtA3vQDjTnJ982n0mF7u9aUg\/N3pb5S4vdZAfKHbpshRcUgN\/TFiLtTInaQ216NtW9aexJ9CiQCq8+AHhxJZtMlBlKhsUmJBwjAVIm\/KQlDYv1AZjDlA90Gh9tSbwX+ABTER1mPwU8HZQP\/FKxDl5WYtne\/A2gU7zfrrzd01SqU8AGaJIRHQb0wG5lSNqAb0ZQPoADJoOOKG5l5I6BkTYoljGMLFqrZf4S4gSdl9W3Iyy4lLKwOQNIuEsC0CAh+a2M\/jH4bgZ1igDoFJuNrm7RhY\/iUJEmoS6Hs1RvrQtkMG2LsFBqFQ4HkheSMwGAlAqJRCVpA1YPMLtPji5\/fC36CbzCLOLisPDmJyzJ2EQGCCOrpxiyekhWD0BK7fwiaQOOCI6LD+DeU\/hKgBKFtxbu4TuN\/4ATDY6AVNWzDjPAPc31EcMoIXTtk35WSA2qj568EPZfvkPxHksvZXQzZuZQNGatp1qcI\/GSP21LnCWx0f3RsQiLPQbfXQw6eOupJzElFRqT7kQ7L+laMSeW8kNPZyqUQMoN0uLmryMSgAPcY\/2Ap4BaBq0AyIEmSmb8+ZdNlTKhFKWHiq3gSqcLuVm2pD+yaRsMeGVxhpJibWQFqlXZWgJw19rgzdLoUzyb7xTATRXL8cQcFC1IVS1rEoOE2LfoLg0x+WsFXkJhNfothSNJxYOPJl5k+cHQ4td4X\/O3BVn8Xlgsw20hDlGZ1SyqtxP5Awu6c0iF+xNgTM8Ai7+4bG9V0qLzSq1qtP3FBR9Z+ItL0sfBVoufS1tIQTBqab9LVA1iWBkk9VpjGOiCr9G7XKhFvXkY3QaPqIaF8as2PwD7dpH2uq9ZUKvTL41l+0+\/tIclPhIxGHEl1Hq98QpTAuCFSaLp8gGfNwFEO2GgkaCsFBIAxkuKh8cHOI7hfiXsowvAFFUoezAAzbankxRiB8Vte6t7dCbp5Zy+4TCgo+Ti3aDeIJWo\/+moqU9E08aSv0MBUBbgcJoSb2KoRtSbnkGKe+Avagk9FPNv8SAbUYHkcwOAFoUia1+pWBuSv9QBUL5QwzfFxEoU0UMmeh+KiN0MoXfCeYFnIflbHgBdb9wlUYjvUfnP1ZC7ZmZqCYDd2fciNfW49TowCKlRl7457NT0VSIIXQ9dcH60cfqWQnc5A7rL9tN3kFUaLQgPhS8xN1+ZEP8A(\/figma)--> Silahkan Hubungi Support Kami \/ Join Group Telegram<\/p>",
+                "align_mobile": "center",
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": "16",
+                  "sizes": []
+                },
+                "animation_duration": "fast",
+                "_margin_mobile": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "text_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "18",
+                  "sizes": []
+                },
+                "align": "center",
+                "_margin": {
+                  "unit": "%",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "-2",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "_padding": {
+                  "unit": "em",
+                  "top": "",
+                  "right": "",
+                  "bottom": "",
+                  "left": "",
+                  "isLinked": "1"
+                },
+                "_padding_mobile": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "text-editor",
+              "elType": "widget"
+            },
+            {
+              "id": "753f5aee",
+              "settings": {
+                "structure": "22",
+                "margin": {
+                  "unit": "px",
+                  "top": "60",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "padding": {
+                  "unit": "em",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": "1"
+                },
+                "background_background": "classic",
+                "background_color": "#ffffff",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": "1"
+                },
+                "margin_mobile": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "padding_mobile": {
+                  "unit": "em",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [
+                {
+                  "id": "1e8bc4ab",
+                  "settings": { "_column_size": "66", "_inline_size": "" },
+                  "elements": [
+                    {
+                      "id": "3381c735",
+                      "settings": {
+                        "title_text": "WA Support",
+                        "description_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc, nisl sit ac Lorem ipsum dolor sit ",
+                        "title_size": "p",
+                        "text_align": "left",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "title_color": "#3b2e40",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "22",
+                          "sizes": []
+                        },
+                        "title_typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_color": "rgba(59,46,64,0.47)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "_background_color": "#FFFFFF",
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "700",
+                        "title_typography_font_family": "Montserrat",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "22",
+                          "sizes": []
+                        },
+                        "text_align_mobile": "center",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": "1"
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "image": {
+                          "id": "139",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/wa.png"
+                        },
+                        "position": "left"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "5965e038",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "padding_mobile": {
+                      "unit": "em",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "7c70dc6f",
+                      "settings": {
+                        "text": "Hubungi Kami",
+                        "align_mobile": "justify",
+                        "size": "md",
+                        "typography_typography": "custom",
+                        "typography_font_weight": "700",
+                        "button_text_color": "#242847",
+                        "hover_animation": "grow",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "animation_duration": "fast",
+                        "fb_value": "0",
+                        "background_color": "#80e3f6",
+                        "typography_font_family": "Nunito Sans",
+                        "button_background_hover_color": "#80e3f6",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "align": "right",
+                        "icon": "fa fa-whatsapp",
+                        "icon_indent": { "unit": "px", "size": "15" }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "49ee8fb7",
+              "settings": {
+                "structure": "22",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "padding": {
+                  "unit": "em",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": "1"
+                },
+                "background_background": "classic",
+                "background_color": "#ffffff",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": "1"
+                },
+                "padding_mobile": {
+                  "unit": "em",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [
+                {
+                  "id": "237ddc49",
+                  "settings": { "_column_size": "66", "_inline_size": "" },
+                  "elements": [
+                    {
+                      "id": "7f0b3920",
+                      "settings": {
+                        "title_text": "Telegram Group",
+                        "description_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc, nisl sit ac Lorem ipsum dolor sit ",
+                        "title_size": "p",
+                        "text_align": "left",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "title_color": "#3b2e40",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "22",
+                          "sizes": []
+                        },
+                        "title_typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_color": "rgba(59,46,64,0.47)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "description_typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "_background_color": "#FFFFFF",
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "100",
+                          "sizes": []
+                        },
+                        "title_typography_font_weight": "700",
+                        "title_typography_font_family": "Montserrat",
+                        "image_space": {
+                          "unit": "px",
+                          "size": "22",
+                          "sizes": []
+                        },
+                        "text_align_mobile": "center",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": "1"
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "image_size": {
+                          "unit": "%",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "image": {
+                          "id": "140",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/tele.png"
+                        },
+                        "position": "left"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "4a877ef4",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "padding_mobile": {
+                      "unit": "em",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "74d923ab",
+                      "settings": {
+                        "text": "Gabung Group",
+                        "align_mobile": "justify",
+                        "size": "md",
+                        "typography_typography": "custom",
+                        "typography_font_weight": "700",
+                        "button_text_color": "#242847",
+                        "hover_animation": "grow",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "animation_duration": "fast",
+                        "fb_value": "0",
+                        "background_color": "#80e3f6",
+                        "typography_font_family": "Nunito Sans",
+                        "button_background_hover_color": "#80e3f6",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "align": "right",
+                        "icon": "fa fa-telegram",
+                        "icon_indent": { "unit": "px", "size": "15" }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "3ec32e86",
+      "settings": {
+        "gap": "wide",
+        "padding": {
+          "unit": "px",
+          "top": "30",
+          "right": "0",
+          "bottom": "20",
+          "left": "0",
+          "isLinked": ""
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "0",
+          "bottom": "20",
+          "left": "0",
+          "isLinked": ""
+        },
+        "_title": "Footer",
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "69edcffc",
+          "settings": {
+            "_column_size": "100",
+            "_inline_size": "",
+            "background_color": "#FFF7F5",
+            "padding": {
+              "unit": "em",
+              "top": "",
+              "right": "",
+              "bottom": "",
+              "left": "",
+              "isLinked": "1"
+            },
+            "padding_mobile": {
+              "unit": "em",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": "1"
+            },
+            "background_image": {
+              "id": "21",
+              "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/placeholder.png"
+            }
+          },
+          "elements": [
+            {
+              "id": "29beb16d",
+              "settings": {
+                "structure": "32",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "content_position": "middle"
+              },
+              "elements": [
+                {
+                  "id": "6d2a9fac",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "",
+                    "margin_mobile": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "30",
+                      "left": "0",
+                      "isLinked": ""
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "2a55db8b",
+                      "settings": {
+                        "title": "Disclaimer",
+                        "header_size": "h3",
+                        "align_mobile": "center",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "15",
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5",
+                          "sizes": []
+                        },
+                        "typography_line_height_mobile": {
+                          "unit": "em",
+                          "size": "1.3",
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": "0.2",
+                          "sizes": []
+                        },
+                        "animation_duration": "fast",
+                        "title_color": "#242847",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "700",
+                        "align": "left",
+                        "_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "645c78df",
+                      "settings": {
+                        "editor": "<p><!--(figmeta)eyJmaWxlS2V5IjoidktiaUFEQnpjT3J5MEJ0aTlOWmVoRSIsInBhc3RlSUQiOi0xLCJkYXRhVHlwZSI6InNjZW5lIn0K(\/figmeta)--><!--(figma)ZmlnLWtpd2kCAAAAPx4AALV7+Z8jyVVnREqqo6unp+fwiTHGGGMMmJ6e8czYGOOsVKqUVZIyJzOl6h6M5SwpqyqnVZJQqqq7xsYYr\/diuTFm1yxe42XBGNbc5xpzLLvsYczlNcvCgjHmPj58+Av4fiPyUleb35jPZyree\/HyxYsX7714EaF+SzdO0+goDs\/nsRD37bpObxiEph8K\/Ndzm\/bQapu9HTsAKvuB7VdwQ3HbvSbgWuDs9MwOoHoQ3uzYABoKGAY2Za0pXiV5GOw53tC3O67JL9d7bui0bg6DttvvNId9b8c3m\/x+IwOHTbdHfDPHfbvl20EbpEuBZffsIchee\/hU3\/ZvgrhVJfq21yHxsnknSaHyDcCCBGmORpg6SL5tNoduT7EJhez7TsgRZW82jr3jKI3BZqErtKkxmLruQIFyP5mOk+mRfzohT8\/tPW37LjqE21T9lKBt+wA6bZBE07X6XbtHq0jL7A3MAJCx47t9D0Ct5Ztd8tW3Xbdjm72h69m+GTpuD8TGwLZC1we0RluiXe84SuyG3ek4XkBw0wcTFkmtwiXf3ul3TH\/ouZ2bO0rIFobqNe0mjFPyXQ7tG1TpvqDjWCRcCW52t12u6P1OD4P1FPXq9iSejruYlRAPeWYQDMM2xO1wNeAvflf5gGya\/p7NsYxuvxM6eg1qVBWabPd9dtUtt+MWWKPj7LRD9c1aAFsrSE0OXzTd5o4NfEN\/kqObWAW\/Y1L2pcBthUMlA9hW2\/SbBXa56bRatm\/rGdxn37A6\/UDb80q7T9r9gRn2CyNfVaMAeKDT7zo9N3BCDvGgFyXTpV7M9cDtOFxgATdrOlhNjEZVQZEFia2yB1YXIEkwN1cDtFpBA1PXVVFUd7qmmlkDHrbrAFhzThCdwSiaxNroCC\/fDi1l75bD6cmW01GDhI5ayZp9eBiPMkXrTq+HoA3aZtPdR6do+q5XorLlwj+wgL3mcLvTp17GtmntrZJqYXxnaakwWHN9Z8fRkS76HlwTrey4+wqACqHWIYAjdIaW6dG56yU2bLm+pUKnQaHNeDRbRMtkNsU3eYBgZCwrzAlYYrrOnl06mdE7PTmIF\/1pskzxjW9yGsJzbtidAICERgh\/2sWwZtN0uagsGhYTdMF+pa7smswHBsbITFoLLFNNoN6CxOZQf9HIEMW9FiwXs1uxOUmOpvigECYQJY5KXNLthxloaGYrmkNKPj9MRa22DJ7qmz5Jhun77r5yIU6iplH7qb7TQc7xlbXrWtTuLOGwXWQoNeq2PbDZLXOpxvZsNomjqTuPc8vW+z3t2dARnwUIe8Ay6G+Hvqlg44ZyeLXQambt2SJ5djZdRhN83rFbZKoYDk6gQsvY7QfI3o5a0fLrQbxYJvBZ0lwPXZVPt90wdLuAjO7sNI2t00U6W2BxmnbLRK5Ah7B8N4CLOj5gad+06bNYV2AGNh81lGdiKsgdFnwDeN1T+aKBxnI6gNYGCIHZopssFpRe+BbiT62vVADCEWnC7u2EXHyjGaXHOsoMC8kUJFG6hlSRqD2p7vV2QBK7ns1WBgM2htdsoanZd+azxfJu76tZLkwApXMXEzlh32mq8WVOaNu5eTvR+ex0ubNIxlpIXTtkxZylgob2z1r5jRctl\/Fiii5wOZ7yLSQslbikWqzT5cyP0+RZiC5MpNRRlin0kAUEhz6fxEGcTQoG9wM3SwehbXJdpQWf0CuMfRq7cs9i+qyFdtdzfVPt0XBmLQZWWsaFiS5kVYAyz4kYOhrd0utTKNtGPnoaZlMaSGwHoQPzAtbcyhvBfsFs2laayZqdQolFxtv4jLyFpWtmP+Qmj1ng893TdJkcngP9jF96pmUPEai6yKipzwJldUOlFhBRVATO0\/YwdIdZWodppnBiRLC2TpE\/4Pm2D5sPWZ8Bl31fzXgbiRttzeq4qg6oO5xWVBFx2e0N4dmKTZgtiBmGTtdGvgIuuy4KvKGag6Fh3VHDV21utYDrugO7B9kaGlOFyxq4PEyCToaaTqm60fRNRsYm+vbsm\/lnl4AOXF1mbIWLaJompY4vQB5FtREOkZuQUbM9WTSdAN4xsAHKFqpAtAZKFZSDLd\/tIohViqpVSHmOqldoOhs1KpQiHa15\/aCtaZmw9ZKSy9ooSVrUZkkoJF1idahpmaStkpJLulyStKT7SkIh6YpWFMsAplzY\/SvEXN7VFaoW+cAKrZD6oBopo2ZCH6rScpkPV4la5HOqpELicxGijjVkH7DnYbtHmW\/2ELmqjn6+HaUokvX6buAcYPW3HQsdgoJyRKLUqqAGd0NdKeEL+nbRVSffCqWhv12hrek8VODrwWgxm0yayUJHFeRkbvqPZBFMUUW8\/hYhuWRAxWOE8DJGv33DQ6bUEWxBAvdThcmdPlKZNFIcMjAY4HUhJzNsigpEcTLBxiTrC7Ep5BH+GAf4U4vwp673Lnx8B5g8xx\/DBwncJeE2\/tSO8aeuJAXL2RwfjAiLUMj5TMcUGIxutFwkd4RcO7l2Dbg8ufYIGuPk2nU0tZNHSKyfPEJi4+QREte8aIGs7EzHMb4zjk6TsfArQrfyMgydZ9HkNMY38lSVZM8XRgtW6kUnsZC1w+gkmZyDX6ZM+AAMCFmmo0UyXwKrkXcQLZIIn5yexItk1EqOThcwLVJ8dpoQ8ARHbbjS7TTVqRKwGmb102AejeBnK996qB1crGe2ScnQ3M4K8HsIaHFxOcGqBJTnODcpGLstPEytb\/VrK5qn8K\/yEwSAKsklmmGOGJ6N8piq10AYFhirM8tUGbsBEia7A3CtIt\/L7V5VC9Ub\/qKIwxYMQOkTKCNjcQouBz6tvF+iHlQZthVHS2XgP5EeKnJ0Ceu6p1gyLQzLC0ivURu0SkG0jexsuxY4PRY6667f7KHdMFs++zebPZUNLvX6Xaq0hQOYifYythxO6b6mbq+0dXs\/iny2V01T1X0PWLp90LdU+1Cg8Yf9gToiPoeBifa5wb46\/T\/PCvbZPh+LQ\/oLLKtLvV8Y6G36s9pOQPqLuLGi\/WzX71G\/F9MoaD8HGwyX8iXNUJ0dPrfVMTmPl3Z3fO6QnxfA19C+bA\/bLdrPb6E0Qvvytm6\/oK3HfUWo8S98Srev9HT7RSyO0X5xp7VN\/EtcT7Wv8kPVfqmnv7\/m7fVop0c6SB9or6Olno\/6YYf4Y2iJv9rc9gdoHze3B8SfQEu9nxxoOa8ZQCG0r93u7HN9vgwt+V6Hlnxfbu61OY\/XW7uq6P8Kq6UC4Q2Wp3DT6vvk28ZeS9xCcmPbbGn5dgsHP7QttNfR7qB9FG0bw3I8By3l77b1fDDaDvXptN1d+g3KI1XZ9Bzs5GjdXe+JJ9F6u96TlPPUrveaa2j9Xe\/aY2iDzm6X34Ud1yJ\/H9sK12XQtZs8G++jpR43untd0m\/2OqqyebrX3wvRfiXKEer1RrQB2q8awOBo3+QFIelDtKS\/2d\/ziUe+12Z74Pe3ue6joOuRfxxqPeKwpwrcQywT1+9ogFsDtMcD3Z8M9LyfGewpf7k18EMf7QTtdbQnQYDMK8QULfEZ2kfRztE+hvar0b4a7QLt42hTtE+gXaKlnU7RvgbtWRAgZwtxGy3l3UFLeedoKe9ZtJT3FrSU91a0lPc1aCnvbWgp72vRUt7bZRBcp8Cvk9ZAafgOAhT5zwhQ5jsJUOg\/J0Cp\/4IAxf5LApT7rwhQ8L8mQMlfD0Cp+m8IUPI3EKDkbyRAyd9EgJK\/mQAlfwsBSv5WApT8bQQo+dsJUPK7ACidv4MAJb+bACV\/JwFK\/rcEKPnfEaDk9xCg5O8iQMn\/ngAlfzcBSn4vgEcp+T8QoOT3EaDk7yFAye8nQMn\/kQAlfy8BSv5PBCj5+whQ8vcToOQPAHiMkn+AACV\/kAAl\/yABSv4hApT8nwlQ8ocIUPIPE6DkHyFAyT9KgJJ\/DMCrKfnHCVDyTxCg5J8kQMk\/RYCSf5oAJf8MAUr+WQKU\/HMEKPm\/EKDkDwN4nJJ\/ngAlf4QAJf8CAUr+RQKU\/EsEKPmXCVDyfyVAyb9CgJL\/GwFK\/u8AnqDkXyVAyf+DACX\/TwKU\/L8IUPL\/JkDJHyVAyb9GgJI\/RoCSf50AJf8GgCcp+TcJUPJvEaDk3yZAyR8nQMn\/hwAlf4IAJf8OAUr+vwQo+XcJUPL\/A6BS1O8RoOTfJ0DJ\/58AJf8BAUr+QwKU\/EkClPxHBCj5UwQo+Y8JUPKn5d23BiitltiuxTUh8xLLYE3ZjeZzFjnSOFzMTliWLWf4a2xPZgdCyoPzZZyKmtTXFcKo4fr6mPiUFRnqr3G0jBTvOqqvZIITosWi0Rw\/g3OskBtLjo1yLj2OxrPbKUDjODk6xuH4GOUdCsZxvIySCaB6DJVT1hIoHM9weI5x3QB4bRmfqMsn3bV+lhzgjDcivKHuUPWw2cuDMC790w45QmG0iDC3TbF5sKDMKUYGdkkpI4wHlJ2vCDmiIVA9GzMWkkvW2bWzJE0OUFRJUUeTXX1fFo0UBXcqnpZrkD1ND2eLE\/FGsZ4oo98RGwoIj1EkT6k56vZoChpODg57QLiqCSjrUHViadbFA8Crd71XxaXFDOcMsECTrZQdAC4fKvNZVDZbtWfFfXPOpaV6xFvFlfhk9kxiQYqH+0IYcV3ezwKxC0M24QDCaNyKzwUc5hDUTjKN2zEtA\/EGKc3kKIbcGip4YLqsnIo6kX3N2ECxihskLWxrdByxdI4XKVxMFpj60GlyeCMl7J7FC1xMxWEEYyIFyNpE3Vapy5ABTIxL5gm0SbG9yMbR5Hx+nGJfkWvj4qI4xa4i1\/VnAwwIEmy3QdWK2b1dys3DaDI5wD1LCx2pOJCXjrHKCwi\/tT27gwHeKeVWu0ISRv0AF0HjVNzAWWYxwUTyg0\/tOOdDXdfAy0ympTDW4Y26NB8IeTsZL3kiM9h3E0CNQGHYOjEzHeFgBWz9MFmkSyu3FKbQgHdV8bUdTl8Ya6PZyUkExbKoLY9hA6GtCq0QzIeYqLIjhrooPBqfZQGx1ixsKQxjgYMlpixlKcnQ509lSaN2ppBevLw9W9zKVZjC36MJBhurEXNFLi4vMxauITENSWOmwpcyOD85mE0y8alCMC4SmYZzISkFGDhVMrgCOn8Ls0GAwrC52DwZGoZaKDkHDRUFroYwdyinBPrxYYzjLCZvbB4mk3gPng8vTVWnGtnAkHSkdoRciVMpVfUgKhOfogCR9TyzNiYJksvinDqEs+D0gKfZA7CRIJaS6zWfTbHMeqD10+nhhDexU\/BUJW4kaT\/visfIMJtaayv\/vhulWL3MUKOcqqXK+enBJEmPIYzjUttwFsbRSafUjoMYdw+SPQ\/Bd1Xae1BU0t7hYRovsZq1RTROTpkj62X+a6Ap8t9aOl\/E0Rgc6yEToHJIZ3o4w1IoubtCjk8zL0NIeMhkM3Y047NklF+j5\/cvLNDVPb60cGRSh0hD0XAlw6M78Jr+0M8TIg+5+mPL2h+qTVneNQgimghqPCx25qbQGlN0xrBjcpggNLDa+ErLfC+SPL0PycXLYiykALw7QhN1zBa4BsvvzCThoscglt+c1XBvhHnknPUMLZgbGSHnX+uavb46nKxnCmwjdR0tmJCc8hYXoxSz5iUvnq31fS5v5LInJ3lBgJ5D8SUOX05zmL9xXmQ35\/MYiUPFi3FQkJWU74MpS5KVO04vwl6sbKi4sLDmAGd\/db0hcCmYPdLKYF9dOBhs+WMAxZC9lwTYyuHMqTA20tPDQ1xYwcnVjqhkvkrgcquojRailp4dMTJ63DuxbkBRG9E5PwRXBeaeLplwuUmhH0EJM2IncKe4j5JiHRyt2WIUB+pVDZF2KwV5I9NlsJMJE4bTGvZsO7viMzv75s0AgOyoDYivLMgqS2p4XciIPzIwkE6KoKlNT08ChBtMkwpsHVmIoXpJNTWgYyIpH50iQhcZtj7KLLsxZ+DiCecxsbmDpIQlqWWDyEJUsU15SAJYs9tJ+ZuEDYHwXtk+8OaBTB1SY15ZaZ\/InpBxv+W7e6QY2c8BajaeztXtQB23AbhIA9TInpDWdLpS8io5Vm8FWZaCc1USa56WyQCTY2ZcQswpJSX7BM+B5Y0XvilTdnYLux0fw99gH8jDU2FHXd5gCnhIGe63bYRE2+k0h24LT23sxoUa7tX1ryqkuRgVY0Z4pZwemdMjGArlJ7JbBTUSPL8s\/DwR1gK1XXRQBODb00UCfeQ4SeeT6Fz54BZKa40ql4O23uT0KJlmo80VArvhM13P44Nbelqe6vPjSXQ6HR3f44MTFKwIBIAIArWaAGv8bQn2+Ck6jL9R2yucQLVhdISVfvX8GIWKWBOGAjTx8TlWIL\/afZOoVVDN8MSSrnFJqNypSU9OIzXBBltNek3p4msZqDteizvuW2qjWdeQJn9ZWVJvZKDueB2+LHaVzQLRnV8+QppZArikAE18fcogGaAgRqtJX4G0UBThlwtEd75hDOdDaMDbsBXJ+yqoZjAj9QzKyUHtKyWmu7fLhGdPWdhwcvdfIGpm6wSZBP1X2WpSM1Y5xVpNQA9cpGp2m186qavTFzgfXCFoplY5vKutCcM+dIGomXdQ7lVd+eEqrlnaleLxOTmsuxx4SHS0iObHdBKsxqZ47l0kzbhbUPN7+E3xvLtpmnWPsecwvlRdB8bnr1I0W+ckwSp1EjRgeQGaDNPd3VTl7uxAsileWMU1S2+JWAyxe97C2GD5rCquWdzj4qcOWAyIUBvMC8WL7kXXn3jAMJCJA+pUvEh8dgXVDE9pihXNxYvFiwtEd\/oaVz\/keIn4nBLT3QFVVLLahQLiZeIl9yDrD8KiZ5D\/7OLl4nMvEDVzn3QL2UA8LF6aw7prQLRyNniu+LxVimbbP7j79yUvFS+7m6ZZb5xlY5cGhGE\/\/yJVs99Epp94xFPxNvnyEtPdT4MZltIkMHxBFdcsX8kIyQ5cbxavKDHd\/UZ6dg+BjYPvF+aw7voqNVVm3ndI8coc0X1vilXFnOJCUX5RBuueIbLvGFuZ+pUJPEq8UnzxXSTN+GYd7UFe4\/yQlF+yStJ8EUc2VQJKEYHicfGqVYpmO8AuM9PVR4rrQPmlFVxzjPSxjZPAnau4VqK6f6x2XOwu6+KRDNQdcZlErKwIuX4XSTMecn124tlJvFyc475RPlolaJ4jvUQ5kVyPrZI03zGiP\/tpx+tEUiC68xmFZ\/kDMXyrimuWiSJ50ZgbOFhOqrhmmXJfRNpXx8NZjui+ear2dloHl8\/iq0tU9y8OeUPTRRpuJqlK9kjL6QWiZl4u9ELNWshaUuBCqkA1w5le+G1oqI2afw\/u20pxC1SkOhW+4g3ijiLu4qKHPzPZFueprqKUlmXh9S4pnk1STfX04ZBiIfUtgIoPqifQt47x6nmW93DCPHN\/TZV9oAs47P5vY8RkL5IWqpDZtMOinxPEGF+70gv17yxPI5RLJcfb1V1TxoI5jxYxUwXOqlWur6tyteELiCLkiirLO6os7gJrjJQn8VZRIQcT7PLx+Ol4MUPXO6tdveytV78zj\/GicbEz8y5xiHuoi70tbCBUXRzj8aPSjRSfimdwX1WhFZXsBM8idDtM4cek\/HqJzJcdm1nHIRJ9vJLMcRZVJ9gA2+Gy6PiGsqN0GxWLCM9vlEiAKGaiCYsIzPab5OxMXaFgb9aLqIR8c3bj0Yxhejy\/Y2Ss6rdI3gChiMSmO5t34kOsXlkdIJa+dYXBZza9i+PbSo7t2XI5O7mHlG+\/m+degt5VMpU9CWsMvF1jMoyn77ibJ8TWs8ryblqLIYYZpvBFZJwIOwHj6zul9m34r75MQfzCdsrz3y2R4MGarYq6zHiPxONRSQuxALjZeE+F1CwvOb5LxlHxO5cOrh1gZxxXyh+c9PCmNFJKByez2ZJ3N\/jsfTKZHsOteHs7CXQuxnK9NycHKmGWHe\/PO0LEWEn+\/pxsq\/RSdnyg6FBbV9nxA3kH942S\/MGcXNGnxV+YUA30\/6xM0qILNv1u4Lozp3yPTAkpO\/yUxCOZQlf97hfkaX4tBTNUk9L3ygn2RNgoi8E3400NX8KSrj7xDnANAQfP0tIPZksacIzKcv6cxC5b6SoT5c9IvK4l6WqO\/JCMld1oVDPFBQAB0H8YnMHsEGUQtMpEgfwjIPdm0\/58jC07E\/GjmZpwOfjHSHGjV3gI+FFJw26AKfy4xBUHHPE4mYyhVjM5Q2rgddRPVJzLQ8KLF2d4E6BcDPGTFDTFKqJTmbcFA5ck\/hBwS\/w0\/V9ni+wi7H0Sk06VkOLw\/GEJE6nMAbXwbQh20cbLXzl8mJzEKCvgox+ucnYjIPhfRdTPSyB5TyUYPiLHMTasqcJxesGCoUjBB79YuUDStRtquV+S9\/S57YITfvfLMsrO7h+ReFiEtVa3ro6qgQaZYzTw5DjFTLFtAFWT+6DE6+PsTCmSp2XV8X6JbS\/r4Cl8CcE5A5bqV\/O+Uh2nnDOefvFyeYHDLG\/RPiDxoqm2hEy3LTxsLuFefSxuZ0Xrdbx06oM\/Z4Qpy4\/iee8IyW7sTt2wpX+7k4q5\/LWCfni40vGxygIGx7PTyTg4wV5iqtcmuumvy5T1hK4uXo\/XUoWWp4qsbMIa\/qbugnKqXi87fkt37KsHj6b4bY3qUhv4x5U5kFTUvY2PN9a5jjWsLu8RPpHjKt\/8Dhw4y8Zk38K7a5Ja16Hp7+Z88XiQGWgLb7DaQFyo4rrkV6T8PYiB+nDLRXA6ZyhnWYqZyeR2ycTL+uH3tbpZlYV45KSaeMEtBKSZhM8g4A9k8SAEU+Ch91Z8Hi6SoyME8G9I8UnoHzDyd+AJc\/D\/URmQFcdJ4TbyU\/Jshgi1zzB77xjPlLTPH8NbcDXZ\/wwJ8tNaf2+BFV2cF\/r\/yQpZLa+DZ9EUFeOf6q5sxpWu14s\/y7qYh7JPoTZ\/XfjnuidbdV+t7ab4ixWq3stB\/ktJV2e1xrJ6O8YEkHyQMjFRvPn8lf5KjaKGD+LJIUrbv85qkg5MmSI1yL8pL\/ErpsJNvr7cimknRI8wdEcqPopHpiRVQ6l8VC++txWvsZaUckKQkeNkhbSSzHDnV3RUclltdX3r91iyRhl0ZdZcK3QxlUhh6LspxVYUd5V4DcGK+sIoKVUtVqqLeslTDljR4p6hz1vwbKtQYlq8ac4pevPYYOhO7pkHNy\/m00vlgBf2qi2tbwtByn5cvV3OjNjUu5Jo7Nk3t13T52Wy6Pf2eu4+Lm\/5K1rc2qp3Enlj272BVw4bsOEFj6GpBftOaLWHnvotYn2vXBqD96l888ZNu4RVFTUb62NY3DaU1kFrGPqBVxXkWAJjkMS3GfBwtFE0PYtSFh+oVJHI8Tgq5Bx79QQzPAMfpmYovBlz6rx5q+mPdrS0uvqHLRSl\/23LK4TU\/UpoZzZSJoRBjQoZAaGXgU\/RN+6WaE2S0S2Bx7wxtgg8AMNP+b22dbFE0phi9uDP9npsDbpeMkJtDOwWenWFrM00lI0gj2fLdD5bZqiR3o7mGVy7+2OVcY3GTGMZ1z8mYJ6HgVOGV9ZXzz7bxo34HPclS2eM84towNYp4gv7OxMpFuwAcRbgyBjzShzDZaOnSMYS08u9sCy2hdFy\/f3MuXwbj1ABvUjiENOJz7Ca+PpA5SQcJjDC2gzhogb7JB65pvHtAjEu6NikjjVA+WxAwVyStK05nWkvvn3XFDCpcaHcpxCLqwp4vKKHd\/M3kg4expTa5rbra1BabrfrhBoxVj\/di88PeRfBRwMl5U8xAdj8CArwWGUskSDSZXQyB5K9oWT7CT45WJ1Vblgeqe7A2YxU8ReuhMcKPbYufeEHOGkvc6NqhcSnIeciOYAdcM77c1hUC82USLF7yFpVybrycBRHZaw0+sguWo4wHlz5VX2WwnQGn9IQeBwZZafjOnLfUaxzW4Phq8L847D\/iYrST+ChIs1jDzvVxuwAA51BLbEuN8cxs0dPy7yE1cOCqlhMUaXILT2NPP5S1CYSGX41WlLUG\/I+DLWAtlviirJLzpP5C5zn\/hW6d4+Iwee+uLrMWXLxTUYjguCBObByYVLsrfLBAAqjDMH9+1OnMS7g+DiHHQGz62WZAgdn1HBYZxK0fdNuvIwgIxKGPMCjIeqoeMI6kx4Ae3dhfNhUGA9TQ\/ijrC6HARUUUJuWElFfyzptkON\/K2VDyRZnci1FQRBNMiuvRyMUEqmoi42UB4EgVte06NnM8ZDDPiku5biFug0Lo8ivFVtzWJJba0NcVmCm+YA\/kgKKoo4hA4FX9MBedD6ZRWMQ7k9X7JVA0b+T8mplIoVp\/h5POIeQNEBJiKljvg8q6U7q0cDRZHLuni7TZBzb09EEHoKdUAWpFA8pRg8mRLLzxcP\/ALYaAADVWWl4FdWy3d3pHAhDmAkzh0ngMomKgpzuA4IiihqEK6KgxBAgV+Yk4lUSmTIAIuKAAgJRREAZVAQREgRlRlCQJyIiOCDihIAzom+t6j6H8t37veF778e7fl+sRVbv2rVrV9WuvWNZtkkwToJljG0cK7H7qPScERkjs03IKvuAMSbJVDZVjbGMfGcaGcdOTE0bmhFuf+GLChT4T0QliwOqEV+S99bu3bEf\/mIcFH1sOdRkQVPFxF6jxmaMCGeOzsoZER48avioseGszOxw2oiM7Nbh9FEjszLSszOyc8aG0wZnjs7MSs8cOTScMTwzu234xowxORmtw1kZg8OjM4YPh8EZWfhNeHBmejZ0ZeS0DmdnjkzPHJwzMjs8Omf4PZkj06Acn\/MnbXjmmJy0EVAzamR41ODMUeHhaek5WeFhaXdlZqdxBP6dMTYNQCvPGJqRlZ2WBRMy6KIcKEgdm5GdiQlzsgMVsBaWhkcPSwMzNi08YtTw4ZlZbeGsMqZs3tw5c5JM+aLU+7vkGzPB99vUQ3dMF9c9uD\/\/yoomWfxXYzJ+UdOkmNoTAeqQrmvqmfp2A9PQhOG8xglNTDNzkWUZm6T+SeD\/sJWWaW5aTAG2WvYZlTM2PSPcJ21kFkweZW7OGJozPG2s8X\/PX+O3bWK\/\/YvV619pX8r9L\/YlbJzYbiQmWJPMl20mV7Bvt4vM8x0TMv9+8iKH\/iszyZhjiSY0wFhTJvzqTglNXIEvSmolkFRfDAitRJ7kd\/nrwfwpm26xC03RkwnQrD9ZaYW+tEzoJPctNhvSj7uNCXKvmf61sSx7sulQSTNWKK\/sxBpIQTA\/zNGMHcr9uU+6sRLAdPhOMwmh3JEnzhlk25QJc6\/QjBPKe3nsUmMlgln\/tGYSQ+PbvjzfWCEwczdoJhTKbdG+rLHKkPlQM2VCeT+2qGessnZ+lz1VNFM2lHtr8gpjJYGZ31ozSaG81oU1aVt+lxE3aaZc3Lb8LrlTNFM+sK0cmBGzNFMhlFf11k70G+ZZp5mKgd\/Kg7nhsGaSQ7nrGyQGY77STKVgjG0XFF9URjOVA18ngvGqaqZKYFsFMGtraaZqKK\/WoWRjVQTzXEvNVAuN\/2DvT8ZKBlPQXjPVQ7kr693mz3NLRDM1gnkqgdl7lWZqhvI2ZlejRwuKQ301kxJ4NAHMQyM1UyuIEFrwe65magcWVAbjTdVMndD4dWfP+7ZdPkszdQPbqoBZ+YRm6oXy3tjViL6G1cs0Uz\/wdVUwF23QTINQ3uDKtRhV8NtbmmkYRBXXk\/yBZsLBeqqB+fakZhqFcpef3u+vtOBnzTQOVppgF6ZOtjTTJNCWDKZzkmaaBmOSwExP1kyzIK5tMNEUzVwUj53C1N31NNM88FslMGXCmmkR7Gl1MItaaKZlkHMVwUxur5m\/BFFVBkxWB820UmP6eJppHYwpC6bbn6KqTeDramB+ulYzbQOPUlu3VM20C7RVBXPpnyLx4mBPa4A5O0Az7UN511Wwfe8kZGjmksA7NcFEh2nm0lDe7G7lmduFqfNGa+ayILdp26pszXQIbOOeLrxXM5cHe5oCJpqnmSviEY84mKSZjoFttcCMy9dMp1Dela9c60fVhpmauTKIqtpgXnhCM51D6A5q+1E1rlgzkSCqqK3VMs24gbbKYOq+pBlPWZ2yRjPRwOoKYPqs00yXoFZxnt2bNNM1mIeRuGGHZq4KoorzzNunmW7BPHXAHDygme6hvAa3NfXneeKIZq4O5uGeFh7XzDXBnpKZd1IzPQKG2lZ9o5lrA22MxIU\/aKZnEImMgzt\/18x1QRwk2EVL3\/5TPbg+0FYWzPZEzfQKsqQ2mEZJmrkhvqdFSwsraubG+J4WLf24imZuCuZJBHOohmZSA4+WAzMuRTO9gxOwIpiB9TRzcxDx1cD8tYFm+gQZnAzmXCPN9A18QKsXNdXMXwOrHTDnW2jmluCUodUL22mmX2B1TTBue83cGmQw57m7g2b6B\/NUBrO1k2Zui8d10dI3O2vm9mCeuuhQ\/B4txgwI5UWOVqJ3wEzUzMDAO1XB3Pe0Zu4IIqQamROauTPwW0V0Dt9U1sygQFt1MCvCmkkLsoSdUJvumrkrWGlVMOeHaCY9sCCZzFTNDA72hz3S\/IWayQh8UAfMjOWaGRLkHC2ov08zQwML2CN9c1Yzw4LMqodTs4GtmcxQbpcOH9EHOIOraOZvgQ94on9bSzN3B+upD2bkXzQzPJT3UdMQT030B1dqZkT81Cwo\/vxqzYwMVsqO645emhkVr2IFxTcO1MzoILOqg2k7QjNjgv3hPN\/maWasmmdIvmay1Dy3zNZMtprn8uc0k6Pm+fFVzdwTzMPObuRGzYwLuoDyYJ57WzP3BvvDXdh7UDN\/D3ahNpiVRzVzXyhWkQqKrzmtmfuDOKiPmtjP0sz4YH8cMIVJmskNsp6n5u6amsmL52lh6vY6mnkgWClPzYQGmplgBcemBapHC01NBBV0iugdLtbUJFASWJxqdSdNTbaCuRqAOhXR1BSMyh7Wm5tUmHp\/D03lg5JdYv9we6qmCqBQHEsLr++rqUKMEgtpxk8DNFWEUWKGAXXpIE1NtYI7H71+YqimpkGhuJ3NV8poTU3HKKlB7BXSx2nqQYySbWQzlzJBUzMwSs4pWri7QFMPxSxsCKrMNE3NhMLZ3a73LUx\/TFMPgxILw6AefUpTs0DFfZi1WFOPYC7xIQ\/f9GWaehQWSmXjXJNXauoxKJS5GACr12rqcVASAFSY9bqmZscUcsmHt2jqCZghS2Z\/krJDU09CoRRLNhud92lqDhRKztHCm\/5NU3MxSizkfj1wRFPzMEr2iz1K1meaegqUFAteGdK\/1tR8UFL9OFfhaU0tiM3FJb\/6i6YWYlR8yQ3\/0FTxhSUXLW3zpxR\/GgplyexHZiRq6hkoFAvLg8pP0tQiUOINUjPLa+rZGEWFcypqajEoUVgV1KwqmnoOZgRbWbT0dA1NLcEoWRcVzvrTybIUlChkaza1nqaWgZKYZ2\/2aUNNPY+5glJYtLRnU029AEqSiHMtaqGp5VAoc9XEcem\/88SolRgl\/UwNUFt\/1tQqUHLB4WFRtYKmXowp5E33TF1NvQRKjOe19baWmnoZlHiDp+ncSzW1GnNJbFDhr9009QpGiUKeP3f11tSaWGzUBPVBP02thUJZF0+gR4Zp6lUoDHa5oHj9aE2tAyXr4ovE3Amaeg0K5djgqMbzNLU+Nor9g\/2CpjZgVBAbBcWTSjRVglHiDZ5qjbdrqhSjZCtpxrT3NbURlJiRAqrqWU29Dm8Ex1dBcblzmtoEShzFurHZaGozFEoSMZePJ2nqDVgoucwK0LOSpt4EJUtmLlspmtoCStbFKppZT1NbYYZUUR4B\/cOa2gYzgiUXplZsqantoGTJLA69L9fUDiiUdTUCNaOTpnZiVM2VPXwLd\/4ponbFLKTC9j01tTum0IAa0UtTb2FU\/NRr1FdTezCXRC+raO8BmtqLUVJFueT56Zp6G6NkyTz1eg\/X1DsYFcR8YWpilqb2xSysC6rrPZraD4VyZ+BciXmaeheUzMVdfq1AUwcwl+wyX1+uflBT\/4ZR8QOx2eOaeg9myFbS+BpzNHUQCuPG71yoqfcxSoxnHCYu0tQhzCVx2BhUy+Wa+gCUGE\/PH3lFU4dBiedtUBVLNfUhzJB1MXrHvKGpI6Di0dtyl6Y+AiWxQYWz3tbUUVCikGasOaCpYzEzuOTjH2rq49iSm4BqdExTn2DU78vG+I3Ziq809Skoacx4mvf\/XlOfwQwpX6RG\/Kyp4zGK+zXxN019DjOC\/Spa2tFo6gRGyX6lgHokQVNfYFRQUoqWPpyoqZOguK6ySUmW5f9F5h\/\/UoM\/82za1TWhulO226AGmaObv1T7lyujh1s\/5ez7Mt0xicUhY1qbtvYD1gTLmmiZSZaZbJkplsm3TIFlCi1TZJmplnnCMouRkbsss9uy91hmr2VMqGlXXDzavOzCGGN\/ce6kB+mDrGGzXLu4TrsLYMGp5lGbH8cBvjXmiGWsCX+LuB\/sHec5BH0\/Xex+triu99y87iVTNk0T6dRYuV3Aq2fPe\/yAUkYQ\/GXA2x4\/+PCX3z2OoHSogoAq+QElRxgLQeKPJciNrvGqTe7i\/djiQxlL6Tz8xhoBT47cLx9QyggCjuIHVw3KcDmC0qEKApKxH44wK7G8BaeWyFptrNz3EMG4jQs95871Pb071+\/0Rpy43yuqech7\/vQjIp267eYL+PydZ7zeMw56Fe0XvO\/PH\/Dsyy5d7TU9\/Ivn8DeLR5\/3fu6zSBaa8+iTIp0\/DtwrYPfTV2PYV175g028Zdt2e\/ZTW8I+QPfi\/XHgZw92LHHjAIYZMwu9RsxVsh1fnFvm5jxaS7yfcughkc77i14UMLvbbq9\/p8siT2055sHhrl3w1T54usR1vh3\/unfsphluw\/wXvLrtBrpv\/\/SoSAf3NAHN25eFG39w0d14Q4cM8ew3f\/hCgMPwafziWO9c3pdex6kTRY5xp3kOQdawfd53S7bJAu1WhSKdpOX1BNDeYzftEckFGKtZyPJotYM+xGsW2ow9vs5r+\/IRr3n7IpFOcZ1VAnY\/vRWzbRbJEXZsqHkdLon5B45SW9i\/0yueU9u5xTuzfw9+O8F7feEHCJZHRDoIcQGcliZTpld+kpo342vo4O5A+kCUYdIolVW0y0c59u6S6iKd+rc1FbB0W6solVGKMgKoMNjdLhcAqoLnENRtd8T75L7LonTPtR\/XEeks3VZeAJOnYT4j5FNJImfunENev+RvvNcabBWHZnReKNLhPhCkHLrR6z79a4xo4ocjY0rAfxJTlmmnygRrAaQP4EW\/FsQBGGMWw+V9P20Gn1zmOu\/81Mcrza4WaRaaKEHHZVM6acffEbB5lxW9v\/pKl5K74BAwDlb1+FisXtXjaZHOY7WmCEg7nuoV1zkly2CiyzIE\/PNlFHzVeyNAcy8O8FNqx0xkfDRHVB9xhWty+DXPKarZ34scfRsxNRGpcdhrVThbpMMAI0iv\/L63ZsdakWI1wWsNEmX4e\/dmumnHHxaJ4jJBwPfn+yL+Z9FXMpnZCTddNeh4ZFWPNNdJnfGEO7vb9EjLAZXEK4xLSgf1UsBHTbdh2EDUqG0I\/7Ksf9sk47p0WOBdV2ESgi3bazlgpse891bUmytVjOWF8vI71nNECFm9B1WpMUZ9BMemiXS+W1IggEWI4fDevcu8Fu13ePazo0vx9See82ve816lNmdkAm7BtK6DRDrv3XvSJcDq3Gldj4n8uvc6zyFIvOUhb1TVBITufaiTPWVCh97a81YvpO1875mrLxfJjxyCreEXUQNmiBruASWI+gJ+6fMpzpZ5\/MBFcLh2zHtmE+r03DlzXOpDGsxx6Skc1i49h8ouHoRJjwnInLUCRaYk8ty8LdjLea5NVwpgMUcAG5tZAukDCaSBM9+4AG68q7Jfwi8puxx2zvHOLxsDN+SJdJ4d7QrYvKuRd+UrO0R2nNrVswlEB02MAxptVmEFsQTCFJNkdmfBqRMCVs+vFMWx4VJycxyCL84lRfkBAirKIKOUJIwDjET+MlMRWv453qqwZtTmfhA4G3q+JeCyS89KOaEU\/QRv\/tDC4wccyxGUooPAPAqDmVxcIOxcApcfiexvfFhc3i+5jXjamfR4NwHIPFaBEuwLNnvyBhw1vb3MWSP8EwU7xGEivx0fFQkTLhWA1fCsEIld85MUPosCLKHzfEA7zGGkFKqCy3qCqN6GpDsQyY12EBvuXD9VpHPjXX7lmfC33yQjKTkbMuc3Lk5y4d0bnvG2X\/8qiNWejfmlR3FW1LvNe+H0fu\/mdQ1QXo+K\/Hb8H55DkHIoOcra9HXvWlGGPqXTL3mFAMZYpTZV5Rh4aWzZqP3lRaexDGwCy\/bAmY2jz1y9FidHKxlK6TBPCWhjeuVaIh\/55jfPIWAr8OTIqt41a1dLQRw65DnPZgKD9BymIPwM5h3v\/UWjRV5StrUnVRdOcVm7mh7+u\/RAlA7PBoINPSugpdrEJHap347508zHjiNI3NoOjB63saFHUOXWTkiduiInPd4k6hDwVOMHX17UPsoRlHBuiYBeV0x1+QGljCCgCn5AlRxB6ccXItg\/riF9IIlDKg7AGHMY5iGjXZ4BDgFiDdUyJFtNH1CiFS0UQE9BbqDb8HFnm2UUe++iI5iNXMgVz7C4sLZSOmw+CLZffwU2bq1I9lY2QevC9zz75nULLgCxjlQcZHRuGLVZuATseestfwWYPrLo6h99IMMB3DjgesxqLI5JdeUrRZ59Zv8NaDk3eA7SAxZ9LPUVJTTKtojpbLPhIpCSR4btKr9kQ8eh9u2DN\/jKYlqNNXTI576T71yfhJMYYPOup\/2q8kufdB\/gt\/KfLRGB\/+zUGSlSzqWICojpMc\/DaG7u\/dXbbsQBlwL\/lt9IL6KAl1LC3xFxK0q\/uzV8MWrPSfexWo5I2UMCfIUULRGJFbvoBqcjYOZFUIldBPl6NqGUDs9fgl5XJIlkLMMOgzpXgYdnKVLXRVkoRcPvop6W2jHzzHHYilKEKrPEY02SmWkSgqSk+\/TlIh2v3EEBX\/f+mbUogolQhpe59uV3\/OrhH55z8ZHPkOYv44zaI+nEs4bS2d\/4dgFj3HJSWX251HMIWHgyOt8phWL1\/FUisczdAties3I0fvEMdgqV46pBiSgW2N01O37ErjaK0iwWCnbDlGheLxHAhfCYoOTK5KAE8LcOOyruESANLMsbLX\/km\/HS\/LJZo8StZJ2AhFbbpRumJGkTQIWRcgbpA+yn5xDgUPBY39giXDVosUgHWyPghdM3\/8\/bUW4UOhyc7sEVBw2S+8l91WVfNvR8UCRuIcsE0FbICO1AlXSRGbs8uMt1mACIb\/fB4UtgWYYbOTpTJMLOP4hYOmI\/MhkB75M1VvaQbpMdHiX2\/FkBdCEiDKH3JkZt82z2hMw6h16iO9DeyMpjbZQcGwRcCHt4Sk4mPTSjlP9AC9nFLX9wkYv7BVeDe3SuSOfHFk8JYDXHBxGujr2mzdNBAJXCawb9wJkLQE5NHmhxMHRIKIrE3+kduAHtHg+V\/p2+957aUizmxTpvB0VFAC1CARNJE\/Ha06oMtuxezyGgm75bcg1OhsNMcpE4MhYKaPTiy7jUHIAft6Mt2uzJ\/Cz6OPJXy57w4kLrWc8o5VAhoG5mOyUnM\/MTjbV6\/ikGdymaolMs+qVkYVwJMkCWTP\/BTVs2pFe+FZuTUNIw\/26RCLhiAbi5bRbA7UNii4ThpQ7BNWvPltIj0LeRnqB0UDUEcFJkvkhaYayve3d0d96zsRSHcEcXzcdGWoyI2shnAkrJbIIRJ855ZSbWEIl\/lzoEsDzSZ91HuF7nuIwsShuLF4DrQDMBWcOqoCIvEfng8BMueoIqCKtKeJhoKD84anFJaufhxOuB2GjisYazk6YVlPIMQMCHCvbzlMxRXH4OyYWBfRKrAVyHg+59z0ZHfQFIWvJuRoDrz5Nw3G84+qdLgHAWynjE4P7nJi3\/UCQPXbh8Ipq2IoTQJnTzaSAsiRlcsC30Q1d5aEn2smOAix532XFTwjuuQ4AckFMBXSWK7DcuOvGITYBtizil2Y+i9+uLQt2RspSSe2IsGsbLlcMpCNjk8IynFMMIpmzahdjsCr8ck6VQOvsazxPAAOYHlDKCgCpeXzhXVHIEpRmnmnq21JA+QJPm99Jx0AX9h81DPw5wvHlCxQG7Int89W8vAFRuv9WPA8xgzChjvdYgH87q5eJQzOexGaGzWCtAY0dRPFhtCVBzsO\/8IILgwwgC1DKXH\/AY5AhKECVyLlIlP6DkCLMBRTk2OR4QW\/oLJeBphmrcUgojw5BnFuMTR3KUvaUPuk8fjvvBu56NNPIHn9lf0W9CCGR19FscsD1HveC1JVd08shjJKLSuzZ\/IYBPfjh1PZxK7f3BNDMOoN9\/rkCFkDrGUvHPSy0aDgF8PER0RVgrUWxcqV4oHaUCcK3ZCM1nLgDaZDOTBPA+xRPBZgkgcO4ueQVX93+BUrtZ7zGjEdIHCAPP5hMhAd4+jwhYcKpMlNlByVcpXBLLRG8fXDfK2xV3gCMo4ab\/uCVyZ0V588N+zQ5EO29FBA4fJghw+ZcbF6XoJ+CDRa8rdspYjqAUHQSmDx9cMnzD+UQL6QPJp45TrWgciD1weyQOhOLwOMBow4d2i3dWQGOzJYA08hwqG86XVAE33vUwGo9+Hq87eARvhno3USr3NWuzYPJUF6E\/SoDDYkwmcvQm+ZKFiENtdDN+N4RAjAiIzWy2Ioh5n2bcOgTIMag+KynPCwMlXq\/yBbBsI8ojVW59TW7h6F\/X++DVs6WiEEfjsQuAtyXUi2Nyu2Ezw8DkJYNSOiYCBhYqsMQVTzA46bjLsMMVtzb2ai\/Li3RKEx+fLNJB1RbABoZ7RynNI0cUfDVLjMKPSK4Nf0i5JVmC0iFg5POHvuNYVmFk\/1qe2S66qwXU5vIqx1zlplE6ePYTQBX8gJI65e8Z7MqxpBKHd20C\/AEvysduSnkdIUDbHuUH6AGiHEHpsLEnYL\/9a145kTKCgCr4AVVyBKU\/GyqUi1O3vwAopg64txwSEWMJOBM\/4H2AIyjRd34mAI2pmEIpIwiogh9QJUdQ\/uk8YlZA+kAOHfjsAgBDqpJfhAkkE0jFARtdUO0uAKE4RRxgtF9ikYHyD7kxQhrckhvQCS7umY0EOAxUnAn\/vcdivnn9w2NxrIzy2BPAS8bW8HeSSIw03CSaQ5XDV6Pmfv9Ly+IAhqH+kEMh8x+b+KSLq1+\/\/+sXYT6N8\/znHJyMf6KzkBESr0wNhEwO2hYP9nYvQb6KdF4a+4UABC3CMofBG+UIlMjkf7JJfPZCQ38WDeCnaKPekUigMko0gaMF8HGIH1ByhE0gOmhHHHCe\/1+XSDqRl8iLjzRFZcabCe34r\/b3NFYQC078trk\/KQFtxEnVXCod43LnPb\/Dkvre\/dWToxKoAhgN\/GMWnYLKUeiiJG\/xwcCZNl7qQEWOVkKs4uO045UFOPwN9fEf1E\/JCfGakuzn2bs3NL4AYEYULxR85QXgH+fYhEit5u3DxhOdD6Z1LfYpxop8zMXFAfThv38H(\/figma)-->Lorem ipsum dolor sit amet, consectetur adipiscing elit. Neque, sed pellentesque dictum eu, tincidunt pulvinar sed sed aliquam.\u00a0<\/p>",
+                        "align_mobile": "center",
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "animation_duration": "fast",
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "text_color": "#242847",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": "18",
+                          "sizes": []
+                        },
+                        "align": "left",
+                        "_margin": {
+                          "unit": "%",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "-2",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "2bb380ff",
+                      "settings": {
+                        "social_icon_list": [
+                          {
+                            "social_icon": {
+                              "value": "fab fa-facebook-f",
+                              "library": "fa-brands"
+                            },
+                            "_id": "f49812f",
+                            "social": "fa fa-facebook"
+                          },
+                          {
+                            "social_icon": {
+                              "value": "fab fa-instagram",
+                              "library": "fa-brands"
+                            },
+                            "_id": "dc5390b",
+                            "social": "fa fa-instagram"
+                          }
+                        ],
+                        "icon_color": "custom",
+                        "icon_primary_color": "#80e3f6",
+                        "icon_spacing": {
+                          "unit": "px",
+                          "size": "10",
+                          "sizes": []
+                        },
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "90",
+                          "right": "90",
+                          "bottom": "90",
+                          "left": "90",
+                          "isLinked": "1"
+                        },
+                        "align": "left",
+                        "icon_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "align_mobile": "center",
+                        "icon_secondary_color": "#242847",
+                        "_margin": {
+                          "unit": "px",
+                          "top": "40",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "social-icons",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "1993f60a",
+                  "settings": {
+                    "_column_size": "25",
+                    "_inline_size": "",
+                    "margin_mobile": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "20",
+                      "left": "0",
+                      "isLinked": ""
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "23441b86",
+                      "settings": {
+                        "title_text": "Floyd Miles",
+                        "description_text": "Founder UXMantap",
+                        "title_size": "p",
+                        "image_size": {
+                          "unit": "%",
+                          "size": "34",
+                          "sizes": []
+                        },
+                        "text_align": "center",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "0",
+                          "sizes": []
+                        },
+                        "title_color": "#242847",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Nunito Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "description_color": "rgba(36,40,71,0.68)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "description_typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "_background_color": "#FFFFFF",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": "1"
+                        },
+                        "title_typography_font_weight": "800",
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "35",
+                          "sizes": []
+                        },
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "image": {
+                          "id": "142",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/user-1.png"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "6b14889f",
+                  "settings": {
+                    "_column_size": "25",
+                    "_inline_size": "",
+                    "margin_mobile": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "20",
+                      "left": "0",
+                      "isLinked": ""
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "1da5bd3e",
+                      "settings": {
+                        "title_text": "Floyd Miles",
+                        "description_text": "Founder UXMantap",
+                        "title_size": "p",
+                        "image_size": {
+                          "unit": "%",
+                          "size": "34",
+                          "sizes": []
+                        },
+                        "text_align": "center",
+                        "title_bottom_space": {
+                          "unit": "px",
+                          "size": "0",
+                          "sizes": []
+                        },
+                        "title_color": "#242847",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Nunito Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "title_typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "20",
+                          "sizes": []
+                        },
+                        "description_color": "rgba(36,40,71,0.68)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "description_typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "16",
+                          "sizes": []
+                        },
+                        "_background_color": "#FFFFFF",
+                        "_border_radius": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "8",
+                          "bottom": "8",
+                          "left": "8",
+                          "isLinked": "1"
+                        },
+                        "title_typography_font_weight": "800",
+                        "image_size_mobile": {
+                          "unit": "%",
+                          "size": "35",
+                          "sizes": []
+                        },
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        },
+                        "image": {
+                          "id": "141",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/user-2.png"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "zxc129",
+  "type": "page"
+}

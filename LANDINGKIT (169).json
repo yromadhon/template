@@ -1,0 +1,2178 @@
+{
+  "content": [
+    {
+      "id": "3787667e",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "html_tag": "section",
+        "background_background": "classic",
+        "background_color": "#f2f6ff",
+        "padding": {
+          "unit": "px",
+          "top": "32",
+          "right": "0",
+          "bottom": "32",
+          "left": "0",
+          "isLinked": ""
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "32",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_image": {
+          "id": "1710",
+          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/element-bg-ma-11.png"
+        },
+        "background_position": "top right",
+        "background_repeat": "no-repeat",
+        "background_size": "cover"
+      },
+      "elements": [
+        {
+          "id": "1bec964d",
+          "settings": { "_column_size": "100", "_inline_size": "" },
+          "elements": [
+            {
+              "id": "1d318443",
+              "settings": {
+                "image": {
+                  "id": "1708",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/logo-ma-black.png"
+                },
+                "align_mobile": "center",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "35",
+                  "left": "0",
+                  "isLinked": ""
+                },
+                "image_size": "full"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            },
+            {
+              "id": "60a763e9",
+              "settings": {
+                "title": "Selamat Datang di Member Area<br> Produk Digital Kami",
+                "header_size": "h1",
+                "align": "center",
+                "align_mobile": "center",
+                "title_color": "#000000",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "52" },
+                "typography_font_size_tablet": { "unit": "px", "size": "50" },
+                "typography_font_size_mobile": { "unit": "px", "size": "45" },
+                "typography_font_weight": "900",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "typography_text_decoration": "none",
+                "typography_line_height": { "unit": "em", "size": "1.2" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "4119b10a",
+              "settings": {
+                "title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut lacus,<br>auctor pretium ac ultrices orem ipsum dolor sit amet,",
+                "header_size": "p",
+                "align": "center",
+                "align_mobile": "center",
+                "title_color": "#000000",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "18" },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_text_decoration": "none",
+                "typography_line_height": { "unit": "em", "size": "1.5" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "69a66315",
+              "settings": {
+                "video": "https:\/\/www.youtube.com\/watch?v=gT2-dWO7u0Y",
+                "image": {
+                  "id": "1709",
+                  "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/bg-img-intro.png"
+                },
+                "image_size": "full",
+                "image_border_radius": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "15",
+                  "bottom": "15",
+                  "left": "15",
+                  "isLinked": "1"
+                },
+                "icon_color": "#000000",
+                "_margin": {
+                  "unit": "px",
+                  "top": "35",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image_video",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "73d6f92c",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "html_tag": "section",
+        "padding": {
+          "unit": "px",
+          "top": "32",
+          "right": "0",
+          "bottom": "32",
+          "left": "0",
+          "isLinked": ""
+        },
+        "background_background": "classic",
+        "background_image": {
+          "id": "1717",
+          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/element-bg-ma-11-2.png"
+        },
+        "background_position": "top center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover"
+      },
+      "elements": [
+        {
+          "id": "4614584",
+          "settings": { "_column_size": "100" },
+          "elements": [
+            {
+              "id": "42300bf5",
+              "settings": {
+                "title": "Akses Produk Kami",
+                "align": "center",
+                "title_color": "#000000",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "36" },
+                "typography_font_weight": "900",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "typography_text_decoration": "none",
+                "typography_line_height": { "unit": "em", "size": "1.3" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "623f8861",
+              "settings": {
+                "title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut lacus, auctor pretium ac ultrices.",
+                "header_size": "p",
+                "align": "center",
+                "align_mobile": "center",
+                "title_color": "#3b2e40",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "18" },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_text_decoration": "none",
+                "typography_line_height": { "unit": "em", "size": "1.5" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "43798bc5",
+              "settings": {
+                "gap": "wider",
+                "html_tag": "div",
+                "structure": "30",
+                "margin": {
+                  "unit": "px",
+                  "top": "35",
+                  "right": "0",
+                  "bottom": "35",
+                  "left": "0",
+                  "isLinked": "1"
+                }
+              },
+              "elements": [
+                {
+                  "id": "7cf91461",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "background_background": "classic",
+                    "background_color": "#ffffff",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": "1"
+                    },
+                    "box_shadow_box_shadow_type": "yes",
+                    "box_shadow_box_shadow": {
+                      "horizontal": "0",
+                      "vertical": "50",
+                      "blur": "78",
+                      "spread": "0",
+                      "color": "rgba(38,29,86,0.06)"
+                    },
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "padding_mobile": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "3edf2b84",
+                      "settings": {
+                        "image": {
+                          "id": "1711",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/photoshop-img.png"
+                        },
+                        "title_text": "Template Photoshop",
+                        "description_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut lacus, auctor pretium accepto murpisatulafi",
+                        "title_size": "div",
+                        "image_space": { "unit": "px", "size": "20" },
+                        "image_space_mobile": { "unit": "px", "size": "15" },
+                        "image_size": { "unit": "%", "size": "" },
+                        "image_size_mobile": { "unit": "%", "size": "35" },
+                        "text_align": "left",
+                        "text_align_tablet": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": { "unit": "px", "size": "5" },
+                        "title_color": "#000000",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Nunito Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "22"
+                        },
+                        "title_typography_font_weight": "800",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "description_color": "rgba(0,0,0,0.68)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16"
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "5495a9a",
+                      "settings": {
+                        "text": "File 1 Produk Anda",
+                        "align": "justify",
+                        "align_mobile": "center",
+                        "size": "xs",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "button_text_color": "#ffffff",
+                        "background_color": "#000000",
+                        "hover_animation": "grow",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": "1"
+                        },
+                        "border_color": "#000000",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "50",
+                          "right": "50",
+                          "bottom": "50",
+                          "left": "50",
+                          "isLinked": "1"
+                        },
+                        "text_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "231708ac",
+                      "settings": {
+                        "text": "File 2 Produk Anda",
+                        "align": "justify",
+                        "align_mobile": "center",
+                        "size": "xs",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "button_text_color": "#ffffff",
+                        "background_color": "#000000",
+                        "hover_animation": "grow",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": "1"
+                        },
+                        "border_color": "#000000",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "50",
+                          "right": "50",
+                          "bottom": "50",
+                          "left": "50",
+                          "isLinked": "1"
+                        },
+                        "text_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "39a3d587",
+                      "settings": {
+                        "text": "File 3 Produk Anda",
+                        "align": "justify",
+                        "align_mobile": "center",
+                        "size": "xs",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "button_text_color": "#ffffff",
+                        "background_color": "#000000",
+                        "hover_animation": "grow",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": "1"
+                        },
+                        "border_color": "#000000",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "50",
+                          "right": "50",
+                          "bottom": "50",
+                          "left": "50",
+                          "isLinked": "1"
+                        },
+                        "text_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "6145f3fb",
+                      "settings": {
+                        "text": "File 4 Produk Anda",
+                        "align": "justify",
+                        "align_mobile": "center",
+                        "size": "xs",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "button_text_color": "#ffffff",
+                        "background_color": "#000000",
+                        "hover_animation": "grow",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": "1"
+                        },
+                        "border_color": "#000000",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "50",
+                          "right": "50",
+                          "bottom": "50",
+                          "left": "50",
+                          "isLinked": "1"
+                        },
+                        "text_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "3592119",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "background_background": "classic",
+                    "background_color": "#ffffff",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": "1"
+                    },
+                    "box_shadow_box_shadow_type": "yes",
+                    "box_shadow_box_shadow": {
+                      "horizontal": "0",
+                      "vertical": "50",
+                      "blur": "78",
+                      "spread": "0",
+                      "color": "rgba(38,29,86,0.06)"
+                    },
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "padding_mobile": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "431f7d3d",
+                      "settings": {
+                        "image": {
+                          "id": "1712",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/powerpoint-img.png"
+                        },
+                        "title_text": "Template Powerpoint",
+                        "description_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut lacus, auctor pretium accepto murpisatulafi",
+                        "title_size": "div",
+                        "image_space": { "unit": "px", "size": "20" },
+                        "image_space_mobile": { "unit": "px", "size": "15" },
+                        "image_size": { "unit": "%", "size": "" },
+                        "image_size_mobile": { "unit": "%", "size": "35" },
+                        "text_align": "left",
+                        "text_align_tablet": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": { "unit": "px", "size": "5" },
+                        "title_color": "#000000",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Nunito Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "22"
+                        },
+                        "title_typography_font_weight": "800",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "description_color": "rgba(0,0,0,0.68)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16"
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "26e1c38d",
+                      "settings": {
+                        "text": "File 1 Produk Anda",
+                        "align": "justify",
+                        "align_mobile": "center",
+                        "size": "xs",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "button_text_color": "#ffffff",
+                        "background_color": "#000000",
+                        "hover_animation": "grow",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": "1"
+                        },
+                        "border_color": "#000000",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "50",
+                          "right": "50",
+                          "bottom": "50",
+                          "left": "50",
+                          "isLinked": "1"
+                        },
+                        "text_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "339fe0a1",
+                      "settings": {
+                        "text": "File 2 Produk Anda",
+                        "align": "justify",
+                        "align_mobile": "center",
+                        "size": "xs",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "button_text_color": "#ffffff",
+                        "background_color": "#000000",
+                        "hover_animation": "grow",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": "1"
+                        },
+                        "border_color": "#000000",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "50",
+                          "right": "50",
+                          "bottom": "50",
+                          "left": "50",
+                          "isLinked": "1"
+                        },
+                        "text_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "2aee37e6",
+                      "settings": {
+                        "text": "File 3 Produk Anda",
+                        "align": "justify",
+                        "align_mobile": "center",
+                        "size": "xs",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "button_text_color": "#ffffff",
+                        "background_color": "#000000",
+                        "hover_animation": "grow",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": "1"
+                        },
+                        "border_color": "#000000",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "50",
+                          "right": "50",
+                          "bottom": "50",
+                          "left": "50",
+                          "isLinked": "1"
+                        },
+                        "text_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "41941b33",
+                      "settings": {
+                        "text": "File 4 Produk Anda",
+                        "align": "justify",
+                        "align_mobile": "center",
+                        "size": "xs",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "button_text_color": "#ffffff",
+                        "background_color": "#000000",
+                        "hover_animation": "grow",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": "1"
+                        },
+                        "border_color": "#000000",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "50",
+                          "right": "50",
+                          "bottom": "50",
+                          "left": "50",
+                          "isLinked": "1"
+                        },
+                        "text_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "21eed600",
+                  "settings": {
+                    "_column_size": "33",
+                    "_inline_size": "",
+                    "background_background": "classic",
+                    "background_color": "#ffffff",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "15",
+                      "right": "15",
+                      "bottom": "15",
+                      "left": "15",
+                      "isLinked": "1"
+                    },
+                    "box_shadow_box_shadow_type": "yes",
+                    "box_shadow_box_shadow": {
+                      "horizontal": "0",
+                      "vertical": "50",
+                      "blur": "78",
+                      "spread": "0",
+                      "color": "rgba(38,29,86,0.06)"
+                    },
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": "1"
+                    },
+                    "padding": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    },
+                    "padding_mobile": {
+                      "unit": "em",
+                      "top": "",
+                      "right": "",
+                      "bottom": "",
+                      "left": "",
+                      "isLinked": "1"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "22cfcf43",
+                      "settings": {
+                        "image": {
+                          "id": "1713",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/canva-img.png"
+                        },
+                        "title_text": "Template Canva",
+                        "description_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut lacus, auctor pretium accepto murpisatulafi",
+                        "title_size": "div",
+                        "image_space": { "unit": "px", "size": "20" },
+                        "image_space_mobile": { "unit": "px", "size": "15" },
+                        "image_size": { "unit": "%", "size": "" },
+                        "image_size_mobile": { "unit": "%", "size": "35" },
+                        "text_align": "left",
+                        "text_align_tablet": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": { "unit": "px", "size": "5" },
+                        "title_color": "#000000",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Nunito Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "22"
+                        },
+                        "title_typography_font_weight": "800",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "description_color": "rgba(0,0,0,0.68)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16"
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "6c53d988",
+                      "settings": {
+                        "text": "File 1 Produk Anda",
+                        "align": "justify",
+                        "align_mobile": "center",
+                        "size": "xs",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "button_text_color": "#ffffff",
+                        "background_color": "#000000",
+                        "hover_animation": "grow",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": "1"
+                        },
+                        "border_color": "#000000",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "50",
+                          "right": "50",
+                          "bottom": "50",
+                          "left": "50",
+                          "isLinked": "1"
+                        },
+                        "text_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "530d8113",
+                      "settings": {
+                        "text": "File 2 Produk Anda",
+                        "align": "justify",
+                        "align_mobile": "center",
+                        "size": "xs",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "button_text_color": "#ffffff",
+                        "background_color": "#000000",
+                        "hover_animation": "grow",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": "1"
+                        },
+                        "border_color": "#000000",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "50",
+                          "right": "50",
+                          "bottom": "50",
+                          "left": "50",
+                          "isLinked": "1"
+                        },
+                        "text_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "5b92eba0",
+                      "settings": {
+                        "text": "File 3 Produk Anda",
+                        "align": "justify",
+                        "align_mobile": "center",
+                        "size": "xs",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "button_text_color": "#ffffff",
+                        "background_color": "#000000",
+                        "hover_animation": "grow",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": "1"
+                        },
+                        "border_color": "#000000",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "50",
+                          "right": "50",
+                          "bottom": "50",
+                          "left": "50",
+                          "isLinked": "1"
+                        },
+                        "text_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "64580fb1",
+                      "settings": {
+                        "text": "File 4 Produk Anda",
+                        "align": "justify",
+                        "align_mobile": "center",
+                        "size": "xs",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "button_text_color": "#ffffff",
+                        "background_color": "#000000",
+                        "hover_animation": "grow",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": "1"
+                        },
+                        "border_color": "#000000",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "50",
+                          "right": "50",
+                          "bottom": "50",
+                          "left": "50",
+                          "isLinked": "1"
+                        },
+                        "text_padding": {
+                          "unit": "em",
+                          "top": "",
+                          "right": "",
+                          "bottom": "",
+                          "left": "",
+                          "isLinked": "1"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "7778a5f1",
+              "settings": { "space": { "unit": "px", "size": "64" } },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "spacer",
+              "elType": "widget"
+            },
+            {
+              "id": "4503d840",
+              "settings": {
+                "gap": "wide",
+                "content_position": "middle",
+                "html_tag": "div",
+                "structure": "20"
+              },
+              "elements": [
+                {
+                  "id": "302fb492",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "5bd7e4c9",
+                      "settings": {
+                        "title": "Tutorial Edit File",
+                        "align": "left",
+                        "title_color": "#000000",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "36" },
+                        "typography_font_weight": "900",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "align_mobile": "center",
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "32"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "3a2f722d",
+                      "settings": {
+                        "title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras scelerisque ultrices laoreet. Morbi sit amet pellentesque dolor. Suspendisse efficitur dignissim molestie. Nulla urna mauris, vestibulum quis vestibulum ut, molestie in enim.",
+                        "header_size": "p",
+                        "align": "left",
+                        "align_mobile": "center",
+                        "title_color": "rgba(0,0,0,0.68)",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "18" },
+                        "typography_font_weight": "400",
+                        "typography_text_transform": "none",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "334e01e0",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "",
+                    "content_position": "center",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "133fa9d1",
+                      "settings": {
+                        "video": "https:\/\/www.youtube.com\/watch?v=gT2-dWO7u0Y",
+                        "image": {
+                          "id": "1714",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/bg-img-tutorial.png"
+                        },
+                        "image_size": "full",
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "15",
+                          "right": "15",
+                          "bottom": "15",
+                          "left": "15",
+                          "isLinked": "1"
+                        },
+                        "icon_color": "#000000",
+                        "_margin": {
+                          "unit": "px",
+                          "top": "35",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image_video",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "2abc8e99",
+              "settings": { "space": { "unit": "px", "size": "64" } },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "spacer",
+              "elType": "widget"
+            },
+            {
+              "id": "4035bdab",
+              "settings": {
+                "title": "Akses Bonus Produk Kami",
+                "align": "center",
+                "title_color": "#000000",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "36" },
+                "typography_font_weight": "900",
+                "typography_text_transform": "capitalize",
+                "typography_font_style": "normal",
+                "typography_text_decoration": "none",
+                "typography_line_height": { "unit": "em", "size": "1.3" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "4c9479fd",
+              "settings": {
+                "title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut lacus, auctor pretium ac ultrices.",
+                "header_size": "p",
+                "align": "center",
+                "align_mobile": "center",
+                "title_color": "#3b2e40",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "18" },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_text_decoration": "none",
+                "typography_line_height": { "unit": "em", "size": "1.5" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            },
+            {
+              "id": "299290d0",
+              "settings": {
+                "gap": "wide",
+                "structure": "20",
+                "background_background": "classic",
+                "background_color": "#ffffff",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "15",
+                  "bottom": "15",
+                  "left": "15",
+                  "isLinked": "1"
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": "0",
+                  "vertical": "54",
+                  "blur": "78",
+                  "spread": "0",
+                  "color": "rgba(38,29,86,0.06)"
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "35",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "5f4b1b52",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "59.961",
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "32ea5d3",
+                      "settings": {
+                        "image": {
+                          "id": "1715",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/bg-akses-img-1.png"
+                        },
+                        "title_text": "Bonus Produk Untuk Pembeli 01",
+                        "description_text": "Detail Penjelasan Bonus Produk Lorem ipsum dolore",
+                        "position": "left",
+                        "title_size": "div",
+                        "image_space": { "unit": "px", "size": "20" },
+                        "image_space_mobile": { "unit": "px", "size": "15" },
+                        "image_size": { "unit": "%", "size": "" },
+                        "image_size_mobile": { "unit": "%", "size": "35" },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": { "unit": "px", "size": "5" },
+                        "title_color": "#000000",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Nunito Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "22"
+                        },
+                        "title_typography_font_weight": "800",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "description_color": "rgba(0,0,0,0.68)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16"
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "3db7604a",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "40.039",
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "753eec50",
+                      "settings": {
+                        "text": "Akses Produk",
+                        "align": "right",
+                        "align_mobile": "center",
+                        "size": "xs",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "button_text_color": "#ffffff",
+                        "background_color": "#000000",
+                        "hover_animation": "grow",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": "1"
+                        },
+                        "border_color": "#000000",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "50",
+                          "right": "50",
+                          "bottom": "50",
+                          "left": "50",
+                          "isLinked": "1"
+                        },
+                        "text_padding": {
+                          "unit": "em",
+                          "top": "0.75",
+                          "right": "2",
+                          "bottom": "0.75",
+                          "left": "2",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "5b50b1f3",
+              "settings": {
+                "gap": "wide",
+                "structure": "20",
+                "background_background": "classic",
+                "background_color": "#ffffff",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "15",
+                  "bottom": "15",
+                  "left": "15",
+                  "isLinked": "1"
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": "0",
+                  "vertical": "54",
+                  "blur": "78",
+                  "spread": "0",
+                  "color": "rgba(38,29,86,0.06)"
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "3c0b23",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "59.961",
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "39ecbcc0",
+                      "settings": {
+                        "image": {
+                          "id": "1716",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/bg-akses-img-2.png"
+                        },
+                        "title_text": "Bonus Produk Untuk Pembeli 02",
+                        "description_text": "Detail Penjelasan Bonus Produk Lorem ipsum dolore",
+                        "position": "left",
+                        "title_size": "div",
+                        "image_space": { "unit": "px", "size": "20" },
+                        "image_space_mobile": { "unit": "px", "size": "15" },
+                        "image_size": { "unit": "%", "size": "" },
+                        "image_size_mobile": { "unit": "%", "size": "35" },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_bottom_space": { "unit": "px", "size": "5" },
+                        "title_color": "#000000",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Nunito Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "22"
+                        },
+                        "title_typography_font_weight": "800",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "description_color": "rgba(0,0,0,0.68)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16"
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "61c3ea99",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "40.039",
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "a2dba58",
+                      "settings": {
+                        "text": "Akses Produk",
+                        "align": "right",
+                        "align_mobile": "center",
+                        "size": "xs",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "button_text_color": "#ffffff",
+                        "background_color": "#000000",
+                        "hover_animation": "grow",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": "1"
+                        },
+                        "border_color": "#000000",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "50",
+                          "right": "50",
+                          "bottom": "50",
+                          "left": "50",
+                          "isLinked": "1"
+                        },
+                        "text_padding": {
+                          "unit": "em",
+                          "top": "0.75",
+                          "right": "2",
+                          "bottom": "0.75",
+                          "left": "2",
+                          "isLinked": ""
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "7e00f53f",
+              "settings": {
+                "color": "rgba(48,76,76,0.12)",
+                "align": "center",
+                "gap": { "unit": "px", "size": "65" },
+                "text": "Divider"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "divider",
+              "elType": "widget"
+            },
+            {
+              "id": "2788d683",
+              "settings": {
+                "gap": "wider",
+                "structure": "20",
+                "background_background": "classic",
+                "background_color": "#ffffff",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "15",
+                  "bottom": "15",
+                  "left": "15",
+                  "isLinked": "1"
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": "0",
+                  "vertical": "54",
+                  "blur": "78",
+                  "spread": "0",
+                  "color": "rgba(38,29,86,0.06)"
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "35",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "3ed553a0",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "59.961",
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "cb6285d",
+                      "settings": {
+                        "title": "GROUP dan CHANEL:<br>Kelas Produk Kami",
+                        "align": "left",
+                        "title_color": "#000000",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "36" },
+                        "typography_font_weight": "900",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "align_mobile": "center",
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": "32"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "1ebbb696",
+                      "settings": {
+                        "title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut lacus, auctor pretium ac ultrices. Dui lacus dignissim tincidunt urna, at enim tempor id Pellentesque amet",
+                        "header_size": "p",
+                        "align": "left",
+                        "align_mobile": "center",
+                        "title_color": "rgba(0,0,0,0.68)",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "18" },
+                        "typography_font_weight": "400",
+                        "typography_text_transform": "none",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "df23057",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "40.039",
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "2a4a2393",
+                      "settings": {
+                        "text": "Gabung Telegram",
+                        "align": "right",
+                        "align_mobile": "center",
+                        "size": "xs",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "button_text_color": "#ffffff",
+                        "background_color": "#000000",
+                        "hover_animation": "grow",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": "1"
+                        },
+                        "border_color": "#000000",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "50",
+                          "right": "50",
+                          "bottom": "50",
+                          "left": "50",
+                          "isLinked": "1"
+                        },
+                        "text_padding": {
+                          "unit": "em",
+                          "top": "0.75",
+                          "right": "2",
+                          "bottom": "0.75",
+                          "left": "2",
+                          "isLinked": ""
+                        },
+                        "link": {
+                          "url": "https:\/\/t.me\/GroupTerbuka",
+                          "is_external": "on",
+                          "nofollow": ""
+                        },
+                        "icon": "fa fa-paper-plane",
+                        "icon_indent": { "unit": "px", "size": "10" }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "3a5ed76c",
+                      "settings": {
+                        "text": "channel Telegram",
+                        "align": "right",
+                        "align_mobile": "center",
+                        "size": "xs",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "bold",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "button_text_color": "#000000",
+                        "background_color": "rgba(0,0,0,0)",
+                        "hover_animation": "grow",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": "1"
+                        },
+                        "border_color": "#000000",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "50",
+                          "right": "50",
+                          "bottom": "50",
+                          "left": "50",
+                          "isLinked": "1"
+                        },
+                        "text_padding": {
+                          "unit": "em",
+                          "top": "0.75",
+                          "right": "2",
+                          "bottom": "0.75",
+                          "left": "2",
+                          "isLinked": ""
+                        },
+                        "link": {
+                          "url": "https:\/\/t.me\/GroupTerbuka",
+                          "is_external": "on",
+                          "nofollow": ""
+                        },
+                        "icon": "fa fa-paper-plane",
+                        "icon_indent": { "unit": "px", "size": "10" }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "button",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    },
+    {
+      "id": "66851e55",
+      "settings": {
+        "gap": "wide",
+        "content_position": "middle",
+        "html_tag": "section",
+        "padding": {
+          "unit": "px",
+          "top": "32",
+          "right": "0",
+          "bottom": "16",
+          "left": "0",
+          "isLinked": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "37722de1",
+          "settings": {
+            "_column_size": "100",
+            "_inline_size": "",
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "62129ee2",
+              "settings": {
+                "content_position": "middle",
+                "html_tag": "nav",
+                "structure": "20",
+                "reverse_order_mobile": "reverse-mobile"
+              },
+              "elements": [
+                {
+                  "id": "2aa9f179",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "65.986",
+                    "content_position": "center",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "35ec2ea5",
+                      "settings": {
+                        "title": "Disclaimer",
+                        "header_size": "div",
+                        "align": "left",
+                        "align_mobile": "center",
+                        "title_color": "#000000",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "18" },
+                        "typography_font_weight": "900",
+                        "typography_text_transform": "capitalize",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "50c22777",
+                      "settings": {
+                        "title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut lacus, auctor pretium ac ultrices. Dui lacus dignissim tincidunt urna, at enim tempor id Pellentesque amet",
+                        "header_size": "p",
+                        "align": "left",
+                        "align_mobile": "center",
+                        "title_color": "rgba(0,0,0,0.68)",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Nunito Sans",
+                        "typography_font_size": { "unit": "px", "size": "16" },
+                        "typography_font_weight": "400",
+                        "typography_text_transform": "none",
+                        "typography_font_style": "normal",
+                        "typography_text_decoration": "none",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": "1.5"
+                        }
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "4179016c",
+                      "settings": {
+                        "image": {
+                          "id": "1451",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/img-founder-1.png"
+                        },
+                        "title_text": "Ralph Edwards",
+                        "description_text": "Founder Produk Kami",
+                        "position": "left",
+                        "title_size": "div",
+                        "image_size": { "unit": "%", "size": "" },
+                        "image_size_tablet": { "unit": "%", "size": "100" },
+                        "image_size_mobile": { "unit": "%", "size": "50" },
+                        "text_align": "left",
+                        "text_align_mobile": "center",
+                        "content_vertical_alignment": "middle",
+                        "title_color": "#000000",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Nunito Sans",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": "18"
+                        },
+                        "title_typography_font_weight": "800",
+                        "title_typography_text_transform": "capitalize",
+                        "title_typography_font_style": "normal",
+                        "title_typography_text_decoration": "none",
+                        "title_typography_line_height": {
+                          "unit": "em",
+                          "size": "1.3"
+                        },
+                        "description_color": "rgba(0,0,0,0.68)",
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Nunito Sans",
+                        "description_typography_font_size": {
+                          "unit": "px",
+                          "size": "16"
+                        },
+                        "description_typography_font_weight": "normal",
+                        "description_typography_text_transform": "none",
+                        "description_typography_font_style": "normal",
+                        "description_typography_text_decoration": "none"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image-box",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                },
+                {
+                  "id": "7f69d9e9",
+                  "settings": {
+                    "_column_size": "50",
+                    "_inline_size": "34.014",
+                    "content_position": "center",
+                    "html_tag": "div"
+                  },
+                  "elements": [
+                    {
+                      "id": "469d4877",
+                      "settings": {
+                        "image": {
+                          "id": "1719",
+                          "url": "https:\/\/jualan.biz.id\/wp-content\/uploads\/2021\/06\/courspress-retro.png"
+                        },
+                        "image_size": "full",
+                        "align": "right",
+                        "align_mobile": "center"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": "1",
+                  "elType": "column"
+                }
+              ],
+              "isInner": "1",
+              "elType": "section"
+            },
+            {
+              "id": "40767c02",
+              "settings": {
+                "color": "rgba(0,0,0,0.12)",
+                "align": "center",
+                "gap": { "unit": "px", "size": "35" },
+                "text": "Divider"
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "divider",
+              "elType": "widget"
+            },
+            {
+              "id": "51216c98",
+              "settings": {
+                "title": "\u00a9 2020 Motion Guru. All rights reserved.",
+                "header_size": "p",
+                "align": "center",
+                "align_mobile": "center",
+                "title_color": "rgba(59,46,64,0.68)",
+                "typography_typography": "custom",
+                "typography_font_family": "Nunito Sans",
+                "typography_font_size": { "unit": "px", "size": "16" },
+                "typography_font_weight": "normal",
+                "typography_text_transform": "none",
+                "typography_font_style": "normal",
+                "typography_text_decoration": "none",
+                "typography_line_height": { "unit": "em", "size": "1.3" },
+                "typography_font_size_tablet": { "unit": "px", "size": "16" }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "heading",
+              "elType": "widget"
+            }
+          ],
+          "isInner": "",
+          "elType": "column"
+        }
+      ],
+      "isInner": "",
+      "elType": "section"
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "zxc169",
+  "type": "page"
+}
